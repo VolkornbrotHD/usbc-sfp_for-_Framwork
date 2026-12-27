@@ -100,6 +100,49 @@
 			)
 		)
 	)
+	(sheet
+		(at 25.4 96.52)
+		(size 101.6 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(stroke
+			(width 0.3048)
+			(type solid)
+		)
+		(fill
+			(color 255 255 225 1)
+		)
+		(uuid "5fc4a6e9-6361-a9fa-44b0-1ff685782ed1")
+		(property "Sheetname" "bringup_main"
+			(at 25.4 95.72 0)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "bringup_main.kicad_sch"
+			(at 25.4 127.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mainboard"
+				(path "/9b154340-40ec-f4f7-6055-2dac2cd193aa"
+					(page "4")
+				)
+			)
+		)
+	)
 	(text "USB-C plug (Molex 105444), lane0 only"
 		(exclude_from_sim no)
 		(at 27.94 36.83 0)
@@ -188,6 +231,17 @@
 		)
 		(uuid "c6a62d92-eac0-f9f3-6bf3-970aa060ed9e")
 	)
+	(text "Signal test points"
+		(exclude_from_sim no)
+		(at 27.94 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "f1b9dbda-3e02-8c33-a1ad-f90f324df7fe")
+	)
 	(text "Electronics from nicko170/usbc-sfp rev2 (CERN-OHL-S-2.0), modified 2026-12-28 for a Framework expansion card: USB-C plug instead of socket, one USB lane, two boards"
 		(exclude_from_sim no)
 		(at 25.4 170.18 0)
@@ -197,7 +251,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "f1b9dbda-3e02-8c33-a1ad-f90f324df7fe")
+		(uuid "27b2de58-27ce-5113-b6c9-6430d687b4d2")
 	)
 	(text "joined by a DF40 connector (J402 / P401, pin n to pin n)."
 		(exclude_from_sim no)
@@ -208,7 +262,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "27b2de58-27ce-5113-b6c9-6430d687b4d2")
+		(uuid "00946201-c689-e589-9df4-b463fade6b5d")
 	)
 	(sheet_instances
 		(path "/"

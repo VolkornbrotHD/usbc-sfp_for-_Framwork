@@ -13,25 +13,26 @@ LEDS = [("3V3_AON", "PWR"), ("LED_STATUS", "STATUS"), ("LED_LINK_FPGA", "LINK"),
 
 def sheet():
     b = Builder("bringup", 700)
-    b.note("Test points (TestPoint_Pad_D1.0mm) on every rail on both sides of its 0R isolation link, PG/enables, "
-           "FPGA UART/IRQ, CC sense, SFP sideband and FPGA config status. LEDs <= 2 mA (KT-0603R VF 1.8-2.4 V, 1k).")
+    b.note("Test points (0.6 mm pads) on every rail on both sides of its 0R isolation link. The signal test points "
+           "are on the mainboard (sheet bringup_main), where the same nets arrive through J402. LEDs <= 2 mA (KT-0603R VF 1.8-2.4 V, 1k).")
     for n in RAIL_TPS + SIGNAL_TPS:
-        if n in ("USB_CC1_SENSE", "USB_CC2_SENSE"):
-            b.reserve(TP=1)                         # on the mainboard, sheet usbc_front
+        if n in SIGNAL_TPS and n != "FPGA_RECONFIG_N":   # that net does not cross the connector (series resistor)
+            b.reserve(TP=1)                         # on the mainboard, sheets usbc_front and bringup_main
         else:
             b.TP(n)
-    for _ in range(4):
+    b.reserve(TP=2)                                 # two of upstream's four ground pads: mainboard
+    for _ in range(2):
         b.TP("GND", note="scope ground")
     for drive, label in LEDS:
         a = f"LED_{label}_A"
         b.R("1k", drive, a, note=f"{label} LED current limit")
         b.ic("KT-0603R", {"2": a, "1": "GND"}, prefix="D", note=f"{label} LED")
-    # two M2 mounting holes, plated and GND-connected (plan Task 12); no BOM part. Plain 4.4 mm pad on every copper
+    # two M2 mounting holes, plated and GND-connected (plan Task 12); no BOM part. Plain 3.8 mm pad (upstream 4.4, too close to this board edge) on every copper
     # layer, no via ring (re-audit N2: the _Pad_Via ring sat 0.35 mm from the 2.2 mm hole, JLC pad hole-to-hole
     # 0.45 mm); the pad itself joins the GND planes.
     from netlist_model import Part
     for _ in range(2):
         b.add(Part(b.ref("H"), "Mechanical:MountingHole_Pad", "M2",
-                   {"Footprint": "MountingHole:MountingHole_2.2mm_M2_Pad", "LCSC": ""}, {"1": "GND"},
+                   {"Footprint": "usbc_sfp:MountingHole_2.2mm_M2_Pad3.8mm", "LCSC": ""}, {"1": "GND"},
                    note="M2 mounting hole, GND"))
     return b.sheet

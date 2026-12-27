@@ -8,7 +8,6 @@ TITLE = "Bring-up: test points, LEDs, mounting"
 def draw(pg):
     tps = [p for p in pg.sheet.parts if p.ref.startswith("TP")]
     rails = [p for p in tps if p.value in pg.rails and p.value != "GND"]
-    sigs = [p for p in tps if p.value not in pg.rails]
     gnds = [p for p in tps if p.value == "GND"]
 
     # ---- rail test points: rail symbol on top, pad hanging below ---------------------------------
@@ -19,14 +18,11 @@ def draw(pg):
         pg.power(p.value, (x, y))
     pg.box(15.24, 15.24, 279.4, 83.82, "Rail test points: both sides of every 0R link, VBUS, SFP rails")
 
-    # ---- signal test points: pad -> global label ----------------------------------------------------
-    x0, y0, dx, dy = 40.64, 96.52, 66.04, 7.62
-    for i, p in enumerate(sigs):
-        x, y = x0 + (i // 6) * dx, y0 + (i % 6) * dy
-        pg.place_pin(p.ref, "1", (x, y), 90, fields="left")
-        pg.wire((x, y), (x + G, y))
-        pg.label(p.value, (x + G, y), 0)
-    pg.box(15.24, 86.36, 279.4, 139.7, "Signal test points: enables / PG, FPGA UART + config, CC sense, SFP sideband")
+    for p in tps:
+        if p.value not in pg.rails:
+            pg.place_pin(p.ref, "1", (40.64, 96.52), 90, fields="left")
+            pg.wire((40.64, 96.52), (40.64 + G, 96.52))
+            pg.label(p.value, (40.64 + G, 96.52), 0)
 
     # ---- status LEDs (<= 2 mA): drive -> 1k -> LED -> GND, one column each -------------------------
     yt = 152.4

@@ -14,7 +14,7 @@ sys.path[:0] = [str(HERE), str(HERE / "sheets"), str(HW / "scripts")]
 import emitter  # noqa: E402
 
 SHEETS = ["power", "fpga_core", "fpga_serdes_clk", "usbc", "sfp", "bringup"]
-MAIN_SHEETS = ["usbc_front", "mgmt"]
+MAIN_SHEETS = ["usbc_front", "mgmt", "bringup_main"]
 
 
 def load_sheets(names=SHEETS):

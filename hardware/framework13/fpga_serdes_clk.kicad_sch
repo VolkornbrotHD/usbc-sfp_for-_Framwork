@@ -4626,7 +4626,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 281.94 144.78 0)
 			(effects
 				(font
@@ -4786,7 +4786,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 307.34 144.78 0)
 			(effects
 				(font
@@ -4946,7 +4946,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 281.94 149.86 0)
 			(effects
 				(font
@@ -5106,7 +5106,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 307.34 149.86 0)
 			(effects
 				(font
@@ -5910,7 +5910,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 76.2 160.02 0)
 			(effects
 				(font

@@ -1491,7 +1491,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 25.4 33.02 0)
 			(effects
 				(font
@@ -1567,7 +1567,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 55.88 33.02 0)
 			(effects
 				(font
@@ -1643,7 +1643,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 86.36 33.02 0)
 			(effects
 				(font
@@ -1719,7 +1719,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 116.84 33.02 0)
 			(effects
 				(font
@@ -1795,7 +1795,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 147.32 33.02 0)
 			(effects
 				(font
@@ -1871,7 +1871,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 177.8 33.02 0)
 			(effects
 				(font
@@ -1947,7 +1947,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 208.28 33.02 0)
 			(effects
 				(font
@@ -2023,7 +2023,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 238.76 33.02 0)
 			(effects
 				(font
@@ -2099,7 +2099,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 25.4 50.8 0)
 			(effects
 				(font
@@ -2175,7 +2175,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 55.88 50.8 0)
 			(effects
 				(font
@@ -2251,7 +2251,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 86.36 50.8 0)
 			(effects
 				(font
@@ -2327,7 +2327,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 116.84 50.8 0)
 			(effects
 				(font
@@ -2403,7 +2403,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 147.32 50.8 0)
 			(effects
 				(font
@@ -2479,7 +2479,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 177.8 50.8 0)
 			(effects
 				(font
@@ -2555,7 +2555,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 208.28 50.8 0)
 			(effects
 				(font
@@ -2631,7 +2631,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 238.76 50.8 0)
 			(effects
 				(font
@@ -2707,7 +2707,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 25.4 68.58 0)
 			(effects
 				(font
@@ -2783,7 +2783,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 55.88 68.58 0)
 			(effects
 				(font
@@ -2859,7 +2859,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 86.36 68.58 0)
 			(effects
 				(font
@@ -2935,7 +2935,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 116.84 68.58 0)
 			(effects
 				(font
@@ -3011,7 +3011,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 147.32 68.58 0)
 			(effects
 				(font
@@ -3068,8 +3068,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "267ffe2a-0eeb-deb8-0a91-04b58e270634")
-		(property "Reference" "TP722"
+		(uuid "ff05e803-e23e-02b0-7fde-b09e1854f6c4")
+		(property "Reference" "TP742"
 			(at 35.576 95.545 270)
 			(effects
 				(font
@@ -3078,7 +3078,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "PWR_PG"
+		(property "Value" "FPGA_RECONFIG_N"
 			(at 35.576 97.495 270)
 			(effects
 				(font
@@ -3087,7 +3087,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 40.64 96.52 0)
 			(effects
 				(font
@@ -3116,1374 +3116,6 @@
 		)
 		(property "LCSC" ""
 			(at 40.64 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e4a2ee0f-0d1b-a264-7833-7e5dee9e87c4")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP722")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 40.64 104.14 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "aeeab278-a8a5-e62c-d887-bdff41ac20ce")
-		(property "Reference" "TP723"
-			(at 35.576 103.165 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "PWR_EN_AUX"
-			(at 35.576 105.115 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 40.64 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 40.64 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 40.64 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e45b045a-8020-f7fe-5245-9a1118aac276")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP723")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 40.64 111.76 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "03c5fb30-e0c3-51ea-4ba6-26c4d9510a2c")
-		(property "Reference" "TP724"
-			(at 35.576 110.785 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "PWR_EN_CORE"
-			(at 35.576 112.735 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 40.64 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 40.64 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 40.64 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "239a22e8-eb10-d6a3-57b3-964265d08063")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP724")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 40.64 119.38 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "1711e3e5-f535-493c-54f4-13e0792802ee")
-		(property "Reference" "TP725"
-			(at 35.576 118.405 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "PWR_EN_SFP"
-			(at 35.576 120.355 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 40.64 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 40.64 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 40.64 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d7fe8c8a-ad95-698b-fbad-d4255d209835")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP725")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 40.64 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "5eafccf8-e737-25a2-9b16-19048f05e5a7")
-		(property "Reference" "TP726"
-			(at 35.576 126.025 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "FPGA_UART_TX"
-			(at 35.576 127.975 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 40.64 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 40.64 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 40.64 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bb96171a-9f46-5fd4-7c05-ce8138a5244a")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP726")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 40.64 134.62 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "59f1ff59-bac2-c44e-6ff4-c3db544c4794")
-		(property "Reference" "TP727"
-			(at 35.576 133.645 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "FPGA_UART_RX"
-			(at 35.576 135.595 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 40.64 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 40.64 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 40.64 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 40.64 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e200e641-e1a1-9029-e099-f05b9ad1925c")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP727")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 106.68 96.52 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "0e1de711-5b51-18da-b4fd-aca6417e7792")
-		(property "Reference" "TP728"
-			(at 101.616 95.545 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "FPGA_IRQ_N"
-			(at 101.616 97.495 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 106.68 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 106.68 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 106.68 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "48d0d52b-914f-c610-b70d-d55b9467068f")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP728")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 106.68 104.14 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "e4f5bfc7-ce61-e467-1f87-aa6a9d36a0a0")
-		(property "Reference" "TP731"
-			(at 101.616 103.165 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "USB_LANE_SEL"
-			(at 101.616 105.115 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 106.68 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 106.68 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 106.68 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b2a87bf9-5b1c-d6a6-4257-6bd258c23c75")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP731")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 106.68 111.76 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "e07d6cfb-fc6d-308b-6fad-55f0d9d98a0f")
-		(property "Reference" "TP732"
-			(at 101.616 110.785 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_SDA"
-			(at 101.616 112.735 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 106.68 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 106.68 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 106.68 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fe4bb8c0-5479-8dd2-0017-2330fbbcb36f")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP732")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 106.68 119.38 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "5a658f6a-1949-c194-0820-fd387fad0121")
-		(property "Reference" "TP733"
-			(at 101.616 118.405 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_SCL"
-			(at 101.616 120.355 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 106.68 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 106.68 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 106.68 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3394cd2c-1f03-e231-4885-e09f36b42bd9")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP733")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 106.68 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "2b7732c9-1438-df93-8de3-e0e3de72f05e")
-		(property "Reference" "TP734"
-			(at 101.616 126.025 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_MOD_ABS"
-			(at 101.616 127.975 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 106.68 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 106.68 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 106.68 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "216d63bb-ad3e-ac59-0a57-17ac15c034d2")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP734")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 106.68 134.62 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "c50b09b9-e6bd-1767-15ee-7cec7a333d1d")
-		(property "Reference" "TP735"
-			(at 101.616 133.645 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_TX_FAULT"
-			(at 101.616 135.595 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 106.68 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 106.68 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 106.68 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9351d24b-3158-9708-08a5-21e15261ef71")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP735")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 172.72 96.52 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "9a37eae6-5644-fc12-e475-a7984211984a")
-		(property "Reference" "TP736"
-			(at 167.656 95.545 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_RX_LOS"
-			(at 167.656 97.495 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 172.72 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 172.72 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 172.72 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6760695d-052f-5e83-a047-47c606581039")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP736")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 172.72 104.14 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "f43aa9c7-7817-9ec4-b707-63056a29f88e")
-		(property "Reference" "TP737"
-			(at 167.656 103.165 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_TX_DISABLE"
-			(at 167.656 105.115 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 172.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 172.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 172.72 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "21eea401-4695-e2b0-c2b1-cfb27b100754")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP737")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 172.72 111.76 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "02ec2bb8-f9b6-51d1-a626-eaff4c4f3766")
-		(property "Reference" "TP738"
-			(at 167.656 110.785 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_RS0"
-			(at 167.656 112.735 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 172.72 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 172.72 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 172.72 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d8daaa7c-4237-b790-68be-ab9d8df38a0b")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP738")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 172.72 119.38 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "b61b140e-202a-5d18-ec49-fcf409d2108f")
-		(property "Reference" "TP739"
-			(at 167.656 118.405 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SFP_RS1"
-			(at 167.656 120.355 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 172.72 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 172.72 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 172.72 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "1b7d22b0-fdcc-f1f6-3224-d95c08be42f7")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP739")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 172.72 127 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "1f46e501-83bb-5ac5-dac2-1c49b440ce9b")
-		(property "Reference" "TP740"
-			(at 167.656 126.025 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "FPGA_DONE"
-			(at 167.656 127.975 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 172.72 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 172.72 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 172.72 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "691cf8da-1c60-23a9-7d54-de4e56922c6b")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP740")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 172.72 134.62 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "1c38ca32-5aac-9fdf-686f-bc3cbd2e60c0")
-		(property "Reference" "TP741"
-			(at 167.656 133.645 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "FPGA_READY"
-			(at 167.656 135.595 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 172.72 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 172.72 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 172.72 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 172.72 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b4190f18-6637-cc8d-be65-c760ed80eed1")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP741")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 238.76 96.52 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "ff05e803-e23e-02b0-7fde-b09e1854f6c4")
-		(property "Reference" "TP742"
-			(at 233.696 95.545 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "FPGA_RECONFIG_N"
-			(at 233.696 97.495 270)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 238.76 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 238.76 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 238.76 96.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5324,8 +3956,8 @@
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced no)
-		(uuid "0a2ab37e-ba7b-4ea9-0937-25a1631a141c")
-		(property "Reference" "TP743"
+		(uuid "6337cff8-43b3-17bc-76ee-24817f9437cf")
+		(property "Reference" "TP745"
 			(at 128.762 150.663 0)
 			(effects
 				(font
@@ -5343,7 +3975,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
 			(at 127 154.94 0)
 			(effects
 				(font
@@ -5372,158 +4004,6 @@
 		)
 		(property "LCSC" ""
 			(at 127 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ceb2733a-40d5-0d7a-38a3-d97cf1a9d48d")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP743")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 139.7 154.94 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "96d7ba1c-fc66-c51d-86c0-58b52cffc11c")
-		(property "Reference" "TP744"
-			(at 141.462 150.663 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 141.462 152.613 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 139.7 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 139.7 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 139.7 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4ba8e682-52b7-0272-4ed9-bb5c038ce633")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "TP744")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 152.4 154.94 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "6337cff8-43b3-17bc-76ee-24817f9437cf")
-		(property "Reference" "TP745"
-			(at 154.162 150.663 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "GND"
-			(at 154.162 152.613 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 152.4 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 152.4 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
-			(at 152.4 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5545,7 +4025,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 165.1 154.94 0)
+		(at 139.7 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5554,7 +4034,7 @@
 		(fields_autoplaced no)
 		(uuid "c377f457-cf6b-3fdf-4cbe-6c63caed520e")
 		(property "Reference" "TP746"
-			(at 166.862 150.663 0)
+			(at 141.462 150.663 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5563,7 +4043,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 166.862 152.613 0)
+			(at 141.462 152.613 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5571,8 +4051,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 165.1 154.94 0)
+		(property "Footprint" "usbc_sfp:TestPoint_Pad_D0.6mm"
+			(at 139.7 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5581,7 +4061,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 154.94 0)
+			(at 139.7 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5590,7 +4070,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 165.1 154.94 0)
+			(at 139.7 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5599,7 +4079,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 165.1 154.94 0)
+			(at 139.7 154.94 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5621,7 +4101,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 177.8 152.4 0)
+		(at 152.4 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5630,7 +4110,7 @@
 		(fields_autoplaced no)
 		(uuid "0b33e250-cc02-c314-6930-55db7600e39c")
 		(property "Reference" "H701"
-			(at 180.07 150.155 0)
+			(at 154.67 150.155 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5639,7 +4119,7 @@
 			)
 		)
 		(property "Value" "M2"
-			(at 180.07 152.105 0)
+			(at 154.67 152.105 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5647,8 +4127,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad"
-			(at 177.8 152.4 0)
+		(property "Footprint" "usbc_sfp:MountingHole_2.2mm_M2_Pad3.8mm"
+			(at 152.4 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5657,7 +4137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 177.8 152.4 0)
+			(at 152.4 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5666,7 +4146,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 177.8 152.4 0)
+			(at 152.4 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5675,7 +4155,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 177.8 152.4 0)
+			(at 152.4 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5697,7 +4177,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
-		(at 190.5 152.4 0)
+		(at 165.1 152.4 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5706,7 +4186,7 @@
 		(fields_autoplaced no)
 		(uuid "2da2f9d9-776c-ded8-1283-26884daeb8a6")
 		(property "Reference" "H702"
-			(at 192.77 150.155 0)
+			(at 167.37 150.155 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5715,7 +4195,7 @@
 			)
 		)
 		(property "Value" "M2"
-			(at 192.77 152.105 0)
+			(at 167.37 152.105 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5723,8 +4203,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2_Pad"
-			(at 190.5 152.4 0)
+		(property "Footprint" "usbc_sfp:MountingHole_2.2mm_M2_Pad3.8mm"
+			(at 165.1 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5733,7 +4213,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 190.5 152.4 0)
+			(at 165.1 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5742,7 +4222,7 @@
 			)
 		)
 		(property "Description" "Mounting Hole with connection"
-			(at 190.5 152.4 0)
+			(at 165.1 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5751,7 +4231,7 @@
 			)
 		)
 		(property "LCSC" ""
-			(at 190.5 152.4 0)
+			(at 165.1 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7759,140 +6239,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:GND")
-		(at 177.8 154.94 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "38c6caa0-ff7d-abdf-1c72-77bd49b79689")
-		(property "Reference" "#PWR07030"
-			(at 177.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 177.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 177.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 177.8 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "29930c3e-1bb6-68d9-442f-5219c1392c16")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "#PWR07030")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 190.5 154.94 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(dnp no)
-		(fields_autoplaced no)
-		(uuid "eb2b26e4-2594-b986-18ff-65e7a7c89ee8")
-		(property "Reference" "#PWR07031"
-			(at 190.5 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 190.5 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" ""
-			(at 190.5 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 190.5 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 190.5 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "48758ea6-dc25-2bda-8f05-de60e4dd01f0")
-		)
-		(instances
-			(project "daughterboard"
-				(path "/a545848f-037f-782a-a10e-c6d3a05d48a3/830ff091-c410-0d4b-d397-3dc95a6b9bdd"
-					(reference "#PWR07031")
-					(unit 1)
-				)
-			)
-		)
-	)
 	(wire
 		(pts
 			(xy 40.64 96.52)
@@ -7906,204 +6252,6 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 104.14)
-			(xy 43.18 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "65f15805-5b1f-c378-2e19-815d50f7ae5f")
-	)
-	(wire
-		(pts
-			(xy 40.64 111.76)
-			(xy 43.18 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b93c48b-df0f-991f-d962-203e2a7142cb")
-	)
-	(wire
-		(pts
-			(xy 40.64 119.38)
-			(xy 43.18 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e8bb5b5c-3da6-d08b-8817-015e2c8eba8b")
-	)
-	(wire
-		(pts
-			(xy 40.64 127)
-			(xy 43.18 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8655987-2ca6-94fb-3e61-14a726d19995")
-	)
-	(wire
-		(pts
-			(xy 40.64 134.62)
-			(xy 43.18 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1eedf306-ddb8-5fb1-1ee0-c1e11d03b29f")
-	)
-	(wire
-		(pts
-			(xy 106.68 96.52)
-			(xy 109.22 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cbde8a4-06fe-c33c-1e5b-f347d005bffc")
-	)
-	(wire
-		(pts
-			(xy 106.68 104.14)
-			(xy 109.22 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0540713-6574-df1f-cdf5-b22c3489b8e6")
-	)
-	(wire
-		(pts
-			(xy 106.68 111.76)
-			(xy 109.22 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ee34cc50-56f9-073a-65d2-03a2b5efc058")
-	)
-	(wire
-		(pts
-			(xy 106.68 119.38)
-			(xy 109.22 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d086230d-156d-77b4-1896-e8980046bc58")
-	)
-	(wire
-		(pts
-			(xy 106.68 127)
-			(xy 109.22 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2e4d5af-0f46-a7f4-f7df-642c5f802d56")
-	)
-	(wire
-		(pts
-			(xy 106.68 134.62)
-			(xy 109.22 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d36432c3-b0a1-e5a6-e1a0-9e385520bdc7")
-	)
-	(wire
-		(pts
-			(xy 172.72 96.52)
-			(xy 175.26 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "110c30e9-6b08-1e5e-ebc3-35097e74ef20")
-	)
-	(wire
-		(pts
-			(xy 172.72 104.14)
-			(xy 175.26 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "024780a9-2f6d-5fcf-2cc9-9d441fee218b")
-	)
-	(wire
-		(pts
-			(xy 172.72 111.76)
-			(xy 175.26 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f61851c-e9fa-f924-be6d-c440bc7dc0a5")
-	)
-	(wire
-		(pts
-			(xy 172.72 119.38)
-			(xy 175.26 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a7bb391-9a10-833f-62e5-7ddbdb8f3e09")
-	)
-	(wire
-		(pts
-			(xy 172.72 127)
-			(xy 175.26 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "385b4c53-5f05-60ce-eef9-d824bb5a258c")
-	)
-	(wire
-		(pts
-			(xy 172.72 134.62)
-			(xy 175.26 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "653309d0-e1d8-15fc-79ab-faf94f694ec1")
-	)
-	(wire
-		(pts
-			(xy 238.76 96.52)
-			(xy 241.3 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a01f87f2-6345-00f1-fa9d-c56f6b6aeceb")
-	)
-	(wire
-		(pts
 			(xy 35.56 152.4)
 			(xy 35.56 154.94)
 		)
@@ -8111,7 +6259,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2f429b86-c027-5a92-7392-ed8ee0ec0c2c")
+		(uuid "65f15805-5b1f-c378-2e19-815d50f7ae5f")
 	)
 	(wire
 		(pts
@@ -8122,7 +6270,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9772bb1e-9afa-46d0-9fd3-9d4a23ba7a04")
+		(uuid "7b93c48b-df0f-991f-d962-203e2a7142cb")
 	)
 	(wire
 		(pts
@@ -8133,7 +6281,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cd7f29da-fdd4-74ac-01c3-cb249133771f")
+		(uuid "e8bb5b5c-3da6-d08b-8817-015e2c8eba8b")
 	)
 	(wire
 		(pts
@@ -8144,7 +6292,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "93c3b6ad-5b1d-5244-6027-06f7293c7e08")
+		(uuid "c8655987-2ca6-94fb-3e61-14a726d19995")
 	)
 	(wire
 		(pts
@@ -8155,7 +6303,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "09a90e8c-41d9-6d4f-8dad-430ba1b05dd9")
+		(uuid "1eedf306-ddb8-5fb1-1ee0-c1e11d03b29f")
 	)
 	(wire
 		(pts
@@ -8166,7 +6314,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ed1c1599-bca0-5250-e931-e396a997ae3e")
+		(uuid "5cbde8a4-06fe-c33c-1e5b-f347d005bffc")
 	)
 	(wire
 		(pts
@@ -8177,7 +6325,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "79558078-1289-3e43-2ef0-fc57878e0dc7")
+		(uuid "d0540713-6574-df1f-cdf5-b22c3489b8e6")
 	)
 	(wire
 		(pts
@@ -8188,7 +6336,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "180b9c6e-0bec-652b-5bd0-e65b160c347c")
+		(uuid "ee34cc50-56f9-073a-65d2-03a2b5efc058")
 	)
 	(wire
 		(pts
@@ -8199,7 +6347,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c9821a91-68d6-9aca-bc76-a7b2b421e522")
+		(uuid "d086230d-156d-77b4-1896-e8980046bc58")
 	)
 	(wire
 		(pts
@@ -8210,7 +6358,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78cae013-5687-d990-fb75-550405aaaa2c")
+		(uuid "c2e4d5af-0f46-a7f4-f7df-642c5f802d56")
 	)
 	(wire
 		(pts
@@ -8221,7 +6369,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "053700dd-d437-e9ab-9758-e3c2e6686180")
+		(uuid "d36432c3-b0a1-e5a6-e1a0-9e385520bdc7")
 	)
 	(wire
 		(pts
@@ -8232,7 +6380,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ae1a7342-9c1d-6f94-d2fb-d9d8c2defed7")
+		(uuid "110c30e9-6b08-1e5e-ebc3-35097e74ef20")
 	)
 	(wire
 		(pts
@@ -8243,7 +6391,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78200e10-7aff-05c3-ff41-098211c93ed3")
+		(uuid "024780a9-2f6d-5fcf-2cc9-9d441fee218b")
 	)
 	(wire
 		(pts
@@ -8254,7 +6402,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0f64f66f-fa80-f3ce-2e57-685a476c1326")
+		(uuid "8f61851c-e9fa-f924-be6d-c440bc7dc0a5")
 	)
 	(wire
 		(pts
@@ -8265,7 +6413,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "69cc3e3f-ab00-54ec-2c8d-c8287196f97e")
+		(uuid "1a7bb391-9a10-833f-62e5-7ddbdb8f3e09")
 	)
 	(wire
 		(pts
@@ -8276,7 +6424,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c0aa0da2-bb1c-930d-b05c-f21dd55cd726")
+		(uuid "385b4c53-5f05-60ce-eef9-d824bb5a258c")
 	)
 	(wire
 		(pts
@@ -8287,7 +6435,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2a515245-ebac-5b0d-a61c-4baf152f54be")
+		(uuid "653309d0-e1d8-15fc-79ab-faf94f694ec1")
 	)
 	(wire
 		(pts
@@ -8298,7 +6446,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0b4fdc90-0847-1e6a-a410-6f9aa79ce0aa")
+		(uuid "a01f87f2-6345-00f1-fa9d-c56f6b6aeceb")
 	)
 	(wire
 		(pts
@@ -8309,9 +6457,9 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e54a6ed8-c21d-ef5d-7445-b4785de772b4")
+		(uuid "2f429b86-c027-5a92-7392-ed8ee0ec0c2c")
 	)
-	(global_label "PWR_PG"
+	(global_label "FPGA_RECONFIG_N"
 		(shape passive)
 		(at 43.18 96.52 0)
 		(fields_autoplaced yes)
@@ -8332,384 +6480,6 @@
 			)
 		)
 	)
-	(global_label "PWR_EN_AUX"
-		(shape passive)
-		(at 43.18 104.14 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c0571107-016f-6542-e1e3-14034bf3ce3d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "PWR_EN_CORE"
-		(shape passive)
-		(at 43.18 111.76 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b84b5d53-efa7-b925-b014-60d13ed67e55")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "PWR_EN_SFP"
-		(shape passive)
-		(at 43.18 119.38 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c97fa1e6-68b0-56f7-bc9d-6012086aaffa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "FPGA_UART_TX"
-		(shape passive)
-		(at 43.18 127 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cb319a68-82bf-4b8b-1ee8-da23635b4a87")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "FPGA_UART_RX"
-		(shape passive)
-		(at 43.18 134.62 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "73156e1b-8510-f760-2131-be34cc9b3da3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "FPGA_IRQ_N"
-		(shape passive)
-		(at 109.22 96.52 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a81ee664-7678-27b4-7461-6ed0ef29043d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "USB_LANE_SEL"
-		(shape passive)
-		(at 109.22 104.14 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dac689d0-7fbc-c33d-26de-07908f62e383")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_SDA"
-		(shape passive)
-		(at 109.22 111.76 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c1c0d8dc-6630-de2c-b25e-ae67c492ce17")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_SCL"
-		(shape passive)
-		(at 109.22 119.38 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ad8c2e08-c77f-ec5f-e978-9e82166a057d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_MOD_ABS"
-		(shape passive)
-		(at 109.22 127 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a45ed447-d1b6-341b-59a4-9dea6647d380")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_TX_FAULT"
-		(shape passive)
-		(at 109.22 134.62 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "44a9bd95-6d2d-af37-b6ff-61f38cb2f102")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 109.22 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_RX_LOS"
-		(shape passive)
-		(at 175.26 96.52 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3d573952-ce2f-11e2-51db-441aa702e195")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_TX_DISABLE"
-		(shape passive)
-		(at 175.26 104.14 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "64fdbcf4-a58c-8bb9-4b73-7570e4ac2935")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_RS0"
-		(shape passive)
-		(at 175.26 111.76 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d3e2d3db-9892-ee45-31d2-48cfa9d2cbe9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SFP_RS1"
-		(shape passive)
-		(at 175.26 119.38 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e48b1770-2d6c-7eb2-3342-02b5825ac2fb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "FPGA_DONE"
-		(shape passive)
-		(at 175.26 127 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "80f716ac-def2-770f-559d-44901622d670")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 127 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "FPGA_READY"
-		(shape passive)
-		(at 175.26 134.62 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1445ca7b-b75a-f1ad-97d4-990e1938db8c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 134.62 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "FPGA_RECONFIG_N"
-		(shape passive)
-		(at 241.3 96.52 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c34734ee-2cf7-5b73-5a96-d41e1a00fb3d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 241.3 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
 	(label "LED_PWR_A"
 		(at 35.56 165.1 180)
 		(fields_autoplaced yes)
@@ -8719,7 +6489,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "5cd9b465-bc8c-2fd5-5585-57b6ce3de388")
+		(uuid "55dc186b-0ea4-5ec0-8190-40f876866d1e")
 	)
 	(global_label "LED_STATUS"
 		(shape passive)
@@ -8731,7 +6501,7 @@
 			)
 			(justify right)
 		)
-		(uuid "2c575e71-9c3d-1aba-9e59-f4b46c7c85d9")
+		(uuid "b84b5d53-efa7-b925-b014-60d13ed67e55")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 55.88 152.4 0)
 			(effects
@@ -8751,7 +6521,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "00c67c81-8302-666d-438d-08dc83909ff8")
+		(uuid "cab52f9d-9275-2ad5-943a-ea2888573812")
 	)
 	(global_label "LED_LINK_FPGA"
 		(shape passive)
@@ -8763,7 +6533,7 @@
 			)
 			(justify right)
 		)
-		(uuid "b4b8273a-31e0-02b3-f01d-0b45db33dedf")
+		(uuid "cb319a68-82bf-4b8b-1ee8-da23635b4a87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 78.74 152.4 0)
 			(effects
@@ -8783,7 +6553,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "76277449-1955-4725-fc99-a232a1859e3c")
+		(uuid "59bffca3-cf09-bd58-4090-ad42c1bcc40e")
 	)
 	(global_label "LED_ACT_FPGA"
 		(shape passive)
@@ -8795,7 +6565,7 @@
 			)
 			(justify right)
 		)
-		(uuid "f573a653-4666-c8bc-eb0b-44f30ef92539")
+		(uuid "a81ee664-7678-27b4-7461-6ed0ef29043d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 101.6 152.4 0)
 			(effects
@@ -8815,7 +6585,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "eaaa6fd0-7c25-1086-c130-e7498452b512")
+		(uuid "86f5f65c-36af-29ce-bd01-2414da070014")
 	)
 	(text "Rail test points: both sides of every 0R link, VBUS, SFP rails"
 		(exclude_from_sim no)
@@ -8829,18 +6599,6 @@
 		)
 		(uuid "308d7e47-5898-6974-a838-da82a5d5598b")
 	)
-	(text "Signal test points: enables / PG, FPGA UART + config, CC sense, SFP sideband"
-		(exclude_from_sim no)
-		(at 16.51 87.63 0)
-		(effects
-			(font
-				(size 1.8 1.8)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "664b9caa-54b3-03d8-e0d6-b7b685ca3890")
-	)
 	(text "Status LEDs (KT-0603R, 1k, <= 2 mA)"
 		(exclude_from_sim no)
 		(at 16.51 143.51 0)
@@ -8851,7 +6609,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "a7f00979-e51b-8287-8bc9-0bb95ded22d8")
+		(uuid "664b9caa-54b3-03d8-e0d6-b7b685ca3890")
 	)
 	(text "Scope GND pads, M2 holes"
 		(exclude_from_sim no)
@@ -8863,9 +6621,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "f79ee969-cd7d-47b3-a7cc-cf2bb22f6d53")
+		(uuid "a7f00979-e51b-8287-8bc9-0bb95ded22d8")
 	)
-	(text "- Test points (TestPoint_Pad_D1.0mm) on every rail on both sides of its 0R isolation"
+	(text "- Test points (0.6 mm pads) on every rail on both sides of its 0R isolation link. The"
 		(exclude_from_sim no)
 		(at 204.47 146.74 0)
 		(effects
@@ -8874,9 +6632,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "3a716ffa-8cb3-25a7-e38b-d7abf0850d7f")
+		(uuid "f79ee969-cd7d-47b3-a7cc-cf2bb22f6d53")
 	)
-	(text "link, PG/enables, FPGA UART/IRQ, CC sense, SFP sideband and FPGA config status. LEDs"
+	(text "signal test points are on the mainboard (sheet bringup_main), where the same nets"
 		(exclude_from_sim no)
 		(at 204.47 148.34 0)
 		(effects
@@ -8885,9 +6643,9 @@
 			)
 			(justify left top)
 		)
-		(uuid "42bfb7a3-b756-2c3c-c6fd-775b5672fdc5")
+		(uuid "3a716ffa-8cb3-25a7-e38b-d7abf0850d7f")
 	)
-	(text "<= 2 mA (KT-0603R VF 1.8-2.4 V, 1k)."
+	(text "arrive through J402. LEDs <= 2 mA (KT-0603R VF 1.8-2.4 V, 1k)."
 		(exclude_from_sim no)
 		(at 204.47 149.94 0)
 		(effects
@@ -8896,7 +6654,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "f03689df-35ef-73ca-cf26-77b314888584")
+		(uuid "42bfb7a3-b756-2c3c-c6fd-775b5672fdc5")
 	)
 	(text "Bring-up"
 		(exclude_from_sim no)
@@ -8908,7 +6666,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "0ff4283d-fd1e-5e96-3e98-2b380ad40b29")
+		(uuid "f03689df-35ef-73ca-cf26-77b314888584")
 	)
 	(rectangle
 		(start 15.24 15.24)
@@ -8924,19 +6682,6 @@
 		(uuid "1993e135-d83e-ed45-a641-e2ad67d2d559")
 	)
 	(rectangle
-		(start 15.24 86.36)
-		(end 279.4 139.7)
-		(stroke
-			(width 0.254)
-			(type dash)
-			(color 0 80 132 1)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "4195ca5d-3018-b699-5b75-58f07bd550a7")
-	)
-	(rectangle
 		(start 15.24 142.24)
 		(end 119.38 186.69)
 		(stroke
@@ -8947,7 +6692,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "a1df8ab9-c8a8-c255-cac8-83e4182c44a5")
+		(uuid "4195ca5d-3018-b699-5b75-58f07bd550a7")
 	)
 	(rectangle
 		(start 121.92 142.24)
@@ -8960,7 +6705,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "ebacd460-cf00-329b-341b-38b15fe0756a")
+		(uuid "a1df8ab9-c8a8-c255-cac8-83e4182c44a5")
 	)
 	(rectangle
 		(start 203.2 142.24)
@@ -8973,7 +6718,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "d500b25a-557f-4dd7-da12-4967e6e4f2c8")
+		(uuid "ebacd460-cf00-329b-341b-38b15fe0756a")
 	)
 	(embedded_fonts no)
 )

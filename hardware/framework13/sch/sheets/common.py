@@ -20,6 +20,7 @@ from netlist_model import NC, Part, Sheet  # noqa: E402
 FPGA_LIB_ID = "gw5at:GW5AT-LV15MG132C1_I0"
 FPGA_REF = "U1"
 FP_TP = "TestPoint:TestPoint_Pad_D1.0mm"
+FP_TP_SMALL = "usbc_sfp:TestPoint_Pad_D0.6mm"   # daughterboard: 1 mm pads do not fit
 FP_TC2050 = "Connector:Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical"
 
 
@@ -75,7 +76,8 @@ class Builder:
 
     def TP(self, net, note=""):
         return self.add(Part(self.ref("TP"), "Connector:TestPoint", net,
-                             {"Footprint": FP_TP, "LCSC": ""}, {"1": net}, note=note))
+                             {"Footprint": FP_TP_SMALL if self.sheet.name in ("bringup", "fpga_serdes_clk") else FP_TP,
+                              "LCSC": ""}, {"1": net}, note=note))
 
     def note(self, text):
         self.sheet.notes.append(text)

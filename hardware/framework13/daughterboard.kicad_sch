@@ -470,7 +470,7 @@
 		)
 		(uuid "6f30b853-122a-461c-5c3e-809b65874a48")
 	)
-	(text "sides of each 0R link) and signal;"
+	(text "sides of each 0R link);"
 		(exclude_from_sim no)
 		(at 198.12 135.89 0)
 		(effects

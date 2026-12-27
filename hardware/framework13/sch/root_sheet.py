@@ -14,6 +14,7 @@ BOXES = {
     "bringup":         (195.58, 129.54, 66.04, 30.48),
     "usbc_front":      (25.4, 33.02, 101.6, 45.72),
     "mgmt":            (152.4, 33.02, 101.6, 45.72),
+    "bringup_main":    (25.4, 96.52, 101.6, 30.48),
 }
 
 BLURB = {
@@ -27,7 +28,8 @@ BLURB = {
     "sfp": ["SFP+ host (SFF-8431 rev 4.1)", "HCTL HC-SFP-20P + HC-SFP-01L cage", "VccT/VccR switch + Fig 56 filters",
             "sideband pull-ups, RS0/RS1 1k"],
     "fpga_core": ["MSPI config flash (shared), straps", "JTAG, bank-1 IO, MIPI (unused)"],
-    "bringup": ["Test points on every rail (both", "sides of each 0R link) and signal;", "LEDs, M2 mounting holes"],
+    "bringup": ["Test points on every rail (both", "sides of each 0R link);", "LEDs, M2 mounting holes"],
+    "bringup_main": ["Signal test points"],
     "usbc_front": ["USB-C plug (Molex 105444), lane0 only", "Rd 5.1k + CC sense, VBUS TVS + 2 A bead",
                    "USB 2.0 ESD + 27R, SS ESD", "DF40 connector to the daughterboard"],
     "mgmt": ["RP2040 management MCU", "12 MHz crystal, QSPI boot flash", "SWD (TC2050) + FPGA JTAG (TC2030)",
