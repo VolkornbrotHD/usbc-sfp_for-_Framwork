@@ -69,3 +69,16 @@ Add `--json` for machine output, `--serial S` with several boards attached, `--m
 ## Licences
 
 Hardware CERN-OHL-S-2.0. Gateware, firmware, software and scripts MIT. Third-party code keeps its own licence: `THIRD_PARTY.md`.
+
+## Modification notice (2026-12-28)
+
+This repository is a modified fork, dated 2026-12-28, of the upstream project by nicko170:
+
+- Upstream source: https://github.com/nicko170/usbc-sfp (original author: nicko170)
+- Source of this fork: https://github.com/VolkornbrotHD/usbc-sfp_for-_Framwork
+
+The design is untested. It has not been built, measured or verified on hardware, and it comes with no warranty, as stated in the licences (`LICENSE`, `LICENSES/CERN-OHL-S-2.0.txt`).
+
+This project is not affiliated with, sponsored by or endorsed by Framework Computer Inc.
+
+The changes in this fork were mainly made by AI: Claude, by Anthropic.
