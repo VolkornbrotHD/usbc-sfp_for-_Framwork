@@ -1,0 +1,12 @@
+# regenerated on every build/test (timestamped)
+generated/opensfp_rev2.net
+generated/erc.rpt
+pcb/freerouting/
+pcb/octorouted.json.ckpt
+pcb/octorouted.json.stop
+
+# working files
+layout/*.net
+__pycache__/
+*.kicad_prl
+fp-info-cache
