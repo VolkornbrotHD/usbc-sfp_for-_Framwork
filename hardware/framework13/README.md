@@ -40,7 +40,7 @@ The daughterboard is very full, so wiring it may still need parts to move. The U
 
 ## Still to check
 - 5 Gbit/s USB through the DF40 connector. Its contacts carry 0.3 A each. VBUS has 8 of them, so 2.4 A.
-- How far the plug sticks out. By calculation the tip is about 7 mm past the end of the card.
+- The enclosure is in `mechanical/`, with its own list of open points.
 - The HCTL parts against their own drawings.
 
 ## Rebuilding

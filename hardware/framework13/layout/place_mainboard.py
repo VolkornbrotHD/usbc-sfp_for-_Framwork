@@ -1,12 +1,12 @@
 """Placement of the mainboard, no wiring. OVERWRITES ../mainboard/mainboard.kicad_pcb.
-Outline, screw holes, tongue and height limits are those of leia's SFP-Framwork-13 mainboard, unchanged.
+Outline, screw holes, tongue and height limits are those of leia's SFP-Framwork-13 mainboard, except the plug's position.
 F = top (faces the card lid and the daughterboard), B = underside."""
 import sys,re
 from board_tools import *
 OUT=ROOT+'/mainboard/mainboard.kicad_pcb'
-E=1.5;yt=-19.4;y0=1.6;ys=28.5
-OUTL=[(2+E,y0),(9,y0),(9,yt+E),(9+E,yt),(21-E,yt),(21,yt+E),(21,y0),(28-E,y0),(28,y0+E),(28,26.9-E),(28-E,26.9),(23.9,26.9),(23.9,30.4-E),(23.9-E,30.4),(19.7,30.4),(19.7,ys),
- (18.05,ys),(18.05,ys+.96),(11.95,ys+.96),(11.95,ys),(10.3,ys),(10.3,30.4),(6.1+E,30.4),(6.1,30.4-E),(6.1,26.9),(2+E,26.9),(2,26.9-E),(2,y0+E)]
+E=1.5;yt=-19.4;y0=1.6;ys=28.0   # plug 0.5 mm further in than on SFP-Framwork-13, as on Framework's own card; its cut-out 10 mm wide, as there
+OUTL=[(2+E,y0),(9,y0),(9,yt+E),(9+E,yt),(21-E,yt),(21,yt+E),(21,y0),(28-E,y0),(28,y0+E),(28,26.9-E),(28-E,26.9),(23.9,26.9),(23.9,30.4-E),(23.9-E,30.4),(20,30.4),(20,ys),
+ (18.05,ys),(18.05,ys+.96),(11.95,ys+.96),(11.95,ys),(10,ys),(10,30.4),(6.1+E,30.4),(6.1,30.4-E),(6.1,26.9),(2+E,26.9),(2,26.9-E),(2,y0+E)]
 s=Layout(ROOT+'/layout/mainboard.net',{'usbc_sfp':ROOT+'/lib/usbc_sfp.pretty'},OUTL,.8,4)
 for i,(x,y) in enumerate([(4.1,14.5),(25.9,8.5),(25.9,23.8)]):
     s.hole('H%d'%(i+1),x,y,2.2);s.keepout('F',x-2.4,y-2.4,x+2.4,y+2.4,why='screw head')
@@ -15,8 +15,8 @@ s.keepout('FB',8,-25,22,1.65,why='tongue')
 s.keepout('F',0,-30,30,40,1.4,'card lid')
 for x0,y0_,x1,y1 in ((1,7.9,3.25,22.1),(26.75,6.1,29,27.2),(1,11.9,6.6,17.1),(23.8,6.1,29,11),(24,21.3,29,27.2),(9.9,11.9,20.1,22.1)):s.keepout('B',x0,y0_,x1,y1,why='tub support')
 s.keepout('B',0,26.9,30,31,1.4,'plug end floor')
-s.keepout('FB',10.6,26.2,19.4,30,why='USB-C plug')
-s.put('J401',15,28.5,0,'F')
+s.keepout('FB',10.6,25.7,19.4,30,why='USB-C plug')
+s.put('J401',15,ys,0,'F')
 s.put('J402',15,-11.55,90,'F')
 if s.padpos('J402','1')[0][1]>s.padpos('J402','59')[0][1]:s.put('J402',15,-11.55,270,'F')
 P=s.parts;near=lambda r,*t:s.target.setdefault(r,[]).extend(t)

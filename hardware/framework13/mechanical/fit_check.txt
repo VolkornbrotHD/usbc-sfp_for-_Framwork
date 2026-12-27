@@ -1,0 +1,34 @@
+Tub        valid=True solids=1 volume=12303 mm3 (33.2 g aluminium)
+Card_lid   valid=True solids=1 volume=812 mm3 (2.2 g aluminium)
+Outer_lid  valid=True solids=1 volume=1681 mm3 (4.5 g aluminium)
+MB outline: enclosure and KiCad corners differ by at most 0.000 mm, thickness 0.80
+DB outline: enclosure and KiCad corners differ by at most 0.000 mm, thickness 1.60
+outer lid flap is 2.00 mm behind the HCTL cage; Amphenol U77-A111x is 0.28 mm longer
+lower mainboard into tub, worst overlap 0.0000 mm3
+lower daughterboard onto mainboard, worst overlap 0.0000 mm3
+lower card lid, worst overlap 0.0000 mm3
+lower outer lid, worst overlap 0.0000 mm3
+gap PCB_main           Tub        0.00 mm
+gap PCB_daughter       Tub        0.00 mm
+gap SFP_cage           Tub        0.32 mm
+gap SFP_cage           Outer_lid  0.30 mm
+gap SFP_cage_posts     Tub        0.90 mm
+gap DB_U1              Tub        0.30 mm
+gap MB_U602            Tub        0.30 mm
+gap J401_USB_C_plug    Tub        0.05 mm
+gap J401_USB_C_plug    Card_lid   0.43 mm
+gap Card_lid           Tub        0.00 mm
+gap Outer_lid          Card_lid   0.05 mm
+gap SFP_cage_posts     PCB_main   0.27 mm
+gap SFP_cage_posts     J402_P401_connector 0.80 mm
+gap PCB_daughter       Card_lid   0.50 mm
+gap PCB_daughter       Outer_lid  0.30 mm
+gap Screws_main_M2x3   Card_lid   0.35 mm
+gap Screws_daughter_M2x4 SFP_cage   2.10 mm
+CLOSE DB_R108  Tub                  0.17 mm
+CLOSE MB_U602  Tub                  0.19 mm
+CLOSE DB_R106  Tub                  0.19 mm
+CLOSE DB_C313  J402_P401_connector  0.30 mm
+CLOSE DB_U1    Tub                  0.30 mm
+daughterboard 1.6 mm, connector 1.5 mm: board 5.35 to 6.95, screw tips at 2.95, tub bottom at -1.00
+tub 30.0 x 83.7 mm, total height with lid 18.95 mm, slot part 30.0 mm wide
