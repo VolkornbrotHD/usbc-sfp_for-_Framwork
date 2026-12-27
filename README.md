@@ -70,15 +70,31 @@ Add `--json` for machine output, `--serial S` with several boards attached, `--m
 
 Hardware CERN-OHL-S-2.0. Gateware, firmware, software and scripts MIT. Third-party code keeps its own licence: `THIRD_PARTY.md`.
 
+Licence texts:
+
+- `LICENSE`: scope split and MIT text
+- `LICENSES/CERN-OHL-S-2.0.txt`: CERN-OHL-S-2.0, full text
+- `LICENSES/BSD-2-Clause.txt`: for `fpga/rev2/ip/usb3_dpp.py` and `fpga/rev2/ip/usb3_coding.py`
+- `LICENSES/BSD-3-Clause.txt`: for `firmware/rp2040/pico_sdk_import.cmake`
+
 ## Modification notice (2026-12-28)
 
 This repository is a modified fork, dated 2026-12-28, of the upstream project by nicko170:
 
 - Upstream source: https://github.com/nicko170/usbc-sfp (original author: nicko170)
 - Source of this fork: https://github.com/VolkornbrotHD/usbc-sfp_for-_Framwork
+- Copyright: the upstream copyright lines in `LICENSE` and in the file headers are unchanged. Changes in this fork: Copyright (c) 2026 VolkornbrotHD
 
 The design is untested. It has not been built, measured or verified on hardware, and it comes with no warranty, as stated in the licences (`LICENSE`, `LICENSES/CERN-OHL-S-2.0.txt`).
 
 This project is not affiliated with, sponsored by or endorsed by Framework Computer Inc.
 
 The changes in this fork were mainly made by AI: Claude, by Anthropic.
+
+## Source location for anyone passing on boards
+
+Boards built from these designs are covered by CERN-OHL-S-2.0. Anyone passing on boards should keep this reference with the product: the source is at https://github.com/VolkornbrotHD/usbc-sfp_for-_Framwork (fork), and upstream at https://github.com/nicko170/usbc-sfp.
+
+## Credits: Framework Expansion Card
+
+The board outline inside the laptop follows Framework's `ExpansionCard.scad` (Parametric Expansion Card, (c) 2021 by Nirav Patel at Framework Computer LLC), which is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: https://github.com/FrameworkComputer/ExpansionCards (`Mechanical/OpenSCAD/ExpansionCard.scad`), licence: https://github.com/FrameworkComputer/ExpansionCards/blob/main/LICENSE. This fork's outline is modified from that file. No copy of the Framework file is included in this repository.
