@@ -13,7 +13,7 @@ The case is the one from [SFP-Framwork-13](https://github.com/VolkornbrotHD/SFP-
 ## Checked by the script (`fit_check.txt`)
 - No overlaps, and both boards and both lids can be lowered into place.
 - Smallest gaps: plug to tub 0.05 mm, card lid to outer lid 0.05 mm, small resistors to tub 0.17 mm, FPGA to its heat block 0.30 mm for the thermal pad.
-- `check_tool_reach.py`: a 3 mm end mill reaches everything from above and below except the tapped holes.
+- `check_tool_reach.py`: a 3 mm end mill reaches everything from above and below except the tapped holes and two corners 0.19 mm high behind the plug, where nothing sits.
 
 ## Still to check
 - The plug's rear body: its size comes from Framework's cut-out and is not measured on a real plug.
