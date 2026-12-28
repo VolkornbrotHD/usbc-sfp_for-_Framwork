@@ -22,7 +22,7 @@ The outline inside the laptop, the screw holes, the height limits and the choice
 
 ## Still to check
 - **Cage on a 0.8 mm board.** HCTL asks for at least 1.57 mm, but the USB-C plug needs 0.8 mm. It can be soldered, the pins stick out about 2.2 mm, and the case has to take the force of plugging in a module. That is a judgement, not a test.
-- **Layer stack.** JLCPCB's calculator offers a 6-layer 0.8 mm board, JLC060811-3313 (checked on 28 December 2026, price not checked). The wiring is planned for JLC06081H-2313, which we have only seen in a May 2025 copy of their data. Check that one before ordering.
+- **Layer stack.** JLC060811-3313, 6 layers, 0.8 mm. JLCPCB's calculator offers it (checked on 28 December 2026). The price is not checked.
 - The HCTL footprints against their own drawings.
 
 ## Rebuilding
