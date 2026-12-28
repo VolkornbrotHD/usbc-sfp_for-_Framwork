@@ -35,8 +35,8 @@ def run(dut, scenario):
     run_simulation(dut, [scenario(), mon()])
     return trace
 
-def selector():
-    return LaneSelector(CLK, window=200e-6, min_bursts=8, hold=2000e-6, reset_time=4e-6)
+def selector(**kwargs):
+    return LaneSelector(CLK, window=200e-6, min_bursts=8, hold=2000e-6, reset_time=4e-6, **kwargs)
 
 class TestLaneSelector(unittest.TestCase):
     def test_stays_on_lane0_with_host_on_lane0(self):
@@ -99,7 +99,51 @@ class TestLaneSelector(unittest.TestCase):
         self.assertEqual(t["sel"][1900], 0)
         self.assertEqual(t["sel"][-1], 0)
 
+class TestFixedLane(unittest.TestCase):
+    """Framework card: lane 1 is an open input, only lane 0 is wired."""
+    def noise(self, dut, cycles):
+        # Open lane 1: irregular activity, lane 0 silent.
+        x = 0x5a5
+        for _ in range(cycles):
+            x = (x >> 1) ^ (0xb400 if x & 1 else 0)
+            yield dut.act1.eq(x & 1)
+            yield
+        yield dut.act1.eq(0)
+
+    def test_noise_on_open_lane1(self):
+        # The automatic selector leaves lane 0 (the reason for fixed=0) ...
+        auto = selector()
+        t = run(auto, lambda: self.noise(auto, 3000))
+        self.assertEqual(t["sel"][-1], 1)
+        # ... the fixed one never does, and never resets the PHY.
+        card = selector(fixed=0)
+        t = run(card, lambda: self.noise(card, 3000))
+        self.assertEqual((t["switches"], t["reset"], max(t["sel"])), (0, 0, 0))
+
+    def test_lane_force_and_u0_ignored(self):
+        dut = selector(fixed=0)
+        def sc():
+            for force in (2, 1, 3, 0):
+                yield dut.force.eq(force)
+                yield from self.noise(dut, 500)
+            yield dut.u0.eq(1)
+            yield from lfps(dut, 1, 500)
+            yield dut.u0.eq(0)
+            yield from lfps(dut, 1, 2500)
+        t = run(dut, sc)
+        self.assertEqual((t["switches"], t["reset"], max(t["sel"])), (0, 0, 0))
+
 class TestLaneSelectWiring(unittest.TestCase):
+    def test_framework_card_images_fix_lane0(self):
+        import ncm_bridge as nb
+        from bringup import BringupSoC
+        nb.gw5at15_liteeth()
+        csr = open(nb.REV2_QUAD_CSR).read()
+        card = nb.CONFIGS["framework_card"]
+        self.assertIsNone(nb.REVA.fixed_lane)
+        self.assertEqual(nb.NCMBridge(nb.Platform(), cfg=card, csr_config=csr).lane_select.fixed, 0)
+        self.assertEqual(BringupSoC(nb.Platform(), "usbloop", fixed_lane=0).lane_select.fixed, 0)
+
     def test_gtr12_lane1_ports_and_upar(self):
         # Elaborate the product top and check the quad instance drives lane 1 from the PHY.
         import ncm_bridge as nb

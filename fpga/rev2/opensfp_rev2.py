@@ -4,7 +4,7 @@
 # Gowin build, budget check, C5 flash images.
 # MIT License.
 #
-# Usage: opensfp_rev2.py [--eth 10g|1g] [--build] [--output-dir build/product]
+# Usage: opensfp_rev2.py [--board rev2|framework_card] [--eth 10g|1g] [--build] [--output-dir build/product]
 #   --build: Gowin synthesis + P&R + bitstream, tools/gowin_budget.py, img_golden.bin/img_update.bin
 
 import os
@@ -17,14 +17,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 def main():
     p = argparse.ArgumentParser(description="OpenSFP-USB rev2 product gateware.")
+    p.add_argument("--board", default="rev2", choices=["rev2", "framework_card"],
+        help="framework_card: USB always on lane 0 (lane 1 is not connected).")
     p.add_argument("--eth", default="10g", choices=["10g", "1g"])
     p.add_argument("--build", action="store_true")
     p.add_argument("--output-dir", default=os.path.join(HERE, "build", "product"))
     p.add_argument("--version", default=1, type=int, help="Image version (C5 header).")
     a = p.parse_args()
-    name = "opensfp_rev2" if a.eth == "10g" else "opensfp_rev2_1g"
+    name = f"opensfp_{a.board}" + ("" if a.eth == "10g" else "_1g")
+    img  = "" if a.board == "rev2" else f"_{a.board}"
     out  = os.path.join(a.output_dir, name)
-    cmd  = [sys.executable, os.path.join(HERE, "ncm_bridge.py"), "--output-dir", out]
+    cmd  = [sys.executable, os.path.join(HERE, "ncm_bridge.py"), "--output-dir", out,
+            "--config", "revA" if a.board == "rev2" else a.board]
     if a.eth == "1g":
         cmd += ["--set", "eth_1g=True"]
     if a.build:
@@ -39,7 +43,7 @@ def main():
     for slot in (["golden", "update"] if a.eth == "10g" else ["update"]):
         subprocess.run([sys.executable, os.path.join(HERE, "tools", "mkimage.py"), "build",
             "--bitstream", bits, "--slot", slot, "--version", str(a.version),
-            "-o", os.path.join(a.output_dir, f"img_{slot}{'' if a.eth == '10g' else '_1g'}.bin")], check=True)
+            "-o", os.path.join(a.output_dir, f"img{img}_{slot}{'' if a.eth == '10g' else '_1g'}.bin")], check=True)
     sys.exit(rc)
 
 if __name__ == "__main__":

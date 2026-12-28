@@ -69,10 +69,13 @@ class NCMBridgeConfig:
     pipe_rx_depth  : int = None   # USB3PHY pipe_rx_depth (None: upstream 256 word pairs).
     crc32_cascade  : bool = False # USB3DeviceCore crc32_cascade (cascade: less logic, too deep at 125 MHz).
     lane_select    : bool = True  # USB-C orientation: GTR12 lane 0/1 select (ip/lane_select.py).
+    fixed_lane     : int = None   # Only USB lane the board wires (None: both, automatic by LFPS).
     eth_1g         : bool = False # 1000BASE-X variant (separate bitstream, ip/datapath1g.py).
 
 REVA    = NCMBridgeConfig()
-CONFIGS = {"revA": REVA}
+# Framework expansion card (hardware/framework_card): USB-C plug on lane 0, lane 1 not connected.
+FRAMEWORK_CARD = replace(REVA, fixed_lane=0)
+CONFIGS = {"revA": REVA, "framework_card": FRAMEWORK_CARD}
 
 REV2_QUAD_CSR_1G = os.path.join(os.path.dirname(REV2_QUAD_CSR), "rev2_quad_1g.csr")
 
@@ -182,7 +185,7 @@ class NCMBridge(RegisteredCSRBridge, SoCMini):
         lane_sel = Constant(0, 1)
         phy_reset = []
         if cfg.lane_select:
-            ls = add_lane_select(self, self.usb3_serdes_raw, phy, sys_clk_freq)
+            ls = add_lane_select(self, self.usb3_serdes_raw, phy, sys_clk_freq, fixed=cfg.fixed_lane)
             lane_sel = ls.sel
             phy_reset.append(ls.phy_reset)
 

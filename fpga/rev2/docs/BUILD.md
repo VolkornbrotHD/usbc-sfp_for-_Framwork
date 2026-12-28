@@ -7,6 +7,8 @@ usb3_pipe / LiteEth stack (`tools/bootstrap-gateware.sh`).
 |---|---|
 | `make -C fpga/rev2 product` | `build/product/opensfp_rev2.fs`, `img_golden.bin`, `img_update.bin` (C5 images), `generated/csr.{csv,h}` |
 | `make -C fpga/rev2 product-1g` | `build/product/opensfp_rev2_1g.fs`, `img_update_1g.bin` |
+| `make -C fpga/rev2 card`, `card-1g` | Framework card (USB always on lane 0): `build/product/opensfp_framework_card{,_1g}.fs`, `img_framework_card_{golden,update}.bin`, `img_framework_card_update_1g.bin` |
+| `make -C fpga/rev2 card-usbloop` | Framework card: `build/bringup/card_usbloop.fs` |
 | `make -C fpga/rev2 bringup` | `build/bringup/{heartbeat,prbs,usbloop}.fs` (docs/BRINGUP_IMAGES.md) |
 | `make -C fpga/rev2 sweep` | P&R sweep + robust margin (docs/TIMING.md) |
 | `make -C fpga/rev2 repro` | two clean product builds in parallel, compared (`tools/repro_compare.py`) |

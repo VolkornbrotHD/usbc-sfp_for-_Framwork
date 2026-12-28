@@ -13,6 +13,8 @@
 #   not in U0, LFPS bursts on the unselected lane with none on the selected one switch lanes (PHY
 #   reset), with a hold-off for the training on the new lane. Plug re-insertion in the other
 #   orientation retrains without an FPGA reload.
+# - Fixed lane (fixed=0, Framework card: a USB-C plug, only lane 0 is wired): the selector never
+#   switches, whatever lane 1 (open) shows and whatever lane_force says; lane 1 stays idle.
 # Cost: +11 LUT for the datapath steering (gate 2 prototype) + the selector/idle writer below.
 
 from migen import *
@@ -25,13 +27,15 @@ from usb3_pipe.serdes import GW5UPARPort
 class LaneSelector(LiteXModule):
     """act0/act1: RX signal detected per lane (asynchronous), u0: link in U0, force: 0 auto, 1 lane
     0, 2 lane 1. sel: lane, switch: pulse on each change, phy_reset: held reset_cycles after a
-    change."""
-    def __init__(self, clk_freq, window=1e-3, min_bursts=8, hold=20e-3, reset_time=2e-6):
+    change. fixed: None, or the only lane the board wires (never switches, force ignored)."""
+    def __init__(self, clk_freq, window=1e-3, min_bursts=8, hold=20e-3, reset_time=2e-6, fixed=None):
+        assert fixed in (None, 0, 1)
+        self.fixed     = fixed
         self.act0      = Signal()
         self.act1      = Signal()
         self.u0        = Signal()
         self.force     = Signal(2)
-        self.sel       = Signal()
+        self.sel       = Signal(reset=fixed or 0)
         self.switch    = Signal()
         self.phy_reset = Signal()
 
@@ -60,7 +64,7 @@ class LaneSelector(LiteXModule):
         rcycles = max(int(reset_time*clk_freq), 2)
         rcount  = Signal(max=rcycles + 1)
         want    = Signal()
-        self.comb += Case(force, {
+        self.comb += want.eq(fixed) if fixed is not None else Case(force, {
             1: want.eq(0),
             2: want.eq(1),
             "default": want.eq(Mux((n_other == min_bursts) & (n_sel == 0) & ~u0 &
@@ -92,13 +96,14 @@ class LaneSelector(LiteXModule):
             ),
         ]
 
-def add_lane_select(top, serdes, phy, clk_freq):
+def add_lane_select(top, serdes, phy, clk_freq, fixed=None):
     """GW5USB3SerDes (lane 0, quad owner, before finalization) steered to lane 0/1; returns the
-    LaneSelector (sel: usb_status.lane, force: usb_ctrl.lane_force, phy_reset: to the PHY reset)."""
+    LaneSelector (sel: usb_status.lane, force: usb_ctrl.lane_force, phy_reset: to the PHY reset).
+    fixed: the only lane the board wires (None: both, automatic)."""
     from usb3_pipe.gw5 import gw5_tx_idle_reg, GW5_TX_IDLE_VALUE
     gtr12 = serdes.gtr12
     p     = gtr12.gtr12_params
-    top.lane_select = ls = LaneSelector(clk_freq)
+    top.lane_select = ls = LaneSelector(clk_freq, fixed=fixed)
     sel = ls.sel
 
     # Datapath: lane 1 inputs as lane 0's, lane outputs muxed.

@@ -13,6 +13,10 @@ for the datapath steering, ~+90 logic with the selector and the idle writer (vg_
   bursts in 1 ms on the unselected lane and none on the selected one switch lanes (PHY reset 2 µs,
   20 ms hold-off for training). Plug re-insertion in the other orientation retrains without an
   FPGA reload. `usb_status.lane` reports the lane.
+- Framework card (`hardware/framework_card`): only lane 0 is wired, because its USB-C plug leaves the
+  orientation to the laptop. Its images (`make card`) set `fixed_lane=0`: no automatic switch,
+  `lane_force` has no effect, lane 1 stays idle. The normal images could leave lane 0 if the open
+  lane 1 picked up noise, so do not use them on the card. Not yet built with Gowin.
 - Tests (`test/test_orientation.py`): stays on lane 0 with the host on lane 0; switches to lane 1
   (flipped plug); ignores the other lane in U0 then follows a flipped re-insertion; returns after
   the hold-off when training fails; lane_force overrides; the product top drives lane 1 from the PHY

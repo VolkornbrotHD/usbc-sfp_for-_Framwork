@@ -1,5 +1,7 @@
 # Independent design review, 28 December 2026
 
+**Update, same day:** point 2 has a fix in the gateware (`make -C fpga/rev2 card`), simulated, not yet built with Gowin or tried on a chip.
+
 Reviewed: commit b00e37d. Done by AI (Claude) in a separate session, not by a person. No hardware exists, so nothing here is measured. The board, schematic, firmware and FPGA files were not changed.
 
 **Result: no wiring or footprint error found. Three things should be settled before ordering (below).**

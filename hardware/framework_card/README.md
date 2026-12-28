@@ -9,7 +9,7 @@ The outline inside the laptop, the screw holes, the height limits and the choice
 ## Differences from upstream's circuit
 - USB-C plug (Molex 105444) instead of the socket. The laptop's transmitter arrives on A2/A3, our transmitter is on B11/B10. **Needs an independent check.**
 - Only USB lane 0 is used. Lane 1 of the FPGA is open, and its two capacitors and one ESD part are gone.
-- A plug has one CC contact. The CC2 net stays and is held at 0 V, so upstream's firmware should choose lane 0 without a change.
+- A plug has one CC contact. The CC2 net stays and is held at 0 V, so the RP2040 firmware reports lane 0 without a change. The FPGA does not read that signal: build its image with `make -C fpga/rev2 card`, which always uses lane 0.
 - SFP+ cage HCTL HC-SFP-01L and connector HC-SFP-20P instead of the TE and Molex parts.
 - The four equal channels of the ESD part U402 are used in the order of the lines on the board.
 - Test points have 0.6 mm pads instead of 1 mm. The two plated M2 holes have a 3.8 mm pad instead of 4.4 mm.

@@ -14,7 +14,7 @@
 #              usb3_pipe default VID:PID 1d50:605a) with the product's lane select (both USB-C orientations), PHY at
 #              125 MHz (link_words=1) as the product; usb_status (u0, lane).
 #
-# Usage: bringup.py --image heartbeat|prbs|usbloop [--build] [--output-dir build/bringup/<image>]
+# Usage: bringup.py --image heartbeat|prbs|usbloop [--board rev2|framework_card] [--build] [--output-dir build/bringup/<image>]
 # MIT License.
 
 import os
@@ -37,7 +37,7 @@ sys.path.insert(0, os.path.join(HERE, "tools"))
 from gowin_sweep import overconstrain_gateware, PNR_OVERCONSTRAIN
 
 from rev2_platform import Platform
-from ncm_bridge import _CRG, gw5at15_liteeth, REV2_QUAD_CSR
+from ncm_bridge import _CRG, gw5at15_liteeth, REV2_QUAD_CSR, FRAMEWORK_CARD
 from ncm_bridge_estimate import merge_liteeth_lane_into_quad
 from ip.csr_regs import LEDs, RegisteredCSRBridge
 
@@ -54,8 +54,9 @@ class BringupCtrl(LiteXModule):
         self.sync += self._cycles.status.eq(self._cycles.status + 1)
 
 class BringupSoC(RegisteredCSRBridge, SoCMini):
-    def __init__(self, platform, image):
+    def __init__(self, platform, image, fixed_lane=None):
         assert image in IMAGE_IDS
+        self.fixed_lane = fixed_lane
         self.crg = _CRG(platform, SYS_CLK_FREQ)
         SoCMini.__init__(self, platform, SYS_CLK_FREQ, ident="", with_ctrl=False, csr_data_width=32)
         self.add_uartbone(name="uartbone", uart_name="fpga_uart", baudrate=3_000_000)
@@ -130,7 +131,7 @@ class BringupSoC(RegisteredCSRBridge, SoCMini):
         serdes = self.quad_owner(platform, open(REV2_QUAD_CSR).read())
         self.usb3_phy = phy = USB3PHY(serdes, sys_clk_freq=SYS_CLK_FREQ, role="device",
             link_words=1, with_u1u2=False)
-        ls = add_lane_select(self, serdes, phy, SYS_CLK_FREQ)
+        ls = add_lane_select(self, serdes, phy, SYS_CLK_FREQ, fixed=self.fixed_lane)
         rst = Signal()
         self.sync += rst.eq(ls.phy_reset)
         self.comb += phy.reset_sys.eq(rst)
@@ -183,6 +184,8 @@ class PRBSStatus(LiteXModule):
 def build_args():
     p = argparse.ArgumentParser(description="OpenSFP-USB rev2 bring-up bitstreams.")
     p.add_argument("--image", required=True, choices=list(IMAGE_IDS))
+    p.add_argument("--board", default="rev2", choices=["rev2", "framework_card"],
+        help="framework_card: USB always on lane 0 (lane 1 is not connected).")
     p.add_argument("--build", action="store_true")
     p.add_argument("--overconstrain", type=float, default=PNR_OVERCONSTRAIN,
         help="P&R target = nominal sys/eth clocks x F (judged against nominal; 1: nominal).")
@@ -194,7 +197,8 @@ def main():
     out = a.output_dir or os.path.join(HERE, "build", "bringup", a.image)
     platform = Platform()
     platform.toolchain.options.update({"place_option": 3, "route_option": 2})
-    top = BringupSoC(platform, a.image)
+    top = BringupSoC(platform, a.image,
+        fixed_lane=FRAMEWORK_CARD.fixed_lane if a.board == "framework_card" else None)
     builder = Builder(top, output_dir=out, compile_software=False, compile_gateware=False,
         csr_csv=os.path.join(out, "csr.csv"))
     builder.build(build_name=f"opensfp_{a.image}", run=False)

@@ -16,6 +16,7 @@
 #   make upstream   usb3_pipe suites touched by our overlays, with the overlays applied
 #   make bringup    bring-up bitstreams (docs/BRINGUP_IMAGES.md): build/bringup/{heartbeat,prbs,usbloop}.fs
 #                   (make bringup-heartbeat / bringup-prbs / bringup-usbloop for one)
+#   make card / card-1g / card-usbloop  the same images for the Framework card (USB lane 0 only)
 #   make sweep      P&R sweep of the product, 1G and bring-up netlists (docs/TIMING.md,
 #                   tools/gowin_sweep.py): every option set must keep the robust margin (>= 0.3 ns
 #                   or >= 3 % fmax on every clock); SWEEP_DESIGNS/SWEEP_SETS select a subset
@@ -29,7 +30,7 @@ BUILD  := build
 LOOP   := usb3_gen1_loopback
 NCM    := ncm_bridge_gen1_lw2 ncm_bridge_gen2_lw2 ncm_bridge_gen2_lw4
 
-.PHONY: all verilog stat estimate estimate-yosys bitstream bitstream-ncm budget attrib sim test upstream product product-1g check clean check-env bringup bringup-heartbeat bringup-prbs bringup-usbloop sweep repro
+.PHONY: all verilog stat estimate estimate-yosys bitstream bitstream-ncm budget attrib sim test upstream product product-1g check clean check-env bringup bringup-heartbeat bringup-prbs bringup-usbloop card card-1g card-usbloop sweep repro
 
 all: verilog
 
@@ -94,6 +95,19 @@ product: | check-env
 
 product-1g: | check-env
 	$(GOWIN_ENV) $(PY) opensfp_rev2.py --eth 1g --build
+
+# Framework expansion card (hardware/framework_card): same images with USB fixed to lane 0.
+card: | check-env
+	$(GOWIN_ENV) $(PY) opensfp_rev2.py --board framework_card --eth 10g --build
+
+card-1g: | check-env
+	$(GOWIN_ENV) $(PY) opensfp_rev2.py --board framework_card --eth 1g --build
+
+card-usbloop: | check-env
+	@mkdir -p $(BUILD)/bringup
+	$(GOWIN_ENV) $(PY) bringup.py --image usbloop --board framework_card --output-dir $(BUILD)/bringup/card_usbloop --build
+	python3 tools/gowin_budget.py $(BUILD)/bringup/card_usbloop/gateware --max-logic 15120
+	cp $(BUILD)/bringup/card_usbloop/gateware/impl/pnr/project.fs $(BUILD)/bringup/card_usbloop.fs
 
 BRINGUP := heartbeat prbs usbloop
 BRINGUP_TARGETS := $(addprefix bringup-,$(BRINGUP))
