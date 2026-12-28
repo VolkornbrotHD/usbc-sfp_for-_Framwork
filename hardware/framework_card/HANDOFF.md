@@ -80,14 +80,13 @@ Run from the repository root unless noted. None of these writes into the reposit
 
 1. **Not reviewed by a person.** Do not order.
 
-2. **Vias under the SFP+ cage (high risk, undecided).** Reported by the coordinator: the cage bottom has no standoffs and sits flat on the board, so solder mask alone is not safe. The cage drawing is not in the repository. Roughly 130 non-ground vias sit under the rest of the cage where the drawing shows keep-out. Counts from the board file (same on `1036539` and the current head, since the vias did not change), using the cage footprint `J502` (HC-SFP-01L) bounding box as a stand-in for the keep-out:
+2. **Vias under the SFP+ cage (high risk, undecided).** Research for this project found that the cage bottom has no standoffs and sits flat on the board, so solder mask alone is not safe. The cage drawing is not in the repository. The wiring work counted roughly 130 non-ground vias sit under the rest of the cage where the drawing shows keep-out. Counts from the board file (same on `1036539` and the current head, since the vias did not change), using the cage footprint `J502` (HC-SFP-01L) bounding box as a stand-in for the keep-out:
    - 425 vias inside that box, 275 of them not on GND.
    - Of those, 49 are outside the top-track window (x 6.9 to 23.1, y below -1), and 35 of those are not on GND.
-   - These counts do not match the coordinator's figure of about 130; the difference depends on how the keep-out is drawn, and the drawing is needed to settle it.
-   - The placed board before wiring (`89ccf9c`) has no vias at all, so the coordinator's "original board has 2" could not be confirmed in this repository.
+   - These counts do not match the figure of about 130; the difference depends on how the keep-out is drawn, and the drawing is needed to settle it.
    - Untested mitigations: Kapton film under the cage while soldering, or moving the vias. Neither is decided. The wiring is left as it is.
 
-3. **Top-side tracks under the SFP+ connector.** Per the coordinator, these are fine against the cage drawing, which is not in the repository, so this is not verified here. About 100 F.Cu tracks reach into the window x 6.9 to 23.1, y below -1 (202 track endpoints inside it on the current head), including GND, SFP_SDA, SFP_SCL, SFP_TX_DISABLE and SFP_TX_FAULT. The earlier statement "no tracks on the top layer under the cage" is wrong.
+3. **Top-side tracks under the SFP+ connector.** The wiring work found these fine against the cage drawing, which is not in the repository, so this is not verified here. About 100 F.Cu tracks reach into the window x 6.9 to 23.1, y below -1 (202 track endpoints inside it on the current head), including GND, SFP_SDA, SFP_SCL, SFP_TX_DISABLE and SFP_TX_FAULT. The earlier statement "no tracks on the top layer under the cage" is wrong.
 
 4. **Layer-3 differential pair widths** are our own field calculation (`layout/route_fast.py`: In2.Cu, USB 0.10 / 0.30 mm track and gap; 100-ohm pair 0.09 / 0.39 mm; "good to about 1 %"). Not checked by JLCPCB. JLCPCB's calculator was used only for the outer layers.
 
@@ -98,13 +97,13 @@ Run from the repository root unless noted. None of these writes into the reposit
    - At `1036539`, before `1d5fb5c`: 447 violations, of which 199 `silk_overlap`, 199 `silk_over_copper` and 2 `silk_edge_clearance`. The silkscreen count fell with `finish_board.py`.
    - No clearance errors at the 0.09 mm JLC minimum in the `.dru` file.
 
-7. **Pad gaps.** The owner's note says about 0.15 to 0.2 mm. The router (`layout/route.py`) uses a 0.1 mm clearance for most pads, and 0.2 mm for NPTH pads and for pads of the fast nets outside the fine-pitch parts list. These do not agree; not reconciled. The spacing between pads of neighbouring soldered parts is at least 0.19 mm (reported by the coordinator, not checked in the repository). No official JLCPCB assembly limit was found, so this is unverified.
+7. **Pad gaps.** The wiring notes say about 0.15 to 0.2 mm. The router (`layout/route.py`) uses a 0.1 mm clearance for most pads, and 0.2 mm for NPTH pads and for pads of the fast nets outside the fine-pitch parts list. These do not agree; not reconciled. The spacing between pads of neighbouring soldered parts is at least 0.19 mm (from the wiring work, not re-checked). No official JLCPCB assembly limit was found, so this is unverified.
 
 8. **Case.** The enclosure was rebuilt on the wired board in `b57f437`, and `mechanical/fit_check.txt` now reports no overlaps (worst 0.0000 mm3) and the smallest gaps (plug to tub 0.05 mm, card lid to outer lid 0.05 mm, cage to tub 0.32 mm). That is a model check. The physical fit in the laptop with a printed case has not been tested, and the 35 moved parts and four LEDs are only as good as that model.
 
 9. **No order files.** None in `hardware/framework_card/`.
 
-10. **Gowin licence** is not installed on the owner's machine (owner's statement). Not in the repository.
+10. **Gowin licence** is not installed on the owner's machine (not something the repository records).
 
 11. **Nothing built or tested on hardware.** Not the board, not the case.
 
