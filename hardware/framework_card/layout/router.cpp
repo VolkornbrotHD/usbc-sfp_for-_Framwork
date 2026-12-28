@@ -44,9 +44,10 @@ void collect(const Route&r,Stamp&s){s.t.assign(NC*L,{});s.v.clear();s.h.clear();
   mk++;for(auto&p:r.p)for(size_t i=1;i<p.n.size();i++)if(p.n[i-1].l!=p.n[i].l)put(s.h,p.n[i].c,DHH);}
 vector<vector<Cnt>> cntG;Cnt vcntG,hcnt;   // the part of the counts that comes from ground: ground does not disturb ground
 void stamp(const Stamp&s,int d,bool gnd){for(int k=0;k<NC;k++)for(int l=0;l<L;l++)for(int c:s.t[k*L+l]){cnt[k][l][c]+=d;if(gnd)cntG[k][l][c]+=d;}for(int c:s.v){vcnt[c]+=d;if(gnd)vcntG[c]+=d;}for(int c:s.h)hcnt[c]+=d;}
-vector<float> g;vector<int> par;vector<uint8_t> kk;vector<uint32_t> ver;uint32_t cv=0;
+vector<float> g,vsoft;   // vsoft: extra price of a via that is not ground, under the cage; 9999: none at all
+vector<int> par;vector<uint8_t> kk;vector<uint32_t> ver;uint32_t cv=0;
 static const int DX[8]={1,1,0,-1,-1,-1,0,1},DY[8]={0,1,1,1,0,-1,-1,-1};
-double NARROW[4]={0,1,2.5,6};   // price of a supply track that is one, two or three steps narrower than wanted
+double NARROW[4]={0,1,2.5,40};   // price of a supply track that is one, two or three steps narrower than wanted
 int FLOOR[4]={0,0,1,2};           // narrowest width step a supply takes because of other tracks; pads and edges may force it further
 double PRES; vector<uint8_t> ob; vector<int> obl;   // drills of the net being routed: a second one keeps its distance or uses the same place
 // cost of a track cell: widest class that fits without conflict, else the narrowest with the congestion price
@@ -82,8 +83,8 @@ bool route(Net&n,Route&r,bool plane){r.p.clear();size_t P=n.pins.size();vector<c
         float tc=0;if(pd>=0){int df=abs(pd-d);if(df>4)df=8-df;if(df>2)continue;tc=df==0?0:df==1?.6:3;}
         int nc=ny*W+nx,ns=l*A+nc;if(cl[ns]==cv)continue;int k;float e=cc(n,l,nc,dummy,k);if(k<0)continue;
         float ng=g[s]+e*(d&1?1.4142f:1.f)+tc;if(ver[ns]!=cv||ng<g[ns]){ver[ns]=cv;g[ns]=ng;par[ns]=s;kk[ns]=k;q.push({ng+heu(nc),ns});}}
-      if(vok)for(int l2=0;l2<L;l2++)if(l2!=l){int ns=l2*A+c;if(cl[ns]==cv)continue;int k;float e=cc(n,l2,c,dummy,k);if(k<0)continue;
-        float ng=g[s]+(VCOST+vhist[c])*(1+PRES*vm)+ (cnt[k][l2][c]-(n.plane?cntG[k][l2][c]:0)>0?e:0);if(ver[ns]!=cv||ng<g[ns]){ver[ns]=cv;g[ns]=ng;par[ns]=s;kk[ns]=k;q.push({ng+heu(c),ns});}}
+      if(vok&&(n.plane||vsoft[c]<9999))for(int l2=0;l2<L;l2++)if(l2!=l){int ns=l2*A+c;if(cl[ns]==cv)continue;int k;float e=cc(n,l2,c,dummy,k);if(k<0)continue;
+        float ng=g[s]+(VCOST+vhist[c])*(1+PRES*vm)+(n.plane?0:vsoft[c])+ (cnt[k][l2][c]-(n.plane?cntG[k][l2][c]:0)>0?e:0);if(ver[ns]!=cv||ng<g[ns]){ver[ns]=cv;g[ns]=ng;par[ns]=s;kk[ns]=k;q.push({ng+heu(c),ns});}}
     }
     return false;};
   add(0);left--;
@@ -95,7 +96,7 @@ int main(int c,char**v){FILE*f=fopen(v[1],"r");int iters=atoi(v[3]);if(c>4)for(a
   if(fscanf(f,"%d %d %d %lf %lf %lf",&W,&H,&L,&G,&X0,&Y0)!=6)return 1;A=(long)W*H;
   if(fscanf(f,"%lf %lf %lf %lf %lf %lf",&VR,&HR,&CL,&H2C,&H2H,&VCOST)!=6)return 1;VCOST*=vs;
   if(fscanf(f,"%d",&NC)!=1)return 1;wid.resize(NC);for(auto&w:wid)if(fscanf(f,"%lf",&w)!=1)return 1;
-  fix.assign(NC,vector<Own>(L,Own(A,0)));cnt.assign(NC,vector<Cnt>(L,Cnt(A,0)));vfix.assign(A,0);vcnt.assign(A,0);vcntG=vcnt;hcnt=vcnt;cntG=cnt;vhole.assign(A,0);hist.assign(L,vector<float>(A,0));vhist.assign(A,0);mark.assign(A,0);
+  fix.assign(NC,vector<Own>(L,Own(A,0)));cnt.assign(NC,vector<Cnt>(L,Cnt(A,0)));vfix.assign(A,0);vcnt.assign(A,0);vcntG=vcnt;hcnt=vcnt;cntG=cnt;vhole.assign(A,0);hist.assign(L,vector<float>(A,0));vhist.assign(A,0);vsoft.assign(A,0);mark.assign(A,0);
   g.resize(A*L);par.resize(A*L);kk.resize(A*L);ver.assign(A*L,0);
   int vip;if(fscanf(f,"%d",&vip)!=1)return 1;
   vector<Net> nets;char t[16];vector<double> dl;
@@ -110,7 +111,7 @@ int main(int c,char**v){FILE*f=fopen(v[1],"r");int iters=atoi(v[3]);if(c>4)for(a
     else if(s=="V"){int net;double x,y,clr;if(fscanf(f,"%d %lf %lf %lf",&net,&x,&y,&clr)!=4)return 1;
       for(int k=0;k<NC;k++)for(int l=0;l<L;l++)seg(fix[k][l],x,y,x,y,max(VR+clr,HR+H2C)+wid[k]/2,net);seg(vfix,x,y,x,y,max(max(2*VR+clr,VR+HR+H2C),2*HR+H2H),net);Own h(A,0);seg(h,x,y,x,y,2*HR+H2H,1);for(long i=0;i<A;i++)if(h[i])vhole[i]=1;}
     else if(s=="K"){int ly,via;double x0,y0,x1,y1;int ro;if(fscanf(f,"%d %d %lf %lf %lf %lf %d",&ly,&via,&x0,&y0,&x1,&y1,&ro)!=7)return 1; // keepout; ro: inverted (board area)
-      for(int k=0;k<NC;k++)for(int l=0;l<L;l++)if(ly>>l&1)own(fix[k][l],x0,y0,x1,y1,0,1e-3+(ro?wid[k]/2:0),-1);if(via)own(vfix,x0,y0,x1,y1,0,1e-3+(ro?VR:0),-1);}
+      for(int k=0;k<NC;k++)for(int l=0;l<L;l++)if(ly>>l&1)own(fix[k][l],x0,y0,x1,y1,0,1e-3+(ro?wid[k]/2:0),-1);if(via>1){Own h(A,0);own(h,x0,y0,x1,y1,0,1e-3+(ro?VR:0),1);for(long i=0;i<A;i++)if(h[i])vsoft[i]=max(vsoft[i],(float)via);}else if(via)own(vfix,x0,y0,x1,y1,0,1e-3+(ro?VR:0),-1);}
     else if(s=="E"){double x0,y0,x1,y1,r;if(fscanf(f,"%lf %lf %lf %lf %lf",&x0,&y0,&x1,&y1,&r)!=5)return 1;for(int k=0;k<NC;k++)for(int l=0;l<L;l++)seg(fix[k][l],x0,y0,x1,y1,r+wid[k]/2,-1);seg(vfix,x0,y0,x1,y1,r+VR,-1);}
     else if(s=="O"){double x,y;if(fscanf(f,"%lf %lf",&x,&y)!=2)return 1; // flood the outside from this point
       vector<int> st{cy(y)*W+cx(x)};vector<char> seen(A,0);seen[st[0]]=1;while(!st.empty()){int q=st.back();st.pop_back();if(vfix[q]==-1)continue;vfix[q]=-1;for(int k=0;k<NC;k++)for(int l=0;l<L;l++)fix[k][l][q]=-1;

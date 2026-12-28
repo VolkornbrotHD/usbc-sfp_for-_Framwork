@@ -12,7 +12,7 @@ for z in b.Zones():
     if not z.GetIsRuleArea():fill[z.GetNetname(),z.GetLayer()].Append(z.GetFilledPolysList(z.GetLayer()))
 def plane():
     for net in sorted({t.GetNetname() for t in b.GetTracks() if FAST.search(t.GetNetname())}):
-        tot=bad=0;where=[]
+        tot=bad=0;where=[];mmL=sum(t.GetLength()/1e6 for t in b.GetTracks() if t.GetNetname()==net and t.GetClass()!='PCB_VIA')
         for t in b.GetTracks():
             if t.GetNetname()!=net or t.GetClass()=='PCB_VIA':continue
             i=ID.index(t.GetLayer());refs=[ID[k] for k in ((1,) if i==0 else (4,) if i==5 else (1,3))]
@@ -21,7 +21,7 @@ def plane():
                 x,y=x0+(x1-x0)*(k+.5)/n,y0+(y1-y0)*(k+.5)/n;w=t.GetWidth()/2e6;tot+=1
                 miss=[CU[ID.index(r)] for r in refs if not all(fill['GND',r].Contains(V(x+u,y+v)) for u,v in ((0,0),(w,0),(-w,0),(0,w),(0,-w)))]
                 if miss:bad+=1;where.append((round(x,1),round(y,1),miss[0][:3]))
-        print('%-34s %5.1f mm, no ground beside it for %.2f mm'%(net,tot*.05,bad*.05),sorted(set(where))[:7])
+        print('%-34s %6.2f mm, no ground beside it for %.2f mm'%(net,mmL,bad*.05),sorted(set(where))[:7])
     g=[xy(t.GetPosition()) for t in b.GetTracks() if t.GetClass()=='PCB_VIA' and t.GetNetname()=='GND']
     for t in b.GetTracks():
         if t.GetClass()=='PCB_VIA' and FAST.search(t.GetNetname()):p=xy(t.GetPosition());print('  via %-32s (%.2f, %.2f) nearest ground vias %s mm'%(t.GetNetname(),*p,' '.join('%.2f'%d for d in sorted(math.dist(p,q) for q in g)[:3])))
@@ -80,5 +80,5 @@ if __name__=='__main__':
     drop('3V3_REG',[('L101','2')],[('R115','1',.95)]);drop('3V3',[('R115','2')],[('U501','1',.5),('FB104','1',.05),('FB105','1',.1),('U106','1',.08),('FB301','1',.1),('FB303','1',.01)])
     drop('0V9_CORE_REG',[('L103','2')],[('R117','1',.6)]);c=balls('0V9_CORE');drop('0V9_CORE',[('R117','2')],[(*k,.6/len(c)) for k in c])
     drop('1V8_REG',[('L102','2')],[('R116','1',.45)]);drop('1V8',[('R116','2')],[('U107','1',.2),('U108','1',.1),('U109','1',.02),('U1','F12',.1)],.05)
-    c=balls('0V9_AQ');drop('0V9_AQ',[('R119','2')],[(*k,.05) for k in c]);drop('1V8_SDS',[('R118','2')],[(*k,.035) for k in balls('1V8_SDS')]);drop('0V9_TQ',[('R120','2')],[('U1','B4',.1)])
+    c=balls('0V9_AQ');drop('0V9_AQ',[('R119','2')],[(*k,.05) for k in c]);drop('1V8_SDS',[('R118','2')],[(*k,.035) for k in balls('1V8_SDS')],.05);drop('0V9_TQ',[('R120','2')],[('U1','B4',.1)],.05)
     drop('3V3_SFP',[('U501','6')],[('L501','1',.33),('L502','1',.33)]);drop('3V3_SFP_T',[('L501','2')],[('J501','16',.33)]);drop('3V3_SFP_R',[('L502','2')],[('J501','15',.33)],.05)

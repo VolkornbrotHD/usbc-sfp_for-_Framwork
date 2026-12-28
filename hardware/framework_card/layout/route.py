@@ -1,6 +1,7 @@
 """Wires the placed board: /usr/bin/python3 layout/route.py [rounds]. OVERWRITES all tracks and copper areas in framework_card.kicad_pcb.
 
-Moves the few parts listed in route_fast.py, draws the fast lines from there, lets router.cpp do everything else, then zones_fill.py."""
+Moves the few parts listed in route_fast.py, draws the fast lines from there, lets router.cpp do everything else, then zones_fill.py.
+Afterwards run finish_board.py and clean_print.py (see README.md)."""
 import sys,os,subprocess,math,collections
 import pcbnew
 from board_tools import ROOT,mm,vec,OX,OY
@@ -47,13 +48,18 @@ for d in b.GetDrawings():
 for x in (x0+.05,x1-.1):
     for y in (y0+.05,y1-.1,-2.):out.append('O %.3f %.3f'%(x,y))
 KO=[]
-K=lambda layers,via,*r:KO.append((layers,r)) or out.append('K %d %d %.3f %.3f %.3f %.3f 0'%(sum(1<<LAY.index(l) for l in layers),via,*r))
+K=lambda layers,via,*r,ro=0:KO.append((layers,r)) or out.append('K %d %d %.3f %.3f %.3f %.3f %d'%(sum(1<<LAY.index(l) for l in layers),via,*r,ro))
 # top: nothing under the metal cage except inside the outline of its connector, where the cage is open, nothing under screw heads
-for r in ((6.7,-45,23.3,-14.6),(6.7,-14.6,10,-3.9),(20,-14.6,23.3,-3.9),(6.7,-3.9,23.3,-.9)):K(['F.Cu'],0,*r)
-for x,y in ((3.6,-42.2),(26.4,-42.2),(3.6,-8.3),(26.4,-8.3),(4.1,14.5),(25.9,8.5),(25.9,23.8)):K(['F.Cu'],1,x-2.2,y-2.2,x+2.2,y+2.2)
+for r in ((6.7,-45,23.3,-14.6),(6.7,-14.6,10,-3.9),(20,-14.6,23.3,-3.9),(6.7,-3.9,23.3,-.9)):K(['F.Cu'],0,*r,ro=1)
+for x,y in ((3.6,-42.2),(26.4,-42.2),(3.6,-8.3),(26.4,-8.3),(4.1,14.5),(25.9,8.5),(25.9,23.8)):K(['F.Cu'],1,x-2.2,y-2.2,x+2.2,y+2.2,ro=1)
 for r in ((24.65,-19.45,26.35,-13.95),(16.75,3.8,18.45,6.8)):K([],1,*r)   # no vias between the contacts of J601 and J602
 # underside: where the aluminium tub may touch the board
-for r in ((1,-45,2.45,-5.5),(27.55,-45,29,-5.5),(1,-45,6.2,-39.6),(23.8,-45,29,-39.6),(1,-10.9,6.2,-5.5),(23.8,-10.9,29,-5.5),(1,7.9,3.25,22.1),(26.75,6.1,29,27.2),(1,11.9,6.6,17.1),(23.8,6.1,29,11),(24,21.3,29,27.2),(13,-44.7,24,-43.3)):K(['B.Cu'],1,*r)
+for r in ((1,-45,2.45,-5.5),(27.55,-45,29,-5.5),(1,-45,6.2,-39.6),(23.8,-45,29,-39.6),(1,-10.9,6.2,-5.5),(23.8,-10.9,29,-5.5),(1,7.9,3.25,22.1),(26.75,6.1,29,27.2),(1,11.9,6.6,17.1),(23.8,6.1,29,11),(24,21.3,29,27.2),(13,-44.7,24,-43.3)):K(['B.Cu'],1,r[0]-.2,r[1]-.2,r[2]+.2,r[3]+.2,ro=1)
+for r in ((1.8,22.2,2.6,22.7),(26.2,20.9,26.6,21.1),(3.4,17.2,4.3,18.1),(3.4,11.5,3.6,11.7),(1.8,7.3,2.6,7.7),(22.8,-43.1,23.6,-42.3)):K(['B.Cu'],1,*r,ro=1)
+# cage (HCTL drawing, mechanical/README.md): bare bottom plate on the board and rear ends of its side walls, no vias but ground
+for r in ((7.6,-45,22.4,-19.3),(7.6,-6.6,8.1,-2.7),(21.9,-6.6,22.4,-2.7)):K([],9999,*r,ro=1)
+# the rest of its trace keep-out: as few as possible
+for r in ((6.9,-45,23.1,-17.85),(6.9,-17.85,8.9,-2.3),(21.1,-17.85,23.1,-2.3)):K([],40,*r,ro=1)
 # ground on In3 as second reference of the pairs on In2
 IN3=((9.8,10.8,13.4,11.7),(9.7,10.8,11.1,18.2),(13.7,10.8,15.5,11.7),(13.7,8.6,14.8,11.7),(12.9,7.6,14.8,9.3),(11.7,6.6,13.4,8.4),(11.7,-1.2,13.2,7.6),(14.6,8.3,20.9,9.6),(19.2,7.2,21.1,9.6))
 for r in IN3:K(['In3.Cu'],0,*r)
@@ -78,7 +84,7 @@ def thin(path):   # mm of main supply track below 0.4 mm, double below 0.2 mm
 if ROUNDS!='0':
     # the same task with different settings, all at once: price of narrow supply tracks, price of vias, narrowest main supply (width step).
     # The one without collisions and with the least narrow supply copper wins
-    runs=[(n,v,f) for f in (2,1) for n in (.5,.75,1,1.4) for v in (.7,1)][:14];ps=[subprocess.Popen([BIN,WORK+'/in.txt',WORK+'/out%d.txt'%i,ROUNDS,str(n),str(v),str(f)],stdout=open(WORK+'/log%d.txt'%i,'w')) for i,(n,v,f) in enumerate(runs)]
+    runs=[(.5,.9,2),(.6,.85,2),(.55,.8,2),(.6,.8,2),(.6,.7,2),(.7,.9,2),(.65,.8,2),(.45,.8,2),(.75,.8,2),(.9,.85,2),(.5,.7,1),(.75,.7,1)]
     for p in ps:p.wait()
     res=[]
     for i,q in enumerate(runs):

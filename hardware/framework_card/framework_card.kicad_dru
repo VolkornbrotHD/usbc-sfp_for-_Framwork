@@ -81,3 +81,8 @@
 	(condition "A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen'")
 	(constraint text_height (min 0.8mm))
 	(constraint text_thickness (min 0.15mm)))
+
+# The tongue of the USB-C plug is only 6.1 mm wide: its outer ground pads keep JLC's own 0.2 mm to the routed edge, not our stricter 0.3 mm.
+(rule "USB-C plug pads to board edge"
+	(condition "A.Reference == 'J401' || B.Reference == 'J401'")
+	(constraint edge_clearance (min 0.2mm)))

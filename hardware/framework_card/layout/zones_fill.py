@@ -68,7 +68,7 @@ def fill(b,cls,FN,KO):   # KO: (layers, rectangle) without supply copper: under 
             for r in (.45,.9,1.3):
                 for i in range(int(6.3*r/.45)):
                     a=i*.45/r;u,v=round(x+r*math.cos(a),2),round(y+r*math.sin(a),2)
-                    if k<{3:5,2:2}[cn[n]] and not any(q[0]-.2<u<q[2]+.2 and q[1]-.2<v<q[3]+.2 for ls,q in KO if ls==['B.Cu'] or q[2]-q[0]<4.5) and len(on(n,u,v))>1 and fr.ok(u,v,c):add(n,u,v);k+=1
+                    if k<{3:5,2:2}[cn[n]] and not any(q[0]-.2<u<q[2]+.2 and q[1]-.2<v<q[3]+.2 for ls,q in KO if not ls or ls==['B.Cu'] or q[2]-q[0]<4.5) and len(on(n,u,v))>1 and fr.ok(u,v,c):add(n,u,v);k+=1
             cnt[n]+=k
     g=gnd.GetNetCode()
     # ground beside every layer change of a fast line, then all over the board
