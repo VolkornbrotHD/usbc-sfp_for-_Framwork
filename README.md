@@ -6,7 +6,7 @@ Open-hardware USB-C to SFP+ network adapter: a Gowin GW5AT-15 FPGA terminates US
 
 This fork adapts the design to a card for the Framework Laptop 13 expansion bay: one 0.8 mm, six-layer board with a USB-C plug and an SFP+ cage, in a case printed from the same outline. Folder: `hardware/framework_card/`.
 
-**Status (2026-12-28): the board is wired (commit 1036539) and the case is drafted. Nobody has reviewed the board, there are no order files, and nothing has been built or tested on hardware. Do not order it.** Known open issues, including solder-mask-only vias under the SFP+ cage, are listed in the handoff: [hardware/framework_card/HANDOFF.md](hardware/framework_card/HANDOFF.md). The card's own notes are in [hardware/framework_card/README.md](hardware/framework_card/README.md).
+**Status (2026-12-28): the board is wired (second wiring, commits 89985d7 and b92c08f) and the case is drafted. Nobody has reviewed the board, there are no order files, and nothing has been built or tested on hardware. Do not order it.** Known open issues, including 21 non-ground vias left in the SFP+ cage's keep-out outside its metal, are listed in the handoff: [hardware/framework_card/HANDOFF.md](hardware/framework_card/HANDOFF.md). The card's own notes are in [hardware/framework_card/README.md](hardware/framework_card/README.md).
 
 ## Upstream rev2 design
 
