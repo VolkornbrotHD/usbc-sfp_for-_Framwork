@@ -56,9 +56,9 @@ def sheet():
     # ---- SuperSpeed ESD (connector side of the TX AC caps); NC pins carry the line (TI: straight-through) --
     for lane in ("A",):
         tp, tn, rp, rn = (f"USB_SS_{lane}_TXC_P", f"USB_SS_{lane}_TXC_N", f"USB_SS_{lane}_RX_P", f"USB_SS_{lane}_RX_N")
-        b.ic("TPD4E05U06DQAR", {"1": tp, "10": tp, "2": tn, "9": tn, "3": "GND", "8": "GND",
-                                "4": rp, "7": rp, "5": rn, "6": rn},
-             note=f"lane {lane} SS ESD, 0.5 pF; NC pins used for straight-through routing (TI SLVSBO7O)")
+        b.ic("TPD4E05U06DQAR", {"1": rp, "10": rp, "2": rn, "9": rn, "3": "GND", "8": "GND",
+                                "4": tp, "7": tp, "5": tn, "6": tn},
+             note=f"lane {lane} SS ESD, 0.5 pF; the four equal channels are used in the order of the lines on the board; NC pins used for straight-through routing (TI SLVSBO7O)")
 
     # ---- shield ----------------------------------------------------------------------------------------
     b.R("1M", "USB_SHIELD", "GND")

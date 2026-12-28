@@ -19,7 +19,10 @@ s.keepout('FB',10.6,25.7,19.4,30,why='USB-C plug')
 s.put('J401',15,ys,0,'F')
 s.put('J402',15,-11.55,90,'F')
 if s.padpos('J402','1')[0][1]>s.padpos('J402','59')[0][1]:s.put('J402',15,-11.55,270,'F')
-P=s.parts;near=lambda r,*t:s.target.setdefault(r,[]).extend(t)
+P=s.parts
+s.keepout('F',11.3,1.6,14.3,26,why='USB 3 lines')
+s.put('U402',13.4,24.4,90,'F')      # USB 3 protection, in line with the USB 3 lines
+near=lambda r,*t:s.target.setdefault(r,[]).extend(t)
 def weight(net,ref):
     n=net.split('/')[-1]
     if net=='GND' or 'unconnected' in net:return 0
@@ -31,9 +34,9 @@ def weight(net,ref):
     if n in ('3V3_AON','VBUS'):return .15
     return .3
 s.weight=weight;s.defside='FB';s.gap=.1;s.sidepen=.3
-near('U402',(None,[(15,24)],1.));near('U401',(None,[('J401','A6')],1.))
+near('U401',(None,[('J401','A6')],1.))
 for r in ('J601','J602'):s.side[r]='F'      # programming contacts reachable with the lids off
-usb=['U402','U401','D401','FB401','D402','R401','C401','C402','R407','C403']
+usb=['U401','D401','FB401','D402','R401','C401','C402','R407','C403']
 # RP2040 supply pins, one capacitor each, in the order of the pins round the chip
 pins=[k for k,n in P['U601'].net.items() if n.split('/')[-1] in ('3V3_AON','1V1_MCU','1V1') or '1V1' in n]
 print('RP2040 supply pins',{k:P['U601'].net[k] for k in pins})
@@ -47,5 +50,5 @@ big=['U601','J601','U602','J602','Y601']
 tp=[r for r in P if r.startswith('TP')]
 rest=sorted((r for r in P if not P[r].fixed and r not in usb+big+caps+tp),key=area,reverse=True)
 if __name__=='__main__':
-    s.auto(usb[:2]+big+usb[2:]+caps+rest,passes=6);s.auto(tp,passes=1);s.save(OUT)
+    s.auto(usb[:1]+big+usb[1:]+caps+rest,passes=6);s.auto(tp,passes=1);s.save(OUT)
     for r in usb+big:print(r,P[r].pos and [round(v,1) if type(v)==float else v for v in P[r].pos])

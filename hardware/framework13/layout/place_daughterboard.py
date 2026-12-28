@@ -34,13 +34,23 @@ def cost(r):
         c=[k for k,v in P[ref].net.items() if v==a];d+=math.dist(s.padpos('U1',balls(b)[0])[0],s.padpos(ref,c[0])[0])
     return d
 costs={r:round(cost(r),1) for r in (0,90,180,270)};rot=min(costs,key=costs.get);s.put('U1',UX,UY,rot,'B');print('FPGA rotation',rot,costs)
+# parts of the fast lines, placed by hand so that no two pairs cross on one layer (see route_fast.py)
+for r,x,y,rot in (('C308',17.55,-7.9,90),('C306',18.47,-7.9,90),('C307',11.95,-7.0,90),('C305',12.8,-7.0,90),('C301',18.2,-15.95,180),('C302',18.2,-15.05,180),
+                  ('R309',12.05,-21.05,270),('C313',10.85,-20.54,0),('C314',10.85,-21.56,0),('Y301',7.1,-24.0,90)):s.put(r,x,y,rot,'B')
+def flip(r,pin,test):
+    if not test(*s.padpos(r,pin)[0]):x,y,rot,sd=P[r].pos;s.put(r,x,y,(rot+180)%360,sd)
+flip('C308','2',lambda x,y:y<-7.9);flip('C306','2',lambda x,y:y<-7.9);flip('C307','1',lambda x,y:y<-7);flip('C305','1',lambda x,y:y<-7)
+flip('C301','1',lambda x,y:x>18.2);flip('C302','1',lambda x,y:x>18.2);flip('R309','1',lambda x,y:y>-21.05);flip('C313','2',lambda x,y:x>10.85);flip('C314','2',lambda x,y:x>10.85)
+for x0,y0,x1,y1 in ((13,-21.95,20.95,-21.1),(19.4,-19.1,20.95,-11.8),(20,-21.95,20.95,-19),(17,-12.8,20.9,-4.2),(16.9,-17.5,19.4,-14.5),(9.8,-22.1,12.7,-20.1),(8.7,-24.4,10.6,-20.1),(11.4,-8.3,13.2,-5.4)):
+    s.keepout('B',x0,y0,x1,y1,why='fast lines')
 near=lambda r,*t:s.target.setdefault(r,[]).extend(t)
 ck=[('U1',balls(n)[0]) for n in ('REFCLK0_P','REFCLK0_N')]
-near('Y301',(None,ck,4.));near('C313',(None,ck,2.));near('C314',(None,ck,2.));near('R309',(None,ck,3.));near('Y303',(None,[(UX,UY)],1.))
+near('Y303',(None,[(UX,UY)],1.))
 HS=re.compile(r'(USB_SS_|SFP_TD|SFP_RD|REFCLK0_[PNO])')
 def weight(net,ref):
     n=net.split('/')[-1]
     if net=='GND' or 'unconnected' in net:return 0
+    if 'LANE3' in n:return .1 if ref.startswith('TP') else 1.
     if ref.startswith('TP'):return .05
     if n.startswith('SW_'):return 4
     if HS.match(n):return 2.5
@@ -60,7 +70,7 @@ for r in P:
     if r[0]=='L' and r[1:].isdigit():s.side[r]='F'
 area=lambda r:(lambda b:(b[2]-b[0])*(b[3]-b[1]))(s.geo(P[r],'F',0)[1])
 free=[r for r in P if not P[r].fixed];tp=[r for r in free if r.startswith('TP')]
-first='R309 C313 C314 Y301 C301 C302 C305 C306 C307 C308 L103 U105 L101 U103 L102 U104 L501 L502 U201'.split()
+first='L103 U105 L101 U103 L102 U104 L501 L502 U201'.split()
 bga=[r for r in free if r in s.target and r[0]=='C' and r not in first]
 rest=sorted((r for r in free if r not in tp+first+bga),key=area,reverse=True)
 if __name__=='__main__':

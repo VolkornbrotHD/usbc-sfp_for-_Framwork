@@ -1,11 +1,11 @@
 """Pin plan of the DF40 connector between mainboard and daughterboard (MIT). Pin n mates with pin n.
 
-SuperSpeed pairs at the pin 1 end, towards the FPGA, with ground on both sides; VBUS at the plug end on 8 contacts.
+SuperSpeed pairs in one row at the pin 1 end, towards the FPGA, with ground on both sides, so that they never cross; VBUS at the plug end on 8 contacts.
 Contact current rating still to be confirmed. The RP2040 sits on the mainboard, so its control signals cross here."""
 
 LINK = {str(i): "GND" for i in range(1, 61)}
-LINK.update({"3": "USB_SS_A_RX_P", "5": "USB_SS_A_RX_N", "4": "USB_SS_A_TXC_P", "6": "USB_SS_A_TXC_N",
-             "9": "JTAG_TCK", "10": "FLASH_SCK_MCU", "13": "JTAG_TMS", "14": "FLASH_CS_N_MCU",
+LINK.update({"3": "USB_SS_A_RX_P", "5": "USB_SS_A_RX_N", "9": "USB_SS_A_TXC_P", "11": "USB_SS_A_TXC_N",
+             "4": "JTAG_TCK", "10": "FLASH_SCK_MCU", "13": "JTAG_TMS", "14": "FLASH_CS_N_MCU",
              "15": "JTAG_TDI", "16": "FLASH_MOSI_MCU", "17": "JTAG_TDO", "18": "FLASH_MISO_MCU",
              "19": "FPGA_RECONFIG_N_MCU", "20": "FPGA_DONE", "21": "FPGA_READY", "22": "FPGA_IRQ_N",
              "23": "FPGA_UART_TX", "24": "FPGA_UART_RX", "25": "USB_LANE_SEL", "26": "LED_STATUS",

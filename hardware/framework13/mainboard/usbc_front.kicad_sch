@@ -10962,7 +10962,7 @@
 		)
 		(uuid "830a66aa-1183-e3ab-ab05-fa5bfcb36bf2")
 	)
-	(label "USB_SS_A_TXC_P"
+	(label "USB_SS_A_RX_P"
 		(at 209.55 36.83 180)
 		(fields_autoplaced yes)
 		(effects
@@ -10973,7 +10973,7 @@
 		)
 		(uuid "8b3f9685-915a-5ed3-cf48-47cba0aab511")
 	)
-	(label "USB_SS_A_TXC_N"
+	(label "USB_SS_A_RX_N"
 		(at 209.55 41.91 180)
 		(fields_autoplaced yes)
 		(effects
@@ -10984,7 +10984,7 @@
 		)
 		(uuid "557831cd-280e-b363-9c54-e46cbaafd3ba")
 	)
-	(label "USB_SS_A_RX_P"
+	(label "USB_SS_A_TXC_P"
 		(at 250.19 36.83 0)
 		(fields_autoplaced yes)
 		(effects
@@ -10995,7 +10995,7 @@
 		)
 		(uuid "9ed01946-b992-c15a-0305-3966621b5608")
 	)
-	(label "USB_SS_A_RX_N"
+	(label "USB_SS_A_TXC_N"
 		(at 250.19 41.91 0)
 		(fields_autoplaced yes)
 		(effects
@@ -11059,16 +11059,26 @@
 		)
 		(uuid "97999f08-7044-60fa-e6d0-bde3411525df")
 	)
-	(label "USB_SS_A_TXC_P"
+	(global_label "JTAG_TCK"
+		(shape passive)
 		(at 353.06 83.82 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "faac9671-7789-fbbc-b8f1-981571aeca81")
+		(uuid "4b009fee-7332-76cb-0201-2f7ef2ef81af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 353.06 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(label "USB_SS_A_RX_N"
 		(at 330.2 86.36 180)
@@ -11081,16 +11091,26 @@
 		)
 		(uuid "2db69814-11f3-e46c-4848-338992663f5d")
 	)
-	(label "USB_SS_A_TXC_N"
+	(global_label "GND"
+		(shape passive)
 		(at 353.06 86.36 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "71573237-45a4-397a-5e00-5836a6c6f344")
+		(uuid "4a01e9b6-e4c9-093f-b25b-52763cfd32e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 353.06 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 	)
 	(global_label "GND"
 		(shape passive)
@@ -11134,26 +11154,16 @@
 			)
 		)
 	)
-	(global_label "JTAG_TCK"
-		(shape passive)
+	(label "USB_SS_A_TXC_P"
 		(at 330.2 91.44 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
 		)
-		(uuid "61da4f3d-42a8-60a4-4aa5-6a51b5219238")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 330.2 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+		(uuid "de37215e-edd6-594b-cfcd-c039f554348c")
 	)
 	(global_label "FLASH_SCK_MCU"
 		(shape passive)
@@ -11176,26 +11186,16 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape passive)
+	(label "USB_SS_A_TXC_N"
 		(at 330.2 93.98 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify right bottom)
 		)
-		(uuid "bd43f70f-814e-8d7a-80e9-8d27f981340d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 330.2 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
+		(uuid "c0d43e09-3ac4-03c0-7b6f-e8222c71260e")
 	)
 	(global_label "GND"
 		(shape passive)
