@@ -196,32 +196,33 @@ hollow = fuse("Tub_cavity", [
     box("Slot_cavity_top", 1.5, 1.5, 1.5, 28.5, 30.5, 7),
     box("Slot_cavity_low", 1.5, 1.5, FLOOR, 28.5, 27.0, 1.6),
     box("Outer_cavity", 1.2, FRONT + 5, FLOOR_OUT, 28.8, -1.2, TOP + 1),
-    box("Board_passage", 6.1, -1.3, FLOOR, 23.9, 1.6, TOP + 1),
+    box("Board_passage", 5.75, -1.3, FLOOR, 24.25, 1.6, TOP + 1),
     box("Cage_mouth", 15 - MOUTH_W / 2, FRONT - 1, BOARD_TOP - MOUTH_LOW, 15 + MOUTH_W / 2, FRONT + 5.1, TOP + 1),
     box("Slot_end_step", -1, 28.8, -.01, 31, 33, 0.6),
     feat("USB_C_opening", usb),
     feat("Cooling_holes", slots)] + [box(*p) for p in POCKETS])
 
+# Bare metal under the board: every support stays at least 0.2 mm away from copper that is not ground (check_contact.py)
 inside = fuse("Tub_supports", [
     box("Main_rail_L", 1.4, 8, FLOOR - .01, 3.15, 22, MAIN_Z),
-    box("Main_rail_R", 26.85, 6.2, FLOOR - .01, 28.6, 27.1, MAIN_Z),
-    box("Main_screw_block_L", 1.4, 12.0, FLOOR - .01, 6.5, 17.0, MAIN_Z),
-    box("Main_screw_block_R1", 23.9, 6.2, FLOOR - .01, 28.6, 10.9, MAIN_Z),
+    box("Main_rail_R", 27.3, 6.9, FLOOR - .01, 28.6, 27.1, MAIN_Z),
+    box("Main_screw_block_L", 1.4, 12.6, FLOOR - .01, 5.9, 17.0, MAIN_Z),
+    box("Main_screw_block_R1", 24.3, 6.9, FLOOR - .01, 28.6, 10.2, MAIN_Z),
     box("Main_screw_block_R2", 24.1, 21.4, FLOOR - .01, 28.6, 27.1, MAIN_Z),
-    box("Outer_screw_block_FL", 1.1, DB_FRONT - .3, FLOOR_OUT - .01, 6.1, -39.7, MAIN_Z),
-    box("Outer_screw_block_FR", 23.9, DB_FRONT - .3, FLOOR_OUT - .01, 28.9, -39.7, MAIN_Z),
-    box("Outer_screw_block_RL", 1.1, -10.8, FLOOR_OUT - .01, 6.1, -5.6, MAIN_Z),
-    box("Outer_screw_block_RR", 23.9, -10.8, FLOOR_OUT - .01, 28.9, -5.6, MAIN_Z),
-    box("Outer_ledge_L", 1.1, DB_FRONT - .3, FLOOR_OUT - .01, 2.35, -5.6, MAIN_Z),
-    box("Outer_ledge_R", 27.65, DB_FRONT - .3, FLOOR_OUT - .01, 28.9, -5.6, MAIN_Z),
+    box("Outer_screw_block_FL", 1.1, DB_FRONT - .3, FLOOR_OUT - .01, 6.1, -40.7, MAIN_Z),
+    box("Outer_screw_block_FR", 23.9, DB_FRONT - .3, FLOOR_OUT - .01, 28.9, -40.7, MAIN_Z),
+    box("Outer_screw_block_RL", 1.1, -10.3, FLOOR_OUT - .01, 5.75, -5.6, MAIN_Z),
+    box("Outer_screw_block_RR", 24.25, -10.3, FLOOR_OUT - .01, 28.9, -5.6, MAIN_Z),
+    box("Outer_ledge_L", 1.1, DB_FRONT - .3, FLOOR_OUT - .01, 2.1, -5.6, MAIN_Z),
+    box("Outer_ledge_R", 27.9, DB_FRONT - .3, FLOOR_OUT - .01, 28.9, -5.6, MAIN_Z),
     box("Front_ledge", FRONT_LEDGE_X, FRONT + 4.9, FLOOR_OUT - .01, 24, DB_FRONT + 1.2, MAIN_Z),
     box("FPGA_heat_block", FX - 4, FY - 4, FLOOR_FPGA - .01, FX + 4, FY + 4, MAIN_Z - FPGA_H - FPGA_PAD),
     box("Card_lid_post_L", 1.4, 27.0, 0.61, 5.9, 30.6, CARD_LID_Z),
     box("Card_lid_post_R", 24.1, 27.0, 0.61, 28.6, 30.6, CARD_LID_Z),
     box("Boss_front_L", 1.1, FRONT + 1.1, FLOOR_OUT - .01, 6.1, DB_FRONT - .2, TOP),
     box("Boss_front_R", 23.9, FRONT + 1.1, FLOOR_OUT - .01, 28.9, DB_FRONT - .2, TOP),
-    box("Boss_rear_L", 1.1, -5.7, FLOOR_OUT - .01, 6.1, -1.1, TOP),
-    box("Boss_rear_R", 23.9, -5.7, FLOOR_OUT - .01, 28.9, -1.1, TOP)])
+    box("Boss_rear_L", 1.1, -5.7, FLOOR_OUT - .01, 5.75, -1.1, TOP),
+    box("Boss_rear_R", 24.25, -5.7, FLOOR_OUT - .01, 28.9, -1.1, TOP)])
 
 ledge = Part.makeBox(27, 5, 2, V(1.5, 0.25, CARD_LID_Z))     # the card lid's front edge rests on this step
 ledge = ledge.makeFillet(TOOL_R, [e for e in ledge.Edges if abs(e.Length - 2) < 1e-6 and e.CenterOfMass.y < 1])
@@ -492,6 +493,16 @@ with open(os.path.join(OUT, "fit_check.txt"), "w") as f:
     f.write("\n".join(log) + "\n")
 
 # ------------------------------------------------------------------- exports
+# where the tub touches the underside of the board, as triangles, for check_contact.py
+flat = lambda s: [f for f in s.Faces if f.Surface.TypeId == "Part::GeomPlane" and abs(f.BoundBox.ZMin - MAIN_Z) < 1e-4 and abs(f.BoundBox.ZMax - MAIN_Z) < 1e-4]
+tri = []
+for a in flat(tub.Shape):
+    for b in flat(board.Shape):
+        q = a.common(b)
+        if q.Area > 1e-4:
+            v, t = q.tessellate(.01)
+            tri += [[[round(v[i].x, 4), round(v[i].y, 4)] for i in k] for k in t]
+json.dump(tri, open(os.path.join(OUT, "contact.json"), "w"))
 doc.saveAs(os.path.join(OUT, "Framework_Card_One_Board.FCStd"))
 for o in (tub, card_lid, top_lid):
     Part.export([o], os.path.join(OUT, o.Name + ".step"))

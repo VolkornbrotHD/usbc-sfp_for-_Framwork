@@ -1,4 +1,4 @@
-Tub        valid=True solids=1 volume=8937 mm3 (24.1 g aluminium)
+Tub        valid=True solids=1 volume=8763 mm3 (23.7 g aluminium)
 Card_lid   valid=True solids=1 volume=812 mm3 (2.2 g aluminium)
 Outer_lid  valid=True solids=1 volume=1623 mm3 (4.4 g aluminium)
 board thickness in KiCad 0.80 mm
