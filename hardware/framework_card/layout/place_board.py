@@ -20,7 +20,7 @@ for i,(x,y) in enumerate(SCREWS):
 s.keepout('F',15-8.125,yf-1,15+8.125,-1,why='cage')
 s.keepout('F',0,-1,30,40,1.4,'card lid')
 for x0,y0,x1,y1 in ((1,yf-1,2.45,-5.5),(27.55,yf-1,29,-5.5),(1,yf-1,6.2,-39.6),(23.8,yf-1,29,-39.6),(1,-10.9,6.2,-5.5),(23.8,-10.9,29,-5.5),
-                    (1,7.9,3.25,22.1),(26.75,6.1,29,27.2),(1,11.9,6.6,17.1),(23.8,6.1,29,11),(24,21.3,29,27.2)):s.keepout('B',x0,y0,x1,y1,why='tub support')
+                    (1,7.9,3.25,22.1),(26.75,6.1,29,27.2),(1,11.9,6.6,17.1),(23.8,6.1,29,11),(24,21.3,29,27.2),(13,-44.7,24,-43.3)):s.keepout('B',x0,y0,x1,y1,why='tub support')
 s.keepout('B',0,-50,30,-1.3,2.7,'tub floor outside, 1 mm thick')
 s.keepout('B',0,-1.3,30,40,1.75,'tub floor in the slot')
 s.keepout('B',0,26.9,30,31,1.4,'plug end floor')
@@ -78,8 +78,8 @@ for r,p in P.items():
         if b:near(r,('1',[('U1',k) for k in b],3.),('2',g,.4));s.side[r]='FB'     # also straight behind the FPGA
 for r in P:
     if r[0]=='L' and r[1:].isdigit():s.side[r]='F'         # 3 mm high coils beside the cage
-for r in P:
-    if r.startswith('D70'):s.side[r]='F';near(r,(None,[(26,-31)],1.5))      # status LEDs on top, reachable by light holes in the lid
+# status LEDs on top under light holes in the lid, at least 4 mm apart so that they can be told apart
+for r,x,y in (('D704',24.4,-23.1),('D703',26.9,-26.25),('D702',24.4,-29.4),('D701',26.9,-32.55)):s.put(r,x,y,0,'F')
 for r in ('J601','J602'):s.side[r]='F'                      # programming contacts, reachable with the lids off
 pins=[k for k,n in P['U601'].net.items() if n.split('/')[-1] in ('3V3_AON','RP_1V1')]
 caps=[r for r in P if r[:2]=='C6' and P[r].net.get('2')=='GND']

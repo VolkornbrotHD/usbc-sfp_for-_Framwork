@@ -16,4 +16,4 @@ Card coordinates: KiCad X = 100 + x, Y = 100 - y, in mm. x 0 to 30 across the sl
 - Heights used for placing: underside parts up to 2.7 mm outside the laptop (floor 1 mm thick), 1.75 mm in the slot, 1.4 mm at the plug end. Top parts up to 1.4 mm in the slot. Coils 3 mm on top beside the cage.
 - Tub supports may touch the underside only in the areas marked "tub support" in `place_board.py`.
 - USB-C plug footprint origin at y 28.0, cage and connector origin at (15,-3).
-- FPGA centre (15,13) on the underside. Status LEDs on top around (26,-30), they need light holes. J601 and J602 on top are reachable with the lids off.
+- FPGA centre (15,13) on the underside. Status LEDs on top at D704 (24.4,-23.1), D703 (26.9,-26.25), D702 (24.4,-29.4), D701 (26.9,-32.55), rotation 0, at least 4 mm apart under light holes. `place_board.py` has these positions; the wiring agent moves them in the board file, so check there. J601 and J602 on top are reachable with the lids off.
