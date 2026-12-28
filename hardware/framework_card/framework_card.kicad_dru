@@ -1,0 +1,83 @@
+(version 1)
+# JLCPCB 6-layer manufacturing rules for OpenSFP-USB rev2.
+# Source: https://jlcpcb.com/capabilities/pcb-capabilities (Multilayer column), accessed 2026-12-16.
+#   Min via hole/diameter (multilayer): 0.15 / 0.25 mm  -> annular 0.05 mm
+#   Min track/space multilayer 1 oz: 0.09/0.09 mm (3.5 mil); "3 mil is acceptable in BGA fan-outs" (not used)
+#   BGA pad to trace >= 0.09 mm multilayer; "Vias can be placed within BGA pads" (POFV)
+#   Via hole-to-hole spacing 0.2 mm (we use 0.25 mm, plan 02 global constraint, stricter)
+#   Copper clearance from routed board edge >= 0.2 mm (we use 0.3 mm, stricter)
+#   Via hole to track 0.2 mm; inner layer via hole to copper 0.2 mm; PTH to track 0.28 mm; NPTH to track 0.2 mm
+#   Min SMD pad 0.25 x 0.25 mm; pad to silkscreen 0.15 mm
+# Re-read 2026-12-17 for the pre-order audit: no BGA exception exists for any hole rule.
+
+(rule "JLC min drill"
+	(constraint hole_size (min 0.15mm)))
+
+(rule "JLC via annular ring"
+	(condition "A.Type == 'Via'")
+	(constraint annular_width (min 0.05mm)))
+
+(rule "JLC via diameter"
+	(condition "A.Type == 'Via'")
+	(constraint via_diameter (min 0.25mm)))
+
+# One set of values for the whole board: nothing in the ball field uses JLC's "3 mil in BGA fan-outs" allowance
+# (pre-order audit S1, 2026-12-17). The BGA_FANOUT rule area stays on the board as a marker only.
+(rule "JLC track width"
+	(constraint track_width (min 0.09mm)))
+
+(rule "JLC clearance"
+	(constraint clearance (min 0.09mm)))
+
+(rule "JLC hole to hole"
+	(constraint hole_to_hole (min 0.25mm)))
+
+(rule "JLC copper to board edge"
+	(constraint edge_clearance (min 0.3mm)))
+
+# JLC "Via hole to track 0.2 mm" and "Inner layer via hole to copper 0.2 mm": every layer, tracks and planes, no
+# exception inside the ball field (pre-order audit S1, 2026-12-17). Written symmetric: the zone filler evaluates
+# hole clearance with A = zone, B = via (DRC uses A = via); pcb/build_pcb.py fills with this file loaded.
+(rule "JLC via hole to copper"
+	(condition "A.Type == 'Via' || B.Type == 'Via'")
+	(constraint hole_clearance (min 0.2mm)))
+
+(rule "JLC PTH to track"
+	(condition "(A.isPlated() && A.Type == 'Pad') || (B.isPlated() && B.Type == 'Pad')")
+	(constraint hole_clearance (min 0.28mm)))
+
+# JLC "NPTH to Track 0.2mm" (re-audit N1, 2026-12-17): copper on every layer -- tracks, pads, vias and zone fills --
+# keeps 0.2 mm from the edge of a non-plated hole (J501 pegs, J601 / J602 Tag-Connect holes). KiCad 9 has no
+# free-standing hole: an unplated hole is an NPTH pad. Symmetric, like the via rule (the zone filler evaluates with
+# A = zone); pcb/build_pcb.py fills with this file loaded. tests/test_npth_clearance.py checks the copper itself.
+(rule "JLC NPTH to copper"
+	(condition "A.Pad_Type == 'NPTH, mechanical' || B.Pad_Type == 'NPTH, mechanical'")
+	(constraint hole_clearance (min 0.2mm)))
+
+(rule "JLC silk to pad"
+	(condition "B.Type == 'Pad'")
+	(constraint silk_clearance (min 0.15mm)))
+
+# The SFP+ host connector sits inside the cage by design (shared origin, TE 2007194 / Molex 74441 layout).
+(rule "SFP connector inside cage"
+	(condition "A.Reference == 'J501' && B.Reference == 'J502'")
+	(constraint courtyard_clearance (min -50mm)))
+
+# Intra-pair spacing of the 100-ohm pairs is set by the pair geometry (0.2 mm, scripts/impedance.py), necked
+# to 0.15 mm where the TD and lane-3 pairs pass between BGA via-in-pad holes (pcb/routes.yaml). Netclass
+# clearance (0.2 mm) keeps other nets away; this rule only lets P and N of a pair sit at the neck gap.
+(rule "100-ohm pair neck"
+	(condition "A.NetClass == 'SFP_HS' && B.NetClass == 'SFP_HS'")
+	(constraint clearance (min 0.14mm)))
+
+# Lane-3 loopback (DNP 0R bridge R301/R302, test only): the P->P / N->N U-turn of the RX leg next to the
+# bridge pads closes to 0.098 mm between P and N (ledger ruling: 1.35 mm skew, test lane only). JLC 0.09 mm.
+(rule "lane-3 loopback U-turn"
+	(condition "A.NetName == '/fpga_serdes_clk/TEST_LANE3_RX_P' && B.NetName == '/fpga_serdes_clk/TEST_LANE3_RX_N'")
+	(constraint clearance (min 0.09mm)))
+
+# JLC silkscreen legibility (owner silk pass 2026-12-17): text >= 0.8 mm high with a >= 0.15 mm stroke
+(rule "JLC silk text"
+	(condition "A.Layer == 'F.Silkscreen' || A.Layer == 'B.Silkscreen'")
+	(constraint text_height (min 0.8mm))
+	(constraint text_thickness (min 0.15mm)))

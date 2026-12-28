@@ -1,5 +1,7 @@
 # Framework Laptop 13 card: the two boards
 
+> **Superseded.** The card is now one single board, see [`../framework_card/`](../framework_card/). This folder is kept for reference.
+
 A changed copy of `../rev2/` from [nicko170/usbc-sfp](https://github.com/nicko170/usbc-sfp) (commit 7a65b18), modified on 28 December 2026. **Draft: parts placed, not wired, not reviewed, never built.**
 
 | Board | Project | What is on it |

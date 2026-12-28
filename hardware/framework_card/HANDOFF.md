@@ -1,0 +1,19 @@
+# Handoff: wiring and case (28 December 2026)
+
+Card coordinates: KiCad X = 100 + x, Y = 100 - y, in mm. x 0 to 30 across the slot, y 0 is the laptop's side face, +y towards the plug.
+
+## Wiring
+- State: placed, no tracks, no copper areas. Do not run `layout/place_board.py` once wiring has started.
+- Rules: `framework_card.kicad_dru` (upstream's JLCPCB limits). Vias 0.3/0.15 mm. Vias in pads are allowed, JLCPCB fills and caps them on 6 layers.
+- Stack JLC060811-3313, in um: 35 copper, 92 prepreg 3313, 30 copper, 100 core, 30 copper, 218 prepreg 2116 x2, 30 copper, 100 core, 30 copper, 92 prepreg 3313, 35 copper, Er 4.1. **It is not entered in the board file yet**, only the 0.8 mm thickness and 6 layers are.
+- Upstream's pair widths were worked out for 99.4 um prepreg: 90 ohm 0.14 / 0.15 mm, 100 ohm 0.125 / 0.2 mm (track / gap). They have to be calculated again for 92 um.
+- FPGA balls A1 to A14 point at the SFP+ connector. Intended paths on the underside: SFP+ straight down to C305 to C308, USB 3 round the left side (x 7.6 to 10.6) over C301/C302 and through U402 to the plug. `place_board.py` keeps parts out of these lanes ("fast lines").
+- No tracks on the top layer under the metal cage (x 6.9 to 23.1, y below -1), and none under screw heads.
+- Tools and hand-drawn pairs of the two-board version are in `../framework13/layout/` (`router.cpp`, `route.py`, `route_fast.py`, see `../framework13/HANDOFF.md`). The coordinates there do not fit this board.
+
+## Case
+- M2 holes at (3.6,-42.2) (26.4,-42.2) (3.6,-8.3) (26.4,-8.3) (4.1,14.5) (25.9,8.5) (25.9,23.8).
+- Heights used for placing: underside parts up to 2.7 mm outside the laptop (floor 1 mm thick), 1.75 mm in the slot, 1.4 mm at the plug end. Top parts up to 1.4 mm in the slot. Coils 3 mm on top beside the cage.
+- Tub supports may touch the underside only in the areas marked "tub support" in `place_board.py`.
+- USB-C plug footprint origin at y 28.0, cage and connector origin at (15,-3).
+- FPGA centre (15,13) on the underside. Status LEDs on top around (26,-30), they need light holes. J601 and J602 on top are reachable with the lids off.

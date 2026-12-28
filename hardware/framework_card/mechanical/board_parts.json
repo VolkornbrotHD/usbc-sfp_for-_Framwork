@@ -1,0 +1,4585 @@
+{
+"thickness": 0.8,
+"holes": [
+[
+"H6",
+25.900000000000006,
+8.5,
+2.2
+],
+[
+"J502",
+7.875,
+-40.099999999999994,
+1.05
+],
+[
+"J502",
+16.450000000000003,
+-40.099999999999994,
+1.05
+],
+[
+"J502",
+22.125,
+-35.099999999999994,
+1.05
+],
+[
+"J502",
+7.875,
+-30.099999999999994,
+1.05
+],
+[
+"J502",
+22.125,
+-25.099999999999994,
+1.05
+],
+[
+"J502",
+7.875,
+-20.099999999999994,
+1.05
+],
+[
+"J502",
+13.549999999999997,
+-20.099999999999994,
+1.05
+],
+[
+"J502",
+18.950000000000003,
+-20.099999999999994,
+1.05
+],
+[
+"J502",
+7.875,
+-17.299999999999997,
+0.95
+],
+[
+"J502",
+22.125,
+-17.299999999999997,
+0.95
+],
+[
+"J502",
+22.125,
+-15.099999999999994,
+1.05
+],
+[
+"J502",
+7.875,
+-12.599999999999994,
+0.95
+],
+[
+"J502",
+22.125,
+-12.599999999999994,
+0.95
+],
+[
+"J502",
+7.875,
+-10.099999999999994,
+0.85
+],
+[
+"J502",
+7.875,
+-7.599999999999994,
+0.95
+],
+[
+"J502",
+22.125,
+-7.599999999999994,
+0.95
+],
+[
+"J502",
+22.125,
+-5.099999999999994,
+1.05
+],
+[
+"J502",
+10.200000000000003,
+-3.0,
+0.95
+],
+[
+"J502",
+15.0,
+-3.0,
+0.95
+],
+[
+"J502",
+19.799999999999997,
+-3.0,
+0.95
+],
+[
+"J601",
+25.5,
+-12.889999000000003,
+0.9906
+],
+[
+"J601",
+26.516000000000005,
+-20.509998999999993,
+0.9906
+],
+[
+"J601",
+24.483999999999995,
+-20.509998999999993,
+0.9906
+],
+[
+"H7",
+25.900000000000006,
+23.799999999999997,
+2.2
+],
+[
+"H2",
+26.400000000000006,
+-42.19999999999999,
+2.2
+],
+[
+"J501",
+10.200000000000003,
+-9.200000000000003,
+1.55
+],
+[
+"J501",
+19.799999999999997,
+-9.200000000000003,
+1.55
+],
+[
+"H702",
+26.400000000000006,
+-8.299999999999997,
+2.2
+],
+[
+"H3",
+3.5999999999999943,
+-8.299999999999997,
+2.2
+],
+[
+"H5",
+4.099999999999994,
+14.5,
+2.2
+],
+[
+"J602",
+17.599999999999994,
+7.840001000000001,
+0.9906
+],
+[
+"J602",
+18.616,
+2.7600010000000026,
+0.9906
+],
+[
+"J602",
+16.584000000000003,
+2.7600010000000026,
+0.9906
+],
+[
+"H701",
+3.5999999999999943,
+-42.19999999999999,
+2.2
+]
+],
+"outline": [
+[
+10.0,
+28.0
+],
+[
+11.950000000000003,
+28.0
+],
+[
+11.950000000000003,
+28.960001000000005
+],
+[
+18.049999999999997,
+28.960001000000005
+],
+[
+18.049999999999997,
+28.0
+],
+[
+20.0,
+28.0
+],
+[
+20.0,
+30.400000000000006
+],
+[
+22.400000000000006,
+30.400000000000006
+],
+[
+23.900000000000006,
+28.900000000000006
+],
+[
+23.900000000000006,
+26.900000000000006
+],
+[
+26.5,
+26.900000000000006
+],
+[
+28.0,
+25.400000000000006
+],
+[
+28.0,
+3.0999999999999943
+],
+[
+26.5,
+1.5999999999999943
+],
+[
+23.700000000000003,
+1.5999999999999943
+],
+[
+23.700000000000003,
+-5.900000000000006
+],
+[
+27.200000000000003,
+-5.900000000000006
+],
+[
+28.69999899999999,
+-7.400000000000006
+],
+[
+28.69999899999999,
+-43.099999999999994
+],
+[
+27.200000000000003,
+-44.599999999999994
+],
+[
+2.799999999999997,
+-44.599999999999994
+],
+[
+1.2999999999999972,
+-43.099999999999994
+],
+[
+1.2999999999999972,
+-7.400000000000006
+],
+[
+2.799999999999997,
+-5.900000000000006
+],
+[
+6.299999999999997,
+-5.900000000000006
+],
+[
+6.299999999999997,
+1.5999999999999943
+],
+[
+3.5,
+1.5999999999999943
+],
+[
+2.0,
+3.0999999999999943
+],
+[
+2.0,
+25.400000000000006
+],
+[
+3.5,
+26.900000000000006
+],
+[
+6.099999999999994,
+26.900000000000006
+],
+[
+6.099999999999994,
+28.900000000000006
+],
+[
+7.599999999999994,
+30.400000000000006
+],
+[
+10.0,
+30.400000000000006
+]
+],
+"parts": [
+{
+"ref": "C101",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 12.099999999999994,
+"y": -31.599998999999997,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+11.6,
+-31.85,
+12.6,
+-31.35
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C102",
+"value": "1n",
+"footprint": "C_0402_1005Metric",
+"x": 20.0,
+"y": 21.000000999999997,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+19.75,
+20.5,
+20.25,
+21.5
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C103",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 22.400000000000006,
+"y": -32.39999900000001,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+22.0,
+-33.2,
+22.8,
+-31.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C104",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 17.599999999999994,
+"y": -32.39999900000001,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+17.2,
+-33.2,
+18.0,
+-31.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C105",
+"value": "4.7u",
+"footprint": "C_0603_1608Metric",
+"x": 12.799999999999997,
+"y": -38.89999900000001,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+12.0,
+-39.3,
+13.6,
+-38.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C106",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 7.900000000000006,
+"y": -41.799999000000014,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+7.4,
+-42.05,
+8.4,
+-41.55
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C107",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 20.799999999999997,
+"y": -32.39999900000001,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+20.4,
+-33.2,
+21.2,
+-31.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C108",
+"value": "22u",
+"footprint": "C_0603_1608Metric",
+"x": 26.099999999999994,
+"y": -32.39999900000001,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+25.7,
+-33.2,
+26.5,
+-31.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C109",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 24.200000000000003,
+"y": -33.19999899999999,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+23.7,
+-33.45,
+24.7,
+-32.95
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C110",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 19.200000000000003,
+"y": -32.39999900000001,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+18.8,
+-33.2,
+19.6,
+-31.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C111",
+"value": "22u",
+"footprint": "C_0603_1608Metric",
+"x": 7.700000000000003,
+"y": -28.299999000000014,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+6.9,
+-28.7,
+8.5,
+-27.9
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C112",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 5.599999999999994,
+"y": -28.299999000000014,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+5.35,
+-28.8,
+5.85,
+-27.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C113",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 19.200000000000003,
+"y": -35.499999,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+18.8,
+-36.3,
+19.6,
+-34.7
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C114",
+"value": "22u",
+"footprint": "C_0603_1608Metric",
+"x": 7.599999999999994,
+"y": -37.499999,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+6.8,
+-37.9,
+8.4,
+-37.1
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C115",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 5.5,
+"y": -38.89999900000001,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+5.0,
+-39.15,
+6.0,
+-38.65
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C116",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 21.0,
+"y": 19.100001000000006,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+20.5,
+18.85,
+21.5,
+19.35
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C117",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 4.700000000000003,
+"y": -23.299999,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+4.2,
+-23.55,
+5.2,
+-23.05
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C118",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 3.5999999999999943,
+"y": -25.599998999999997,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+3.1,
+-25.85,
+4.1,
+-25.35
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C119",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 8.700000000000003,
+"y": 5.400001000000003,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+8.2,
+5.15,
+9.2,
+5.65
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C120",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 5.099999999999994,
+"y": -26.299999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+4.85,
+-26.8,
+5.35,
+-25.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C121",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 4.599999999999994,
+"y": 6.100001000000006,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+4.35,
+5.6,
+4.85,
+6.6
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C122",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 3.5999999999999943,
+"y": -26.699999000000005,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+3.1,
+-26.95,
+4.1,
+-26.45
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C123",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 6.099999999999994,
+"y": 6.600001000000006,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+5.6,
+6.35,
+6.6,
+6.85
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C124",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 17.200000000000003,
+"y": 12.300000999999995,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+16.95,
+11.8,
+17.45,
+12.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C125",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 17.299999999999997,
+"y": 10.200001,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+16.8,
+9.95,
+17.8,
+10.45
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C126",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 11.799999999999997,
+"y": 10.200001,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+11.3,
+9.95,
+12.3,
+10.45
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C127",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 13.700000000000003,
+"y": 10.300000999999995,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+13.45,
+9.8,
+13.95,
+10.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C128",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 15.700000000000003,
+"y": 10.300000999999995,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+15.45,
+9.8,
+15.95,
+10.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C129",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 16.700000000000003,
+"y": 15.200001,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+16.2,
+14.95,
+17.2,
+15.45
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C130",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 11.799999999999997,
+"y": 13.700001,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+11.55,
+13.2,
+12.05,
+14.2
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C131",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 13.200000000000003,
+"y": 11.800000999999995,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+12.7,
+11.55,
+13.7,
+12.05
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C132",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 10.799999999999997,
+"y": -5.199999000000005,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+10.0,
+-5.6,
+11.6,
+-4.8
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C133",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 10.099999999999994,
+"y": -31.299999000000014,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+9.7,
+-32.1,
+10.5,
+-30.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C134",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 12.200000000000003,
+"y": 9.100001000000006,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+11.7,
+8.85,
+12.7,
+9.35
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C135",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 14.5,
+"y": 8.800000999999995,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+14.0,
+8.55,
+15.0,
+9.05
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C136",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 18.799999999999997,
+"y": 10.100001000000006,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+18.55,
+9.6,
+19.05,
+10.6
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C137",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 12.299999999999997,
+"y": 8.000000999999997,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+11.8,
+7.75,
+12.8,
+8.25
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C138",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 12.599999999999994,
+"y": 5.0000009999999975,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+12.2,
+4.2,
+13.0,
+5.8
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C139",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 11.700000000000003,
+"y": 11.700001,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+11.45,
+11.2,
+11.95,
+12.2
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C140",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 4.900000000000006,
+"y": 3.3000009999999946,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+4.5,
+2.5,
+5.3,
+4.1
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C141",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 15.400000000000006,
+"y": 11.800000999999995,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+14.9,
+11.55,
+15.9,
+12.05
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C142",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 18.700000000000003,
+"y": 11.600001000000006,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+18.2,
+11.35,
+19.2,
+11.85
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C143",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 14.700000000000003,
+"y": 0.100001000000006,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+13.9,
+-0.3,
+15.5,
+0.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C144",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 16.799999999999997,
+"y": 13.800000999999995,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+16.3,
+13.55,
+17.3,
+14.05
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C145",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 18.299999999999997,
+"y": 13.100001000000006,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+18.05,
+12.6,
+18.55,
+13.6
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C146",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 10.200000000000003,
+"y": 11.700001,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+9.7,
+11.45,
+10.7,
+11.95
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C147",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 22.599999999999994,
+"y": 17.600001000000006,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+21.8,
+17.2,
+23.4,
+18.0
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C148",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 13.700000000000003,
+"y": 15.200001,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+13.2,
+14.95,
+14.2,
+15.45
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C149",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 15.200000000000003,
+"y": 15.700001,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+14.95,
+15.2,
+15.45,
+16.2
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C150",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 12.900000000000006,
+"y": 13.300000999999995,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+12.65,
+12.8,
+13.15,
+13.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C151",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 13.700000000000003,
+"y": 16.300000999999995,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+13.2,
+16.05,
+14.2,
+16.55
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C152",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 11.700000000000003,
+"y": 15.200001,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+11.2,
+14.95,
+12.2,
+15.45
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C153",
+"value": "10u",
+"footprint": "C_0603_1608Metric",
+"x": 13.200000000000003,
+"y": 19.000000999999997,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+12.8,
+18.2,
+13.6,
+19.8
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C154",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 15.299999999999997,
+"y": 13.300000999999995,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+15.05,
+12.8,
+15.55,
+13.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C155",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 19.799999999999997,
+"y": 12.700001,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+19.3,
+12.45,
+20.3,
+12.95
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C156",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 14.200000000000003,
+"y": 13.700001,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+13.95,
+13.2,
+14.45,
+14.2
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C157",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 16.700000000000003,
+"y": 16.300000999999995,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+16.2,
+16.05,
+17.2,
+16.55
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C158",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 11.700000000000003,
+"y": 16.300000999999995,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+11.2,
+16.05,
+12.2,
+16.55
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C159",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 10.599999999999994,
+"y": 13.200001,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+10.35,
+12.7,
+10.85,
+13.7
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C160",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 13.900000000000006,
+"y": 17.400001000000003,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+13.4,
+17.15,
+14.4,
+17.65
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C161",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 10.299999999999997,
+"y": 10.200001,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+10.05,
+9.7,
+10.55,
+10.7
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C162",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 10.200000000000003,
+"y": 8.700001,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+9.7,
+8.45,
+10.7,
+8.95
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C163",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 18.200000000000003,
+"y": 15.300000999999995,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+17.95,
+14.8,
+18.45,
+15.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C164",
+"value": "22u",
+"footprint": "C_0603_1608Metric",
+"x": 7.599999999999994,
+"y": -35.89999900000001,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+6.8,
+-36.3,
+8.4,
+-35.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C201",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 24.700000000000003,
+"y": -30.899999000000008,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+24.45,
+-31.4,
+24.95,
+-30.4
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C301",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 8.599999999999994,
+"y": 19.5,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+8.35,
+19.0,
+8.85,
+20.0
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C302",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 9.5,
+"y": 19.5,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+9.25,
+19.0,
+9.75,
+20.0
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C305",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 12.900000000000006,
+"y": -2.5999999999999943,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+12.65,
+-3.1,
+13.15,
+-2.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C306",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 16.75,
+"y": -2.5999999999999943,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+16.5,
+-3.1,
+17.0,
+-2.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C307",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 12.0,
+"y": -2.5999999999999943,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+11.75,
+-3.1,
+12.25,
+-2.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C308",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 17.650000000000006,
+"y": -2.5999999999999943,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+17.4,
+-3.1,
+17.9,
+-2.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C309",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 21.299999999999997,
+"y": 8.900001000000003,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+21.05,
+8.4,
+21.55,
+9.4
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C310",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 21.5,
+"y": 7.900001000000003,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+21.0,
+7.65,
+22.0,
+8.15
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C311",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 24.400000000000006,
+"y": 12.800000999999995,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+23.9,
+12.55,
+24.9,
+13.05
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C312",
+"value": "10n",
+"footprint": "C_0402_1005Metric",
+"x": 24.400000000000006,
+"y": 11.700001,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+23.9,
+11.45,
+24.9,
+11.95
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C313",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 20.0,
+"y": 8.600001000000006,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+19.75,
+8.1,
+20.25,
+9.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C314",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 20.0,
+"y": 6.600001000000006,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+19.75,
+6.1,
+20.25,
+7.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C319",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 24.099999999999994,
+"y": 20.800000999999995,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+23.6,
+20.55,
+24.6,
+21.05
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C320",
+"value": "10n",
+"footprint": "C_0402_1005Metric",
+"x": 22.599999999999994,
+"y": 21.300000999999995,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+22.35,
+20.8,
+22.85,
+21.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C401",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 14.099999999999994,
+"y": -32.599999,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+13.6,
+-32.85,
+14.6,
+-32.35
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C402",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 13.599999999999994,
+"y": -31.099998999999997,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+13.35,
+-31.6,
+13.85,
+-30.6
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C403",
+"value": "4.7n",
+"footprint": "C_0402_1005Metric",
+"x": 19.900000000000006,
+"y": 26.600001000000006,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+19.65,
+26.1,
+20.15,
+27.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C501",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 23.200000000000003,
+"y": 19.200001,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+22.7,
+18.95,
+23.7,
+19.45
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C502",
+"value": "1n",
+"footprint": "C_0402_1005Metric",
+"x": 5.099999999999994,
+"y": -21.299999,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+4.85,
+-21.8,
+5.35,
+-20.8
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C503",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 2.799999999999997,
+"y": -23.399998999999994,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+2.55,
+-23.9,
+3.05,
+-22.9
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C504",
+"value": "22u",
+"footprint": "C_0603_1608Metric",
+"x": 15.200000000000003,
+"y": -5.199999000000005,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+14.4,
+-5.6,
+16.0,
+-4.8
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C505",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 6.0,
+"y": -14.599998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+5.75,
+-15.1,
+6.25,
+-14.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C506",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 3.0,
+"y": -23.399998999999994,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+2.75,
+-23.9,
+3.25,
+-22.9
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C507",
+"value": "22u",
+"footprint": "C_0603_1608Metric",
+"x": 21.0,
+"y": -0.09999899999999684,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+20.2,
+-0.5,
+21.8,
+0.3
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "C508",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 20.200000000000003,
+"y": 0.40000100000000316,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+19.95,
+-0.1,
+20.45,
+0.9
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C601",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 10.799999999999997,
+"y": -19.599998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+10.55,
+-20.1,
+11.05,
+-19.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C602",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 5.900000000000006,
+"y": -16.099998999999997,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+5.4,
+-16.35,
+6.4,
+-15.85
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C603",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 18.599999999999994,
+"y": -11.199999000000005,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+18.1,
+-11.45,
+19.1,
+-10.95
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C604",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 19.799999999999997,
+"y": -14.599998999999997,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+19.3,
+-14.85,
+20.3,
+-14.35
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C605",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 18.599999999999994,
+"y": -16.999999000000003,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+18.1,
+-17.25,
+19.1,
+-16.75
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C606",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 18.599999999999994,
+"y": -15.899998999999994,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+18.1,
+-16.15,
+19.1,
+-15.65
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C607",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 15.099999999999994,
+"y": -19.599998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+14.85,
+-20.1,
+15.35,
+-19.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C608",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 17.299999999999997,
+"y": -19.599998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+17.05,
+-20.1,
+17.55,
+-19.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C609",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 10.900000000000006,
+"y": -7.199999000000005,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+10.65,
+-7.7,
+11.15,
+-6.7
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C610",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 9.700000000000003,
+"y": -19.599998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+9.45,
+-20.1,
+9.95,
+-19.1
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C611",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 18.599999999999994,
+"y": -18.099998999999997,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+18.1,
+-18.35,
+19.1,
+-17.85
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C612",
+"value": "1u",
+"footprint": "C_0402_1005Metric",
+"x": 8.200000000000003,
+"y": -14.599998999999997,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+7.7,
+-14.85,
+8.7,
+-14.35
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C613",
+"value": "15p",
+"footprint": "C_0402_1005Metric",
+"x": 17.299999999999997,
+"y": -5.4999990000000025,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+17.05,
+-6.0,
+17.55,
+-5.0
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C614",
+"value": "15p",
+"footprint": "C_0402_1005Metric",
+"x": 20.599999999999994,
+"y": -10.799999,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+20.1,
+-11.05,
+21.1,
+-10.55
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "C615",
+"value": "100n",
+"footprint": "C_0402_1005Metric",
+"x": 3.5999999999999943,
+"y": -20.899998999999994,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+3.1,
+-21.15,
+4.1,
+-20.65
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "D101",
+"value": "B5819W SL",
+"footprint": "D_SOD-123",
+"x": 13.599999999999994,
+"y": -35.599999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+12.7,
+-37.0,
+14.5,
+-34.2
+],
+"height": 1.35,
+"model": "/usr/share/kicad/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step",
+"dnp": false
+},
+{
+"ref": "D401",
+"value": "SMF5.0A",
+"footprint": "D_SOD-123FL_MDD_SMF",
+"x": 19.799999999999997,
+"y": 23.000000999999997,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+18.9,
+21.6,
+20.7,
+24.4
+],
+"height": 1.1,
+"model": null,
+"dnp": false
+},
+{
+"ref": "D402",
+"value": "PESD24VS1UL,315",
+"footprint": "D_SOD-882",
+"x": 9.799999999999997,
+"y": 25.200001,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+9.3,
+24.9,
+10.3,
+25.5
+],
+"height": 0.5,
+"model": "/usr/share/kicad/3dmodels/Diode_SMD.3dshapes/D_SOD-882.step",
+"dnp": false
+},
+{
+"ref": "D701",
+"value": "KT-0603R",
+"footprint": "LED_0603_KENTO_KT-0603",
+"x": 13.900000000000006,
+"y": -41.099999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+13.5,
+-41.9,
+14.3,
+-40.3
+],
+"height": 0.95,
+"model": null,
+"dnp": false
+},
+{
+"ref": "D702",
+"value": "KT-0603R",
+"footprint": "LED_0603_KENTO_KT-0603",
+"x": 17.0,
+"y": -35.39999900000001,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+16.6,
+-36.2,
+17.4,
+-34.6
+],
+"height": 0.95,
+"model": null,
+"dnp": false
+},
+{
+"ref": "D703",
+"value": "KT-0603R",
+"footprint": "LED_0603_KENTO_KT-0603",
+"x": 19.799999999999997,
+"y": -40.499999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+19.4,
+-41.3,
+20.2,
+-39.7
+],
+"height": 0.95,
+"model": null,
+"dnp": false
+},
+{
+"ref": "D704",
+"value": "KT-0603R",
+"footprint": "LED_0603_KENTO_KT-0603",
+"x": 16.400000000000006,
+"y": -37.69999899999999,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+15.6,
+-38.1,
+17.2,
+-37.3
+],
+"height": 0.95,
+"model": null,
+"dnp": false
+},
+{
+"ref": "FB101",
+"value": "600R@100MHz",
+"footprint": "L_0603_1608Metric",
+"x": 8.200000000000003,
+"y": 10.100001000000006,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+7.4,
+9.7,
+9.0,
+10.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "FB102",
+"value": "600R@100MHz",
+"footprint": "L_0603_1608Metric",
+"x": 9.200000000000003,
+"y": 13.800000999999995,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+8.8,
+13.0,
+9.6,
+14.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "FB103",
+"value": "600R@100MHz",
+"footprint": "L_0603_1608Metric",
+"x": 10.5,
+"y": 6.600001000000006,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+10.1,
+5.8,
+10.9,
+7.4
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "FB104",
+"value": "600R@100MHz",
+"footprint": "L_0603_1608Metric",
+"x": 20.299999999999997,
+"y": 16.800000999999995,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+19.9,
+16.0,
+20.7,
+17.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "FB105",
+"value": "600R@100MHz",
+"footprint": "L_0603_1608Metric",
+"x": 13.700000000000003,
+"y": 19.500000999999997,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+13.3,
+18.7,
+14.1,
+20.3
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "FB301",
+"value": "600R@100MHz",
+"footprint": "L_0603_1608Metric",
+"x": 20.099999999999994,
+"y": 14.800000999999995,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+19.7,
+14.0,
+20.5,
+15.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "FB303",
+"value": "600R@100MHz",
+"footprint": "L_0603_1608Metric",
+"x": 22.700000000000003,
+"y": 20.000000999999997,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+22.3,
+19.2,
+23.1,
+20.8
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "FB401",
+"value": "220R@100MHz",
+"footprint": "L_0805_2012Metric",
+"x": 19.799999999999997,
+"y": 23.800000999999995,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+19.35,
+22.8,
+20.25,
+24.8
+],
+"height": 1.25,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_0805_2012Metric.step",
+"dnp": false
+},
+{
+"ref": "J401",
+"value": "105444-0011",
+"footprint": "USB_C_Plug_Molex_105444",
+"x": 15.0,
+"y": 28.0,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+10.7,
+28.0,
+19.3,
+28.96
+],
+"height": 1.2,
+"model": null,
+"dnp": false
+},
+{
+"ref": "J501",
+"value": "HC-SFP-20P",
+"footprint": "Molex_SFP_74441-0010_Host_1x20_P0.8mm",
+"x": 15.0,
+"y": -3.0,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+9.5,
+-13.3,
+20.5,
+-5.1
+],
+"height": 9.7,
+"model": null,
+"dnp": false
+},
+{
+"ref": "J502",
+"value": "HC-SFP-01L",
+"footprint": "TE_SFP_Cage_1x1_MSA_HostLayout_2227302_2007194",
+"x": 15.0,
+"y": -3.0,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+7.75,
+-51.7,
+22.25,
+-3.0
+],
+"height": 9.7,
+"model": null,
+"dnp": false
+},
+{
+"ref": "J601",
+"value": "TC2050-IDC-NL",
+"footprint": "Tag-Connect_TC2050-IDC-NL_2x05_P1.27mm_Vertical",
+"x": 25.5,
+"y": -16.699999000000005,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+23.989,
+-21.005,
+27.011,
+-12.395
+],
+"height": 0,
+"model": null,
+"dnp": false
+},
+{
+"ref": "J602",
+"value": "TC2030-IDC-NL",
+"footprint": "Tag-Connect_TC2030-IDC-NL_2x03_P1.27mm_Vertical",
+"x": 17.599999999999994,
+"y": 5.300000999999995,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+16.089,
+2.265,
+19.111,
+8.335
+],
+"height": 0,
+"model": null,
+"dnp": false
+},
+{
+"ref": "L101",
+"value": "FNR4030S2R2MT",
+"footprint": "L_Changjiang_FNR4030S",
+"x": 25.5,
+"y": -37.499999,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+23.5,
+-39.5,
+27.5,
+-35.5
+],
+"height": 3.0,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_Changjiang_FNR4030S.step",
+"dnp": false
+},
+{
+"ref": "L102",
+"value": "FNR4030S2R2MT",
+"footprint": "L_Changjiang_FNR4030S",
+"x": 4.5,
+"y": -32.799999000000014,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+2.5,
+-34.8,
+6.5,
+-30.8
+],
+"height": 3.0,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_Changjiang_FNR4030S.step",
+"dnp": false
+},
+{
+"ref": "L103",
+"value": "FNR4030S2R2MT",
+"footprint": "L_Changjiang_FNR4030S",
+"x": 4.5,
+"y": -37.499999,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+2.5,
+-39.5,
+6.5,
+-35.5
+],
+"height": 3.0,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_Changjiang_FNR4030S.step",
+"dnp": false
+},
+{
+"ref": "L501",
+"value": "FNR4030S4R7MT",
+"footprint": "L_Changjiang_FNR4030S",
+"x": 4.5,
+"y": -12.999999000000003,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+2.5,
+-15.0,
+6.5,
+-11.0
+],
+"height": 3.0,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_Changjiang_FNR4030S.step",
+"dnp": false
+},
+{
+"ref": "L502",
+"value": "FNR4030S4R7MT",
+"footprint": "L_Changjiang_FNR4030S",
+"x": 4.5,
+"y": -17.699999000000005,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+2.5,
+-19.7,
+6.5,
+-15.7
+],
+"height": 3.0,
+"model": "/usr/share/kicad/3dmodels/Inductor_SMD.3dshapes/L_Changjiang_FNR4030S.step",
+"dnp": false
+},
+{
+"ref": "R101",
+"value": "45.3k",
+"footprint": "R_0402_1005Metric",
+"x": 25.400000000000006,
+"y": -34.599999,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+24.875,
+-34.87,
+25.925,
+-34.33
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R102",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 27.400000000000006,
+"y": -34.599999,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+26.875,
+-34.87,
+27.925,
+-34.33
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R103",
+"value": "20k",
+"footprint": "R_0402_1005Metric",
+"x": 4.200000000000003,
+"y": -28.299999000000014,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+3.93,
+-28.825,
+4.47,
+-27.775
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R104",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 4.200000000000003,
+"y": -28.299999000000014,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+3.93,
+-28.825,
+4.47,
+-27.775
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R105",
+"value": "12k",
+"footprint": "R_0402_1005Metric",
+"x": 8.700000000000003,
+"y": -32.599999,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+8.43,
+-33.125,
+8.97,
+-32.075
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R106",
+"value": "20k",
+"footprint": "R_0402_1005Metric",
+"x": 9.200000000000003,
+"y": -34.19999899999999,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+8.675,
+-34.47,
+9.725,
+-33.93
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R107",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 20.400000000000006,
+"y": -12.999999000000003,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+20.13,
+-13.525,
+20.67,
+-12.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R108",
+"value": "100k",
+"footprint": "R_0402_1005Metric",
+"x": 7.099999999999994,
+"y": -32.999999,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+6.575,
+-33.27,
+7.625,
+-32.73
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R109",
+"value": "100k",
+"footprint": "R_0402_1005Metric",
+"x": 7.099999999999994,
+"y": 2.8000009999999946,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+6.575,
+2.53,
+7.625,
+3.07
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R110",
+"value": "33k",
+"footprint": "R_0402_1005Metric",
+"x": 9.700000000000003,
+"y": 2.600001000000006,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+9.175,
+2.33,
+10.225,
+2.87
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R111",
+"value": "47k",
+"footprint": "R_0402_1005Metric",
+"x": 11.799999999999997,
+"y": 2.600001000000006,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+11.275,
+2.33,
+12.325,
+2.87
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R112",
+"value": "12k",
+"footprint": "R_0402_1005Metric",
+"x": 6.599999999999994,
+"y": 5.600001000000006,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+6.33,
+5.075,
+6.87,
+6.125
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R113",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 7.099999999999994,
+"y": 4.0000009999999975,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+6.575,
+3.73,
+7.625,
+4.27
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R114",
+"value": "0",
+"footprint": "R_0603_1608Metric",
+"x": 10.299999999999997,
+"y": -39.299999000000014,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+9.888,
+-40.1,
+10.713,
+-38.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R115",
+"value": "0",
+"footprint": "R_0805_2012Metric",
+"x": 24.700000000000003,
+"y": -32.299999000000014,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+24.075,
+-33.3,
+25.325,
+-31.3
+],
+"height": 1.25,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+"dnp": false
+},
+{
+"ref": "R116",
+"value": "0",
+"footprint": "R_0603_1608Metric",
+"x": 5.599999999999994,
+"y": -27.899998999999994,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+5.188,
+-28.7,
+6.013,
+-27.1
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R117",
+"value": "0",
+"footprint": "R_0805_2012Metric",
+"x": 8.200000000000003,
+"y": -4.799999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+7.575,
+-5.8,
+8.825,
+-3.8
+],
+"height": 1.25,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step",
+"dnp": false
+},
+{
+"ref": "R118",
+"value": "0",
+"footprint": "R_0603_1608Metric",
+"x": 12.299999999999997,
+"y": 0.5000009999999975,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+11.888,
+-0.3,
+12.713,
+1.3
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R119",
+"value": "0",
+"footprint": "R_0603_1608Metric",
+"x": 9.700000000000003,
+"y": 4.0000009999999975,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+8.9,
+3.588,
+10.5,
+4.413
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R120",
+"value": "0",
+"footprint": "R_0603_1608Metric",
+"x": 4.599999999999994,
+"y": 4.800000999999995,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+4.188,
+4.0,
+5.013,
+5.6
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R121",
+"value": "0",
+"footprint": "R_0603_1608Metric",
+"x": 6.799999999999997,
+"y": 8.700001,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+6.388,
+7.9,
+7.213,
+9.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R122",
+"value": "0",
+"footprint": "R_0402_1005Metric",
+"x": 21.5,
+"y": 15.200001,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+21.23,
+14.675,
+21.77,
+15.725
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": true
+},
+{
+"ref": "R123",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 22.099999999999994,
+"y": 15.800000999999995,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+21.575,
+15.53,
+22.625,
+16.07
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R124",
+"value": "33k",
+"footprint": "R_0402_1005Metric",
+"x": 7.799999999999997,
+"y": 9.999999974752427e-07,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+7.53,
+-0.525,
+8.07,
+0.525
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R125",
+"value": "47k",
+"footprint": "R_0402_1005Metric",
+"x": 9.5,
+"y": -0.4999990000000025,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+8.975,
+-0.77,
+10.025,
+-0.23
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R126",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 9.799999999999997,
+"y": -6.9999990000000025,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+9.53,
+-7.525,
+10.07,
+-6.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R127",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 12.099999999999994,
+"y": 5.800000999999995,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+11.575,
+5.53,
+12.625,
+6.07
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R128",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 3.5,
+"y": 4.800000999999995,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+3.23,
+4.275,
+3.77,
+5.325
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R201",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 10.099999999999994,
+"y": 18.400001000000003,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+9.83,
+17.875,
+10.37,
+18.925
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R202",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 14.599999999999994,
+"y": 18.800000999999995,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+14.33,
+18.275,
+14.87,
+19.325
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R203",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 11.200000000000003,
+"y": 18.500000999999997,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+10.93,
+17.975,
+11.47,
+19.025
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R204",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 11.200000000000003,
+"y": 18.500000999999997,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+10.93,
+17.975,
+11.47,
+19.025
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R205",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 12.299999999999997,
+"y": 17.900001000000003,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+12.03,
+17.375,
+12.57,
+18.425
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R206",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 20.0,
+"y": 19.100001000000006,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+19.475,
+18.83,
+20.525,
+19.37
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R207",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 10.099999999999994,
+"y": 16.400001000000003,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+9.83,
+15.875,
+10.37,
+16.925
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R208",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 13.900000000000006,
+"y": -6.9999990000000025,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+13.63,
+-7.525,
+14.17,
+-6.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R209",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 20.400000000000006,
+"y": -7.199999000000005,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+20.13,
+-7.725,
+20.67,
+-6.675
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R210",
+"value": "33",
+"footprint": "R_0402_1005Metric",
+"x": 14.5,
+"y": 4.5000009999999975,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+13.975,
+4.23,
+15.025,
+4.77
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R211",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 20.5,
+"y": -19.999999000000003,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+20.23,
+-20.525,
+20.77,
+-19.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R212",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 20.0,
+"y": 18.000000999999997,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+19.475,
+17.73,
+20.525,
+18.27
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R213",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 21.599999999999994,
+"y": -21.199999000000005,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+21.33,
+-21.725,
+21.87,
+-20.675
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R214",
+"value": "100",
+"footprint": "R_0402_1005Metric",
+"x": 20.200000000000003,
+"y": -17.999999000000003,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+19.93,
+-18.525,
+20.47,
+-17.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R215",
+"value": "100",
+"footprint": "R_0402_1005Metric",
+"x": 16.200000000000003,
+"y": -19.999999000000003,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+15.93,
+-20.525,
+16.47,
+-19.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R216",
+"value": "100",
+"footprint": "R_0402_1005Metric",
+"x": 12.0,
+"y": -19.599998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+11.73,
+-20.125,
+12.27,
+-19.075
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R217",
+"value": "100",
+"footprint": "R_0402_1005Metric",
+"x": 14.599999999999994,
+"y": -28.099998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+14.33,
+-28.625,
+14.87,
+-27.575
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R301",
+"value": "0",
+"footprint": "R_0402_1005Metric",
+"x": 20.200000000000003,
+"y": 8.900001000000003,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+19.93,
+8.375,
+20.47,
+9.425
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": true
+},
+{
+"ref": "R302",
+"value": "0",
+"footprint": "R_0402_1005Metric",
+"x": 21.599999999999994,
+"y": 9.000000999999997,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+21.075,
+8.73,
+22.125,
+9.27
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": true
+},
+{
+"ref": "R303",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 23.900000000000006,
+"y": 13.400001000000003,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+23.63,
+12.875,
+24.17,
+13.925
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R304",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 24.400000000000006,
+"y": 13.900001000000003,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+23.875,
+13.63,
+24.925,
+14.17
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": true
+},
+{
+"ref": "R307",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 15.599999999999994,
+"y": 20.500000999999997,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+15.075,
+20.23,
+16.125,
+20.77
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R308",
+"value": "22",
+"footprint": "R_0402_1005Metric",
+"x": 17.599999999999994,
+"y": 20.500000999999997,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+17.075,
+20.23,
+18.125,
+20.77
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R309",
+"value": "100",
+"footprint": "R_0402_1005Metric",
+"x": 18.900000000000006,
+"y": 7.5000009999999975,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+18.63,
+6.975,
+19.17,
+8.025
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": true
+},
+{
+"ref": "R401",
+"value": "5.1k",
+"footprint": "R_0402_1005Metric",
+"x": 9.599999999999994,
+"y": 25.200001,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+9.075,
+24.93,
+10.125,
+25.47
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R402",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 14.0,
+"y": 1.9000010000000032,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+13.73,
+1.375,
+14.27,
+2.425
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R403",
+"value": "5.1k",
+"footprint": "R_0402_1005Metric",
+"x": 11.0,
+"y": -27.599998999999997,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+10.475,
+-27.87,
+11.525,
+-27.33
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R404",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 13.0,
+"y": -27.599998999999997,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+12.475,
+-27.87,
+13.525,
+-27.33
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R405",
+"value": "27",
+"footprint": "R_0402_1005Metric",
+"x": 15.0,
+"y": 7.200001,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+14.73,
+6.675,
+15.27,
+7.725
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R406",
+"value": "27",
+"footprint": "R_0402_1005Metric",
+"x": 18.900000000000006,
+"y": 5.5000009999999975,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+18.63,
+4.975,
+19.17,
+6.025
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R407",
+"value": "1M",
+"footprint": "R_0402_1005Metric",
+"x": 20.400000000000006,
+"y": 27.100001000000006,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+19.875,
+26.83,
+20.925,
+27.37
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R501",
+"value": "100k",
+"footprint": "R_0402_1005Metric",
+"x": 18.200000000000003,
+"y": -13.299999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+17.93,
+-13.825,
+18.47,
+-12.775
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R502",
+"value": "0.47",
+"footprint": "R_0603_1608Metric",
+"x": 19.400000000000006,
+"y": -5.199999000000005,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+18.6,
+-5.612,
+20.2,
+-4.787
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R503",
+"value": "0.47",
+"footprint": "R_0603_1608Metric",
+"x": 21.799999999999997,
+"y": 0.7000010000000003,
+"rot": 90.0,
+"bottom": false,
+"rect": [
+21.388,
+-0.1,
+22.213,
+1.5
+],
+"height": 0.95,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step",
+"dnp": false
+},
+{
+"ref": "R504",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 3.5,
+"y": -12.999999000000003,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+2.975,
+-13.27,
+4.025,
+-12.73
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R505",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 5.799999999999997,
+"y": -11.899998999999994,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+5.275,
+-12.17,
+6.325,
+-11.63
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R506",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 4.400000000000006,
+"y": -14.099998999999997,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+3.875,
+-14.37,
+4.925,
+-13.83
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R507",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 3.9000000000000057,
+"y": -15.199999000000005,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+3.375,
+-15.47,
+4.425,
+-14.93
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R508",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 7.900000000000006,
+"y": -15.699999000000005,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+7.375,
+-15.97,
+8.425,
+-15.43
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R509",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 12.299999999999997,
+"y": -9.599998999999997,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+11.775,
+-9.87,
+12.825,
+-9.33
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R510",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 19.299999999999997,
+"y": -12.799999,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+19.03,
+-13.325,
+19.57,
+-12.275
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R511",
+"value": "4.7k",
+"footprint": "R_0402_1005Metric",
+"x": 5.799999999999997,
+"y": -12.999999000000003,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+5.275,
+-13.27,
+6.325,
+-12.73
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R601",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 13.900000000000006,
+"y": -9.199999000000005,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+13.63,
+-9.725,
+14.17,
+-8.675
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R602",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 5.900000000000006,
+"y": -25.799999,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+5.375,
+-26.07,
+6.425,
+-25.53
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R603",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 25.5,
+"y": -14.199999000000005,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+24.975,
+-14.47,
+26.025,
+-13.93
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R604",
+"value": "33",
+"footprint": "R_0402_1005Metric",
+"x": 19.299999999999997,
+"y": -7.199999000000005,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+19.03,
+-7.725,
+19.57,
+-6.675
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R605",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 20.0,
+"y": 16.900001000000003,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+19.475,
+16.63,
+20.525,
+17.17
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R606",
+"value": "10k",
+"footprint": "R_0402_1005Metric",
+"x": 21.700000000000003,
+"y": 17.400001000000003,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+21.43,
+16.875,
+21.97,
+17.925
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R607",
+"value": "100k",
+"footprint": "R_0402_1005Metric",
+"x": 20.400000000000006,
+"y": 10.500000999999997,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+19.875,
+10.23,
+20.925,
+10.77
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R608",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 12.0,
+"y": -6.9999990000000025,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+11.73,
+-7.525,
+12.27,
+-6.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R609",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 18.900000000000006,
+"y": 1.0000009999999975,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+18.63,
+0.475,
+19.17,
+1.525
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R610",
+"value": "33",
+"footprint": "R_0402_1005Metric",
+"x": 18.900000000000006,
+"y": -0.9999990000000025,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+18.63,
+-1.525,
+19.17,
+-0.475
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R611",
+"value": "33",
+"footprint": "R_0402_1005Metric",
+"x": 14.5,
+"y": 5.600001000000006,
+"rot": 180.0,
+"bottom": false,
+"rect": [
+13.975,
+5.33,
+15.025,
+5.87
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R612",
+"value": "33",
+"footprint": "R_0402_1005Metric",
+"x": 20.0,
+"y": 4.600001000000006,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+19.73,
+4.075,
+20.27,
+5.125
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R701",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 12.099999999999994,
+"y": -40.299999000000014,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+11.575,
+-40.57,
+12.625,
+-40.03
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R702",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 16.200000000000003,
+"y": -31.599998999999997,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+15.93,
+-32.125,
+16.47,
+-31.075
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R703",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 19.799999999999997,
+"y": -38.099999,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+19.53,
+-38.625,
+20.07,
+-37.575
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "R704",
+"value": "1k",
+"footprint": "R_0402_1005Metric",
+"x": 15.700000000000003,
+"y": -35.89999900000001,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+15.43,
+-36.425,
+15.97,
+-35.375
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Resistor_SMD.3dshapes/R_0402_1005Metric.step",
+"dnp": false
+},
+{
+"ref": "U1",
+"value": "GW5AT-LV15MG132C1/I0",
+"footprint": "Gowin_MBGA-132_8.0x8.0mm_Layout14x14_P0.5mm_Ball0.3mm_Pad0.25mm_NSMD",
+"x": 15.0,
+"y": 13.0,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+11.0,
+9.0,
+19.0,
+17.0
+],
+"height": 1.35,
+"model": null,
+"dnp": false
+},
+{
+"ref": "U101",
+"value": "TPS22918DBVR",
+"footprint": "TI_SOT-23-6_DBV0006A_P0.95mm",
+"x": 17.299999999999997,
+"y": 19.600001000000006,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+16.5,
+18.15,
+18.1,
+21.05
+],
+"height": 1.45,
+"model": null,
+"dnp": false
+},
+{
+"ref": "U102",
+"value": "XC6206P332MR-G",
+"footprint": "SOT-23-3",
+"x": 11.0,
+"y": -42.69999999999999,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+10.2,
+-44.15,
+11.8,
+-41.25
+],
+"height": 1.45,
+"model": "/usr/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-3.step",
+"dnp": false
+},
+{
+"ref": "U103",
+"value": "TLV62569PDDCR",
+"footprint": "TI_SOT-23-6_DDC0006A_P0.95mm",
+"x": 25.0,
+"y": -36.19999899999999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+23.55,
+-37.0,
+26.45,
+-35.4
+],
+"height": 1.45,
+"model": null,
+"dnp": false
+},
+{
+"ref": "U104",
+"value": "TLV62569PDDCR",
+"footprint": "TI_SOT-23-6_DDC0006A_P0.95mm",
+"x": 4.200000000000003,
+"y": -31.599998999999997,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+2.75,
+-32.4,
+5.65,
+-30.8
+],
+"height": 1.45,
+"model": null,
+"dnp": false
+},
+{
+"ref": "U105",
+"value": "TLV62569PDDCR",
+"footprint": "TI_SOT-23-6_DDC0006A_P0.95mm",
+"x": 4.200000000000003,
+"y": -36.099999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+2.75,
+-36.9,
+5.65,
+-35.3
+],
+"height": 1.45,
+"model": null,
+"dnp": false
+},
+{
+"ref": "U106",
+"value": "TPS7A2018PDBVR",
+"footprint": "SOT-23-5",
+"x": 5.099999999999994,
+"y": -22.199999000000005,
+"rot": -90.0,
+"bottom": false,
+"rect": [
+3.65,
+-23.0,
+6.55,
+-21.4
+],
+"height": 1.45,
+"model": "/usr/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+"dnp": false
+},
+{
+"ref": "U107",
+"value": "TLV75801PDBVR",
+"footprint": "SOT-23-5",
+"x": 11.400000000000006,
+"y": 3.5000009999999975,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+10.6,
+2.05,
+12.2,
+4.95
+],
+"height": 1.45,
+"model": "/usr/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+"dnp": false
+},
+{
+"ref": "U108",
+"value": "TLV75801PDBVR",
+"footprint": "SOT-23-5",
+"x": 8.900000000000006,
+"y": -0.09999899999999684,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+8.1,
+-1.55,
+9.7,
+1.35
+],
+"height": 1.45,
+"model": "/usr/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+"dnp": false
+},
+{
+"ref": "U109",
+"value": "TLV75801PDBVR",
+"footprint": "SOT-23-5",
+"x": 7.5,
+"y": 3.900001000000003,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+6.05,
+3.1,
+8.95,
+4.7
+],
+"height": 1.45,
+"model": "/usr/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-5.step",
+"dnp": false
+},
+{
+"ref": "U201",
+"value": "W25Q128JVSIQ",
+"footprint": "SOIC-8_5.3x5.3mm_P1.27mm",
+"x": 18.099999999999994,
+"y": -25.799999,
+"rot": 90.0,
+"bottom": true,
+"rect": [
+15.45,
+-28.45,
+20.75,
+-23.15
+],
+"height": 2.16,
+"model": "/usr/share/kicad/3dmodels/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step",
+"dnp": false
+},
+{
+"ref": "U401",
+"value": "USBLC6-2SC6",
+"footprint": "SOT-23-6",
+"x": 16.900000000000006,
+"y": 23.600001000000006,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+15.45,
+22.8,
+18.35,
+24.4
+],
+"height": 1.45,
+"model": "/usr/share/kicad/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step",
+"dnp": false
+},
+{
+"ref": "U402",
+"value": "TPD4E05U06DQAR",
+"footprint": "TI_USON-10_DQA0010A_2.5x1.0mm_P0.5mm",
+"x": 12.599999999999994,
+"y": 24.200000000000003,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+11.35,
+23.7,
+13.85,
+24.7
+],
+"height": 0.6,
+"model": "/usr/share/kicad/3dmodels/Package_SON.3dshapes/USON-10_2.5x1.0mm_P0.5mm.step",
+"dnp": false
+},
+{
+"ref": "U501",
+"value": "TPS22918DBVR",
+"footprint": "TI_SOT-23-6_DBV0006A_P0.95mm",
+"x": 4.599999999999994,
+"y": -18.499999000000003,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+3.8,
+-19.95,
+5.4,
+-17.05
+],
+"height": 1.45,
+"model": null,
+"dnp": false
+},
+{
+"ref": "U601",
+"value": "RP2040",
+"footprint": "QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm",
+"x": 13.400000000000006,
+"y": -14.399998999999994,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+9.9,
+-17.9,
+16.9,
+-10.9
+],
+"height": 0.9,
+"model": "/usr/share/kicad/3dmodels/Package_DFN_QFN.3dshapes/QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm.step",
+"dnp": false
+},
+{
+"ref": "U602",
+"value": "W25Q128JVSIQ",
+"footprint": "SOIC-8_5.3x5.3mm_P1.27mm",
+"x": 10.400000000000006,
+"y": -24.099998999999997,
+"rot": 0.0,
+"bottom": true,
+"rect": [
+7.75,
+-26.75,
+13.05,
+-21.45
+],
+"height": 2.16,
+"model": "/usr/share/kicad/3dmodels/Package_SO.3dshapes/SOIC-8_5.3x5.3mm_P1.27mm.step",
+"dnp": false
+},
+{
+"ref": "Y301",
+"value": "CO53D6-125.000-33KDTSN",
+"footprint": "Oscillator_SMD_HCI_CO53D6-6Pin_5.0x3.2mm_P1.27mm",
+"x": 21.400000000000006,
+"y": 12.400001000000003,
+"rot": -90.0,
+"bottom": true,
+"rect": [
+19.8,
+9.9,
+23.0,
+14.9
+],
+"height": 1.4,
+"model": null,
+"dnp": false
+},
+{
+"ref": "Y303",
+"value": "SX3M25.000M20F30TNN",
+"footprint": "Oscillator_SMD_SCTF_SX3M-4Pin_3.2x2.5mm",
+"x": 16.900000000000006,
+"y": 18.400001000000003,
+"rot": 0.0,
+"bottom": false,
+"rect": [
+15.3,
+17.15,
+18.5,
+19.65
+],
+"height": 1.2,
+"model": null,
+"dnp": false
+},
+{
+"ref": "Y601",
+"value": "ABM8-272-T3",
+"footprint": "Crystal_SMD_3225-4Pin_3.2x2.5mm",
+"x": 16.599999999999994,
+"y": -8.299999,
+"rot": 180.0,
+"bottom": true,
+"rect": [
+15.0,
+-9.55,
+18.2,
+-7.05
+],
+"height": 1.0,
+"model": "/usr/share/kicad/3dmodels/Crystal.3dshapes/Crystal_SMD_3225-4Pin_3.2x2.5mm.step",
+"dnp": false
+}
+]
+}

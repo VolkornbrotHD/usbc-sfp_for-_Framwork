@@ -1,0 +1,37 @@
+# Framework Laptop 13 card on one board
+
+A changed copy of `../rev2/` from [nicko170/usbc-sfp](https://github.com/nicko170/usbc-sfp) (commit 7a65b18), modified on 28 December 2026. **Draft: parts placed, not wired, not reviewed, never built.** It replaces the two-board version in `../framework13/`.
+
+Open `framework_card.kicad_pro`. One board, 0.8 mm thick, 6 layers. The FPGA sits on the underside in the slot part. The SFP+ cage and the coils are on top, the RP2040 and most supply parts on the underside below the cage.
+
+The outline inside the laptop, the screw holes, the height limits and the choice of cage come from [SFP-Framwork-13](https://github.com/VolkornbrotHD/SFP-Framwork-13). The board is 26 mm wide in the slot, 27.4 mm outside and 17.4 mm where it passes the laptop's side wall, for a case 30 mm wide.
+
+## Differences from upstream's circuit
+- USB-C plug (Molex 105444) instead of the socket. The laptop's transmitter arrives on A2/A3, our transmitter is on B11/B10. **Needs an independent check.**
+- Only USB lane 0 is used. Lane 1 of the FPGA is open, and its two capacitors and one ESD part are gone.
+- A plug has one CC contact. The CC2 net stays and is held at 0 V, so upstream's firmware should choose lane 0 without a change.
+- SFP+ cage HCTL HC-SFP-01L and connector HC-SFP-20P instead of the TE and Molex parts.
+- Test points have 0.6 mm pads instead of 1 mm. The two plated M2 holes have a 3.8 mm pad instead of 4.4 mm.
+
+## Checked
+- Every part is on the board and every pad has the net from the schematic. The 217 nets are the same as in the two-board version.
+- KiCad's electrical rule check: 0 violations.
+- KiCad's layout rule check, apart from missing wires: the outer two pads on each side of the USB-C plug are 0.11 mm from the edge of its tongue (that is how the footprint is drawn). The other reports are parts inside the drawn courtyards of the cage, the FPGA and neighbouring capacitors, and printed markings that touch pads.
+- Straight distances: SFP+ 12 to 13 mm from FPGA to capacitors, USB 3 about 18 mm from FPGA to plug. Every FPGA supply ball has a capacitor within 4.5 mm.
+
+## Still to check
+- **Cage on a 0.8 mm board.** HCTL asks for at least 1.57 mm, but the USB-C plug needs 0.8 mm. It can be soldered, the pins stick out about 2.2 mm, and the case has to take the force of plugging in a module. That is a judgement, not a test.
+- **Layer stack.** JLCPCB's calculator data of May 2025 has a 6-layer 0.8 mm stack, JLC060811-3313. Its current page lists 6 layers only from 1.2 mm, so check the order form first.
+- The HCTL footprints against their own drawings.
+
+## Rebuilding
+```
+/usr/bin/python3 sch/build_sch.py
+kicad-cli sch export netlist -o layout/framework_card.net framework_card.kicad_sch
+/usr/bin/python3 layout/place_board.py
+/usr/bin/python3 layout/check_board.py framework_card
+```
+`build_sch.py` overwrites the schematic files. `place_board.py` overwrites the board, **including any wiring**.
+
+## Licence and credits
+Hardware CERN-OHL-S-2.0, scripts MIT, see [LICENSE](../../LICENSE) and [the full CERN text](../../LICENSES/CERN-OHL-S-2.0.txt). The board outline inside the laptop follows Framework's [`ExpansionCard.scad`](https://github.com/FrameworkComputer/ExpansionCards), (c) 2021 Nirav Patel / Framework Computer, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified.
