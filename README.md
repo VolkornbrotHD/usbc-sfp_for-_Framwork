@@ -2,7 +2,15 @@
 
 Open-hardware USB-C to SFP+ network adapter: a Gowin GW5AT-15 FPGA terminates USB 3 on its own SerDes lanes and drives an SFP+ cage at 10.3125 Gbps, with an RP2040 as management MCU (JTAG probe, config-flash updater, SFP I2C, console).
 
-**Status (2026-12-16): design and software phase. No board has been ordered or built.** Nothing below is measured on hardware. Rev A is intended as the test platform.
+## This fork: Framework Expansion Card version
+
+This fork adapts the design to a card for the Framework Laptop 13 expansion bay: one 0.8 mm, six-layer board with a USB-C plug and an SFP+ cage, in a case printed from the same outline. Folder: `hardware/framework_card/`.
+
+**Status (2026-12-28): the board is wired (commit 1036539) and the case is drafted. Nobody has reviewed the board, there are no order files, and nothing has been built or tested on hardware. Do not order it.** Known open issues, including solder-mask-only vias under the SFP+ cage, are listed in the handoff: [hardware/framework_card/HANDOFF.md](hardware/framework_card/HANDOFF.md). The card's own notes are in [hardware/framework_card/README.md](hardware/framework_card/README.md).
+
+## Upstream rev2 design
+
+**Status of the rev2 design (2026-12-16): design and software phase. No board has been ordered or built.** Nothing below is measured on hardware. Rev A is intended as the test platform.
 
 ## What it is
 
@@ -27,6 +35,7 @@ The FPGA fit is the main open gate: the Gen 1 datapath synthesised at 20,394 LUT
 | Path | Contents |
 |---|---|
 | `hardware/rev2/` | KiCad project, verified symbol/footprint library, fab outputs (Plan 02) |
+| `hardware/framework_card/` | This fork's Framework card version: one board, wired, plus enclosure; see `HANDOFF.md` there |
 | `fpga/rev2/`, `fpga/gowin_serdes/` | gateware and the TOML-to-CSR SerDes flow (Plan 01) |
 | `firmware/rp2040/` | RP2040 management firmware, host unit tests (Plan 03) |
 | `software/opensfp-ctl/` | Rust host CLI |
