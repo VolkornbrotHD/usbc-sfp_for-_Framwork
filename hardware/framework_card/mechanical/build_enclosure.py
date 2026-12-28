@@ -62,6 +62,7 @@ M2 = [(3.4, FRONT + 3.5), (26.6, FRONT + 3.5), (3.3, -2.9), (26.7, -2.9)]
 SCREWS_OUT = [(3.6, -42.2), (26.4, -42.2), (3.6, -8.3), (26.4, -8.3)]   # M2x3 pan head, all board screws
 SCREWS_SLOT = [(4.1, 14.5), (25.9, 8.5), (25.9, 23.8)]
 SCREW_L, TAP_END = 3.0, -0.25    # blind holes, 0.75 mm of floor stays
+LED_D = 1.2                     # light holes above the status LEDs
 FRONT_LEDGE_X = 13.0            # the ledge under the board's front edge starts here; U102 sits left of it
 HEAD_D, HEAD_H = 4.0, 1.6       # M2 pan head, ISO 7045
 M16 = [(4.0, 28.4), (26.0, 28.4)]
@@ -171,6 +172,7 @@ else:
         (6.3, y0), (6.3, -5.9), (1.3, -5.9)], corners, CORNER),
         "parts": [dummy("U1", "GW5AT-15 (position provisional)", 15, 14.5, 8, 8, FPGA_H, True)]}
 PARTS = [p for p in BOARD["parts"] if not p["dnp"]]
+LEDS = [(p["x"], p["y"]) for p in PARTS if p["ref"].startswith("D7") and not p["bottom"]]     # status LEDs, light holes in the outer lid
 FPGA = next(p for p in PARTS if p["ref"] == "U1")
 FX, FY = [(FPGA["rect"][i] + FPGA["rect"][i + 2]) / 2 for i in (0, 1)]
 assert FPGA["bottom"], "the heat block expects the FPGA on the underside"
@@ -289,6 +291,7 @@ top_body = fuse("Outer_lid_body", [
 top_body.Refine = True
 top_lid = cut("Outer_lid", top_body, fuse("Outer_lid_cuts", [
     csk("Csk_M2_%d" % i, x, y, TOP + LID_T, LID_T, 4.0, 2.2) for i, (x, y) in enumerate(M2)]
+    + [cyl("LED_hole_%d" % i, x, y, TOP - 1, TOP + 3, LED_D) for i, (x, y) in enumerate(LEDS)]
     + [box("Bend_relief_%d" % i, x, -bend_o - .5, TOP - 1, x + RELIEF, 1, TOP + 3) for i, x in enumerate((FLAP[0] - RELIEF, FLAP[1]))]))
 
 # -------------------------------------------------------------------- boards
@@ -479,6 +482,8 @@ for n, e in ENV.items():
 for g_, n, m in sorted(near):
     if g_ < .3:
         log.append("CLOSE %-8s %-20s %.2f mm" % (n, m, g_))
+if len(LEDS) > 1:
+    log.append("light holes: smallest strip of metal between two of them %.2f mm" % (min(math.dist(a, b) for a, b in itertools.combinations(LEDS, 2)) - LED_D))
 vx = [v.Point for v in tub.Shape.Vertexes]      # the bounding box of the lofts is a little too large
 log.append("board %.2f to %.2f, cage posts end at %.2f, floor below them %.2f, screw tips %.2f, tub bottom %.2f" % (MAIN_Z, BOARD_TOP, BOARD_TOP - CAGE_POST, FLOOR_OUT, BOARD_TOP - SCREW_L, FLOOR_BOT))
 log.append("tub %.1f x %.1f mm, total height with lid %.2f mm, slot part %.1f mm wide" % (max(v.x for v in vx) - min(v.x for v in vx), max(v.y for v in vx) - min(v.y for v in vx), TOP + LID_T - FLOOR_BOT, W))
@@ -517,7 +522,7 @@ yr = -bend_o - .5
 dxf("Outer_lid_flat.dxf",
     [(0, FRONT), (W, FRONT), (W, 0), (FLAP[1] + RELIEF, 0), (FLAP[1] + RELIEF, yr), (FLAP[1], yr), (FLAP[1], flat_end), (FLAP[0], flat_end),
      (FLAP[0], yr), (FLAP[0] - RELIEF, yr), (FLAP[0] - RELIEF, 0), (0, 0)],
-    [(x, y, 2.2) for x, y in M2], [((FLAP[0], -bend_o + arc / 2), (FLAP[1], -bend_o + arc / 2))])
+    [(x, y, 2.2) for x, y in M2] + [(x, y, LED_D) for x, y in LEDS], [((FLAP[0], -bend_o + arc / 2), (FLAP[1], -bend_o + arc / 2))])
 # the small resistors, capacitors, coils and diodes stay out of the STEP file, it would be 14 MB with them
 Part.export([o for o in FINAL if o.Name not in epart or epart[o.Name]["ref"].rstrip("0123456789") not in ("R", "C", "L", "FB", "D")],
             os.path.join(OUT, "Framework_Card_One_Board_Assembly.step"))

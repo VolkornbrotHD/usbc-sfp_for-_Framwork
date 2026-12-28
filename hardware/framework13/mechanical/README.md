@@ -1,5 +1,7 @@
 # Enclosure for the Framework card (draft)
 
+**Replaced by the single-board case in [`../../framework_card/mechanical`](../../framework_card/mechanical).**
+
 **Not ready to machine.** The boards are not wired yet, so parts can still move. Print it first and test the fit in the laptop.
 
 The case is the one from [SFP-Framwork-13](https://github.com/VolkornbrotHD/SFP-Framwork-13/tree/main/mechanical): an aluminium tub, two lids of 1 mm sheet, metric screws, 30 mm wide in the slot, drilled cooling holes. Assembly, screws and machining notes are in its README and apply here too.

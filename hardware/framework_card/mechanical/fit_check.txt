@@ -1,9 +1,8 @@
-Tub        valid=True solids=1 volume=8998 mm3 (24.3 g aluminium)
+Tub        valid=True solids=1 volume=8937 mm3 (24.1 g aluminium)
 Card_lid   valid=True solids=1 volume=812 mm3 (2.2 g aluminium)
-Outer_lid  valid=True solids=1 volume=1628 mm3 (4.4 g aluminium)
-OVERLAP P_U102 / Tub: 1.156 mm3, 1.95 x 2.91 x 1.20 mm at x 10.7 y -42.7 z 2.45
+Outer_lid  valid=True solids=1 volume=1623 mm3 (4.4 g aluminium)
 board thickness in KiCad 0.80 mm
-lower the complete board into the tub, worst overlap 2.9000 mm3
+lower the complete board into the tub, worst overlap 0.0000 mm3
 lower card lid, worst overlap 0.0000 mm3
 lower outer lid, worst overlap 0.0000 mm3
 gap PCB                Tub        0.00 mm
@@ -19,6 +18,6 @@ gap PCB                Card_lid   1.95 mm
 gap PCB                Outer_lid  3.00 mm
 gap Screws_board_M2x3  Card_lid   0.35 mm
 gap Screws_board_M2x3  SFP_cage   2.10 mm
-CLOSE P_U102   Tub                  0.00 mm
+light holes: smallest strip of metal between two of them 0.40 mm
 board 3.05 to 3.85, cage posts end at 0.85, floor below them 0.30, screw tips 0.85, tub bottom -1.00
 tub 30.0 x 83.7 mm, total height with lid 15.85 mm, slot part 30.0 mm wide
