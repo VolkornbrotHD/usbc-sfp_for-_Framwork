@@ -3,12 +3,12 @@
 Card coordinates: KiCad X = 100 + x, Y = 100 - y, in mm. x 0 to 30 across the slot, y 0 is the laptop's side face, +y towards the plug.
 
 ## Wiring
-- State: placed, no tracks, no copper areas. Do not run `layout/place_board.py` once wiring has started.
+- State: wired (`layout/route.py`, `route_fast.py`, `router.cpp`, `zones_fill.py`). Do not run `layout/place_board.py`, it would erase the wiring.
 - Rules: `framework_card.kicad_dru` (upstream's JLCPCB limits). Vias 0.3/0.15 mm. Vias in pads are allowed, JLCPCB fills and caps them on 6 layers.
 - Stack: JLC060811-3313 (0.8 mm, 6 layers), enabled in JLCPCB's calculator on 28 December 2026. In um: 35 copper, 92 prepreg 3313, 30 copper, 100 core, 30 copper, 218 prepreg 2116 x2, 30 copper, 100 core, 30 copper, 92 prepreg 3313, 35 copper, Er 4.1.
 - Outer-layer widths from that calculator: 90 ohm 0.132 / 0.15 mm (track / gap), 100 ohm 0.115 / 0.20 mm, single 50 ohm 0.143 mm. Inner layers were not checked there. The wiring agent's own calculation gives only about 85 to 93 ohm for pairs on layer 3.
-- The wiring agent owns the board file and moves about 25 small parts. `place_board.py` does not have those moves, see `MOVES` in `layout/route_fast.py` once it is pushed.
-- FPGA balls A1 to A14 point at the SFP+ connector. Intended paths on the underside: SFP+ straight down to C305 to C308, USB 3 round the left side (x 7.6 to 10.6) over C301/C302 and through U402 to the plug. U402's channels are assigned so that receive runs outside (left) and transmit inside, which should avoid a crossing. This is not drawn yet. `place_board.py` keeps parts out of these lanes ("fast lines").
+- The wiring moved 35 small parts and the status LEDs. The board file is right, `place_board.py` does not have the 35 moves (`MOVES` in `layout/route_fast.py`).
+- FPGA balls A1 to A14 point at the SFP+ connector. Intended paths on the underside: SFP+ straight down to C305 to C308, USB 3 round the left side (x 7.6 to 10.6) over C301/C302 and through U402 to the plug. U402's channels are assigned so that receive runs outside (left) and transmit inside. `place_board.py` keeps parts out of these lanes ("fast lines").
 - No tracks on the top layer under the metal cage (x 6.9 to 23.1, y below -1), and none under screw heads.
 - Tools and hand-drawn pairs of the two-board version are in `../framework13/layout/` (`router.cpp`, `route.py`, `route_fast.py`, see `../framework13/HANDOFF.md`). The coordinates there do not fit this board.
 
@@ -17,4 +17,4 @@ Card coordinates: KiCad X = 100 + x, Y = 100 - y, in mm. x 0 to 30 across the sl
 - Heights used for placing: underside parts up to 2.7 mm outside the laptop (floor 1 mm thick), 1.75 mm in the slot, 1.4 mm at the plug end. Top parts up to 1.4 mm in the slot. Coils 3 mm on top beside the cage.
 - Tub supports may touch the underside only in the areas marked "tub support" in `place_board.py`.
 - USB-C plug footprint origin at y 28.0, cage and connector origin at (15,-3).
-- FPGA centre (15,13) on the underside. Status LEDs on top at D704 (24.4,-23.1), D703 (26.9,-26.25), D702 (24.4,-29.4), D701 (26.9,-32.55), rotation 0, at least 4 mm apart under light holes. `place_board.py` has these positions; the wiring agent moves them in the board file, so check there. J601 and J602 on top are reachable with the lids off.
+- FPGA centre (15,13) on the underside. Status LEDs on top at D704 (24.4,-23.1), D703 (26.9,-26.25), D702 (24.4,-29.4), D701 (26.9,-32.55), rotation 0, at least 4 mm apart under light holes. J601 and J602 on top are reachable with the lids off.

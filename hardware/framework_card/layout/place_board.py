@@ -92,5 +92,6 @@ first='R309 C313 C314 Y301 U401 D401 FB401 L103 U105 L101 U103 L102 U104 L501 L5
 bga=[r for r in free if r in s.target and r[0]=='C' and r not in first]
 rest=sorted((r for r in free if r not in tp+first+bga),key=area,reverse=True)
 if __name__=='__main__':
-    s.auto(first+bga+rest,passes=int(sys.argv[1]) if len(sys.argv)>1 else 6);s.auto(tp,passes=1);s.save(OUT)
+    if '\n\t(segment' in open(OUT).read() and '--erase-wiring' not in sys.argv:raise SystemExit('The board is wired. This script would erase the wiring; add --erase-wiring if you want that.')
+    s.auto(first+bga+rest,passes=6);s.auto(tp,passes=1);s.save(OUT)
     for r in first+['Y303','U402']:print(r,P[r].pos and [round(v,1) if type(v)==float else v for v in P[r].pos])

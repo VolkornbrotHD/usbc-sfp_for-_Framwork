@@ -1,6 +1,6 @@
 # Framework Laptop 13 card on one board
 
-A changed copy of `../rev2/` from [nicko170/usbc-sfp](https://github.com/nicko170/usbc-sfp) (commit 7a65b18), modified on 28 December 2026. **Draft: parts placed, not wired, not reviewed, never built.** It replaces the two-board version in `../framework13/`.
+A changed copy of `../rev2/` from [nicko170/usbc-sfp](https://github.com/nicko170/usbc-sfp) (commit 7a65b18), modified on 28 December 2026. **Draft: parts placed and wired, not reviewed, never built.** It replaces the two-board version in `../framework13/`.
 
 Open `framework_card.kicad_pro`. One board, 0.8 mm thick, 6 layers. The FPGA sits on the underside in the slot part. The SFP+ cage and the coils are on top, the RP2040 and most supply parts on the underside below the cage.
 
@@ -17,8 +17,10 @@ The outline inside the laptop, the screw holes, the height limits and the choice
 ## Checked
 - Every part is on the board and every pad has the net from the schematic. The 217 nets are the same as in the two-board version.
 - KiCad's electrical rule check: 0 violations.
-- KiCad's layout rule check, apart from missing wires: the outer two pads on each side of the USB-C plug are 0.11 mm from the edge of its tongue (that is how the footprint is drawn). The other reports are parts inside the drawn courtyards of the cage, the FPGA and neighbouring capacitors, and printed markings that touch pads.
-- Straight distances: SFP+ 12 to 13 mm from FPGA to capacitors, USB 3 about 18 mm from FPGA to plug. Every FPGA supply ball has a capacitor within 4.5 mm.
+- KiCad's layout rule check: no open connections, no shorts and no spacing errors between copper. The outer two pads on each side of the USB-C plug are 0.11 mm from the edge of its tongue (that is how the footprint is drawn). The other reports are parts inside the drawn courtyards of the cage, the FPGA and neighbouring capacitors, and printed markings that touch pads.
+- KiCad's comparison of board and schematic: no differences.
+- Every FPGA supply ball has a capacitor within 4.5 mm.
+- `layout/check_wiring.py` looks at the ground under the fast lines and the voltage drop of the supplies.
 
 ## Still to check
 - **Cage on a 0.8 mm board.** HCTL asks for at least 1.57 mm, but the USB-C plug needs 0.8 mm. It can be soldered, the pins stick out about 2.2 mm, and the case has to take the force of plugging in a module. That is a judgement, not a test.
@@ -29,10 +31,10 @@ The outline inside the laptop, the screw holes, the height limits and the choice
 ```
 /usr/bin/python3 sch/build_sch.py
 kicad-cli sch export netlist -o layout/framework_card.net framework_card.kicad_sch
-/usr/bin/python3 layout/place_board.py
 /usr/bin/python3 layout/check_board.py framework_card
+/usr/bin/python3 layout/finish_board.py framework_card.kicad_pcb layout/framework_card.net
 ```
-`build_sch.py` overwrites the schematic files. `place_board.py` overwrites the board, **including any wiring**.
+`build_sch.py` overwrites the schematic files. `finish_board.py` copies part numbers from the schematic to the board. `layout/place_board.py` made the first placement. The board is wired now, so it refuses to run without `--erase-wiring`.
 
 ## Licence and credits
 Hardware CERN-OHL-S-2.0, scripts MIT, see [LICENSE](../../LICENSE) and [the full CERN text](../../LICENSES/CERN-OHL-S-2.0.txt). The board outline inside the laptop follows Framework's [`ExpansionCard.scad`](https://github.com/FrameworkComputer/ExpansionCards), (c) 2021 Nirav Patel / Framework Computer, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified.
