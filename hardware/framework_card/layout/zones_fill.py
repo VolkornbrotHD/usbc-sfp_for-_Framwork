@@ -11,7 +11,7 @@ def rect(x0,y0,x1,y1):
     return p
 def zone(b,net,layer,poly,prio,clr,name,pads):
     for i in range(poly.OutlineCount()):
-        z=pcbnew.ZONE(b);z.SetLayer(layer);z.SetNet(net);q=pcbnew.SHAPE_POLY_SET();q.AddOutline(poly.Outline(i));z.SetOutline(q);q.thisown=False
+        z=pcbnew.ZONE(b);z.SetLayer(layer);z.SetNet(net);q=pcbnew.SHAPE_POLY_SET();q.AddOutline(poly.Outline(i));[q.AddHole(poly.Hole(i,h),0) for h in range(poly.HoleCount(i))];z.SetOutline(q);q.thisown=False
         z.SetAssignedPriority(prio);z.SetLocalClearance(mm(clr));z.SetMinThickness(mm(.12));z.SetPadConnection(pads);z.SetThermalReliefGap(mm(.15));z.SetThermalReliefSpokeWidth(mm(.2))
         z.SetIslandRemovalMode(pcbnew.ISLAND_REMOVAL_MODE_ALWAYS);z.SetZoneName(name);b.Add(z)
 class Free:

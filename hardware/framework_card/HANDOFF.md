@@ -46,7 +46,7 @@ Run from the repository root unless noted. None of these writes into the reposit
    ```
    cd hardware/framework_card && /usr/bin/python3 layout/check_wiring.py
    ```
-   Needs KiCad's Python (`pcbnew`). Prints ground-plane gaps under the hand-drawn fast lines, the distance of each via to the nearest ground via, and the voltage drop per supply. Second wiring: worst drops VBUS_SW 33.7 mV, 0V9_CORE_REG 15.5 mV at the regulator end, 3V3 7.9 mV. The stretches without ground beside a fast line are the holes around vias, at most 1.4 mm per line. The supply loads are the script's assumptions, not measurements.
+   Needs KiCad's Python (`pcbnew`). Prints ground-plane gaps under the hand-drawn fast lines, the distance of each via to the nearest ground via, and the voltage drop per supply. Second wiring: worst drops VBUS_SW 33.7 mV, 0V9_CORE_REG 15.5 mV at the regulator end, 3V3 7.9 mV. 0V9_CORE 10.4 mV. The stretches without ground beside a fast line are mostly the holes around vias, at most 1.4 mm per line. The 125 MHz clock has 2.4 mm, because a core supply area on In3 passes two of its bends; the nearer ground on In1 is complete there. The supply loads are the script's assumptions, not measurements.
 
 2. Fast-pair lengths (read-only, no KiCad needed):
    ```
