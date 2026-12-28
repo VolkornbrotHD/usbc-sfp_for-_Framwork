@@ -1,6 +1,6 @@
 # Independent design review, 28 December 2026
 
-**Update, same day:** point 2 has a fix in the gateware (`make -C fpga/rev2 card`), simulated, not yet built with Gowin or tried on a chip.
+**Update, same day:** point 2 has a fix in the gateware (`make -C fpga/rev2 card`), simulated and built with Gowin with timing met (`fpga/rev2/docs/TIMING.md`), not tried on a chip.
 
 Reviewed: commit b00e37d. Done by AI (Claude) in a separate session, not by a person. No hardware exists, so nothing here is measured. The board, schematic, firmware and FPGA files were not changed.
 

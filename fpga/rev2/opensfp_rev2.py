@@ -31,6 +31,9 @@ def main():
             "--config", "revA" if a.board == "rev2" else a.board]
     if a.eth == "1g":
         cmd += ["--set", "eth_1g=True"]
+    elif a.board == "framework_card":
+        # Placer 3 (the default) misses timing on this netlist, placer 2 meets it (docs/TIMING.md).
+        cmd += ["--gowin-opt", "place_option=2"]
     if a.build:
         cmd.append("--build")
     rc = subprocess.run(cmd).returncode

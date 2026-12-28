@@ -148,3 +148,22 @@ the 3 % criterion.
   (anchors). Behaviour is covered by the upstream suites with the patches. The LTSSM decodes are
   checked statically against the FSM actions. Hardware has not been tested yet: the boards are being
   fabbed.
+
+## Framework card images (28 December 2026)
+
+USB fixed to lane 0 (`make card`, `card-1g`, `card-usbloop`). MHz, setup slack in ns against the
+nominal clocks. The 10G image was run under six option sets (13,053-13,055 logic / 31 BSRAM):
+
+| Options | sys (125) | eth_tx (161.13) | eth_rx (161.13) | Robust margin |
+|---|---|---|---|---|
+| p2r2 | 132.1 (+0.427) | 176.5 (+0.540) | 172.6 (+0.412) | pass |
+| p2r1 | 130.9 (+0.362) | 175.2 (+0.499) | 179.6 (+0.637) | pass |
+| p4r2 | 130.0 (+0.308) | 169.3 (+0.299) | 168.6 (+0.275) | pass |
+| p3r2 | 114.2 (-0.760) | 161.3 (+0.007) | 148.8 (-0.513) | fail |
+| p3r1 | 113.4 (-0.819) | 149.7 (-0.474) | 153.8 (-0.296) | fail |
+| p3r0 | 111.4 (-0.977) | 147.3 (-0.583) | 142.6 (-0.805) | fail |
+
+So `opensfp_rev2.py` builds this image with p2r2 instead of the default p3r2. The rev2 product built
+on the same computer passes with p3r2 (sys 130.2 MHz), so the failure belongs to this netlist and
+placer 3. Why is not known. The other two card images pass with p3r2: 1G sys 130.1 (+0.313), USB
+loopback sys 130.1 (+0.314). The card images are not part of `make sweep`.
