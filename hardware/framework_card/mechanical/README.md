@@ -1,6 +1,6 @@
 # Enclosure for the single-board Framework card (draft, 28 December 2026)
 
-**Not ready to machine.** Checked against the wired board (commit 1036539, unchanged in ea8533c), which is not reviewed yet. Print it first and test the fit in the laptop.
+**Not ready to machine.** Checked against the wired board (commit b92c08f), which is not reviewed yet. Print it first and test the fit in the laptop.
 
 ![Closed, open, tub alone, board from below](overview.png)
 
@@ -18,13 +18,13 @@ It is the case from [SFP-Framwork-13](https://github.com/VolkornbrotHD/SFP-Framw
 ![Cage contact, seen from above](cage_contact.png)
 
 Read from HCTL's drawing of the HC-SFP-01L; tolerances there are 0.2 to 0.3 mm. Solder mask is not counted as insulation.
-- **Cage, front part (y -44.6 to about -19.3):** a flat metal bottom plate, nominally 0.05 mm above the board (9.70 minus 9.65 mm), so treat it as touching. **102 vias that are not ground sit under it, covered only by solder mask** (VBUS, 3.3 V and signals). The drawing marks this area as free of traces.
-- **Cage, rear part:** no bottom plate. Between the pins the side walls end about 0.4 mm above the board, but their last 3.5 mm (y -6.5 to -3) stand on it. Three vias are under them: 0V9_CORE (8.15, -3.45), VBUS_SW (21.88, -3.23) and (22.20, -2.80). **Move these.** The rear wall is about 0.2 mm above the board, with openings for traces.
+- **Cage, front part (y -44.6 to about -19.3):** a flat metal bottom plate, nominally 0.05 mm above the board (9.70 minus 9.65 mm), so treat it as touching. Since commit b92c08f nothing live is under it. If the cage sat 0.3 mm off its nominal place, eight vias would come under its edge (3.3 V and signals, none on VBUS), then insulated by solder mask only.
+- **Cage, rear part:** no bottom plate. Between the pins the side walls end about 0.4 mm above the board, but their last 3.5 mm (y -6.5 to -3) stand on it. Nothing live is under them. The rear wall is about 0.2 mm above the board, with openings for traces.
 - The two pairs of bottom springs at the mouth are in front of the board edge and do not touch it.
 - **Tub:** touches only the underside, on the ledges and screw blocks. After the change of 28 December 2026 it stays 0.2 mm or more away from everything that is not ground. Before that it touched four signal vias and the edges of two supply areas.
 - **Screw heads:** only ground under them. **Lids:** do not touch the board (1.95 mm and more).
 
-Proposed for the 102 vias, not decided: a polyimide (Kapton) film of about 0.05 mm under the cage with holes for the pins, put on before the cage is soldered. The case has 0.30 mm of room above the cage for it. Moving the vias would be the solution without extra work at assembly.
+HCTL marks a larger area as free of traces than the metal covers. Live vias remain in the rest of it, not under metal (orange in the picture). An insulating film under the cage is no longer needed; the case still has 0.30 mm of room above the cage if someone wants one.
 
 ## Screws (all metric)
 | Where | Screw | Count | Thread in the tub |

@@ -1706,14 +1706,14 @@
 "value": "100n",
 "footprint": "C_0402_1005Metric",
 "x": 20.5,
-"y": 9.0,
+"y": 8.920000000000002,
 "rot": -90.0,
 "bottom": true,
 "rect": [
 20.25,
-8.5,
+8.42,
 20.75,
-9.5
+9.42
 ],
 "height": 0.6,
 "model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
@@ -1724,14 +1724,14 @@
 "value": "100n",
 "footprint": "C_0402_1005Metric",
 "x": 19.650000000000006,
-"y": 9.0,
+"y": 8.920000000000002,
 "rot": -90.0,
 "bottom": true,
 "rect": [
 19.4,
-8.5,
+8.42,
 19.9,
-9.5
+9.42
 ],
 "height": 0.6,
 "model": "/usr/share/kicad/3dmodels/Capacitor_SMD.3dshapes/C_0402_1005Metric.step",
