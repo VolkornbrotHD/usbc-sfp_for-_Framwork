@@ -1,6 +1,6 @@
 # Enclosure for the single-board Framework card (draft, 28 December 2026)
 
-**Not ready to machine.** The board is placed but not wired, so parts can still move. Print it first and test the fit in the laptop.
+**Not ready to machine.** Checked against the wired board (commit 1036539), which is not reviewed yet. Print it first and test the fit in the laptop.
 
 ![Closed, open, tub alone, board from below](overview.png)
 
@@ -12,7 +12,7 @@ It is the case from [SFP-Framwork-13](https://github.com/VolkornbrotHD/SFP-Framw
 - **FPGA heat block in the slot part**, with 0.30 mm for the thermal pad (0.5 mm Thermal Grizzly Minus Pad Extreme 2). How far that pad compresses is not confirmed.
 - **Floor outside is 1.3 mm thick instead of 3 mm**, because the cage pins stick out 2.2 mm under the thin board. They end 0.55 mm above the floor.
 - **The case takes the force of plugging in a module**, since the cage maker asks for a thicker board (1.57 mm). When pushed in, the board's shoulders meet the rear screw posts after 0.2 mm; when pulled, its slot part meets the tub wall after 0.1 mm. Ledges support both long edges and part of the front edge, and four screws hold the outer part. Not calculated or tested.
-- **Light holes** of 1.2 mm in the outer lid, above the status LEDs. The four LEDs sit close together, so their light will probably mix.
+- **Light holes** of 1.2 mm in the outer lid, above the status LEDs. The LEDs are 4 mm apart in a zigzag. How well they can be seen through the holes is not tested.
 
 ## Screws (all metric)
 | Where | Screw | Count | Thread in the tub |
@@ -30,7 +30,7 @@ Order: board with cage and plug from above, seven screws, card lid, outer lid.
 - No parts underneath at the edge ledges (x below 2.45 and above 27.55), the screw blocks, and the front ledge (x 13 to 24, y -44.6 to -43.4).
 
 ## Checked (`fit_check.txt`, `check_tool_reach.py`)
-- All fitted parts of the placed KiCad board are in the model. No overlaps, and the finished board and both lids can be lowered in from above.
+- All fitted parts of the wired KiCad board are in the model. No overlaps, and the finished board and both lids can be lowered in from above.
 - Smallest gaps: plug to tub 0.05 mm, card lid to outer lid 0.05 mm, FPGA to heat block 0.30 mm, cage to tub 0.32 mm.
 - The 3 mm tool reaches everything except the tapped holes and two 0.19 mm high corners behind the plug, where nothing sits.
 - All seven screw holes match the KiCad board.

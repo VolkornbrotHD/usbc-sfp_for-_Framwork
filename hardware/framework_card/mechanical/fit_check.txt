@@ -18,6 +18,6 @@ gap PCB                Card_lid   1.95 mm
 gap PCB                Outer_lid  3.00 mm
 gap Screws_board_M2x3  Card_lid   0.35 mm
 gap Screws_board_M2x3  SFP_cage   2.10 mm
-light holes: smallest strip of metal between two of them 0.40 mm
+light holes: smallest strip of metal between two of them 2.82 mm
 board 3.05 to 3.85, cage posts end at 0.85, floor below them 0.30, screw tips 0.85, tub bottom -1.00
 tub 30.0 x 83.7 mm, total height with lid 15.85 mm, slot part 30.0 mm wide
